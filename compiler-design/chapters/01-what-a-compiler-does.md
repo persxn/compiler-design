@@ -12,7 +12,7 @@
 ## 1.1 One line's journey through a compiler
 
 <!-- teaches: compiler = compiler -->
-You type `gcc hello.c`, press Enter, and half a second later there is a file full of machine instructions that your CPU can run. Somewhere in that half second, a program read your C (text meant for humans) and wrote out bytes meant for silicon. That program is a **compiler**: it reads a program in one language, the **source program**, and translates it into an equivalent program in another language, the **target program**, reporting any errors it finds along the way (Dragon Book, section 1.1).
+You type `gcc hello.c`, press Enter, and half a second later there is a file full of machine instructions that your CPU can run. Somewhere in that half second, a program read your C (text meant for humans) and wrote out bytes meant for silicon. That program is a **compiler**: it reads a program in one language, the **source program**, and translates it into an equivalent program in another language, the **target program**, reporting any errors it finds along the way (Dragon Book 1.1).
 
 "Equivalent" is the important word. The compiler is not allowed to be creative. Whatever your source program would do, the target program must do exactly that, only faster to run and in a language the machine speaks.
 
@@ -247,7 +247,7 @@ With a shared intermediate code: 5 front ends + 6 back ends = 11 pieces. Without
 ## 1.4 The symbol table and errors in every phase
 
 <!-- teaches: symbol-table = symbol table -->
-When the parser meets `rate`, how does the code generator, three desks later, know that `rate` is a float stored at offset 16? Through the shared notebook. The **symbol table** is a data structure with one record per name in the program: its name, kind (variable, function, type), type, scope, storage location, and for functions the number and types of parameters (Dragon Book, section 2.7).
+When the parser meets `rate`, how does the code generator, three desks later, know that `rate` is a float stored at offset 16? Through the shared notebook. The **symbol table** is a data structure with one record per name in the program: its name, kind (variable, function, type), type, scope, storage location, and for functions the number and types of parameters (Dragon Book 2.7).
 
 | Phase | What it does with the symbol table |
 |---|---|
