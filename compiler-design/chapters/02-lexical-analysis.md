@@ -1,6 +1,14 @@
 # Chapter 2: Lexical analysis: chopping text into tokens
 
 <!-- contents -->
+- [2.1 Tokens, lexemes and patterns](#21-tokens-lexemes-and-patterns)
+- [2.2 Counting tokens like a GATE examiner](#22-counting-tokens-like-a-gate-examiner)
+- [2.3 Regular expressions and regular definitions](#23-regular-expressions-and-regular-definitions)
+- [2.4 From a regular expression to an NFA](#24-from-a-regular-expression-to-an-nfa)
+- [2.5 From an NFA to a DFA](#25-from-an-nfa-to-a-dfa)
+- [2.6 Making the DFA as small as possible](#26-making-the-dfa-as-small-as-possible)
+- [2.7 Lex, input buffering and lexical errors](#27-lex-input-buffering-and-lexical-errors)
+- [2.8 Practice: build a scanner by hand](#28-practice-build-a-scanner-by-hand)
 <!-- /contents -->
 
 ## 2.1 Tokens, lexemes and patterns

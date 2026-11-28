@@ -13,3 +13,51 @@
 - **error recovery** ([§1.4](chapters/01-what-a-compiler-does.md#14-the-symbol-table-and-errors-in-every-phase)): So each phase tries to recover and keep going: - Panic mode (the most common): on an error, throw away input until a synchronizing token ...
 - **bootstrapping** ([§1.5](chapters/01-what-a-compiler-does.md#15-bootstrapping-and-cross-compilers)): This chicken-and-egg trick is bootstrapping.
 - **cross compiler** ([§1.5](chapters/01-what-a-compiler-does.md#15-bootstrapping-and-cross-compilers)): A cross compiler runs on one machine but produces code for another: it runs on your x86 laptop and writes ARM code for a phone, ...
+
+## Chapter 2: Lexical analysis: chopping text into tokens
+
+- **token** ([§2.1](chapters/02-lexical-analysis.md#21-tokens-lexemes-and-patterns)): - A token is a pair `<token-name, attribute-value>`.
+- **lexeme** ([§2.1](chapters/02-lexical-analysis.md#21-tokens-lexemes-and-patterns)): - A lexeme is the actual sequence of characters in the source that matched: `position`, `60`, `<=`.
+- **pattern** ([§2.1](chapters/02-lexical-analysis.md#21-tokens-lexemes-and-patterns)): - A pattern is the rule describing which lexemes belong to a token: "a letter followed by letters or digits" for `id`, "one or more ...
+- **maximal munch** ([§2.2](chapters/02-lexical-analysis.md#22-counting-tokens-like-a-gate-examiner)): (no definition found)
+- **regular expression** ([§2.3](chapters/02-lexical-analysis.md#23-regular-expressions-and-regular-definitions)): You met regular expressions in automata theory: `|` for "or", juxtaposition for "followed by", `*` for "zero or more", plus parentheses.
+- **Thompson's construction** ([§2.4](chapters/02-lexical-analysis.md#24-from-a-regular-expression-to-an-nfa)): Thompson's construction (Dragon Book 3.7.4) builds the NFA the way you build with Lego: there is one brick for each basic piece, and one rule ...
+- **epsilon-closure** ([§2.5](chapters/02-lexical-analysis.md#25-from-an-nfa-to-a-dfa)): - ε-closure(T): all NFA states reachable from states in T using ε-arrows alone, including T itself.
+- **subset construction** ([§2.5](chapters/02-lexical-analysis.md#25-from-an-nfa-to-a-dfa)): (no definition found)
+- **DFA minimization** ([§2.6](chapters/02-lexical-analysis.md#26-making-the-dfa-as-small-as-possible)): DFA minimization merges all such twins, giving the unique smallest DFA for the language (Dragon Book 3.9.6).
+- **Lex** ([§2.7](chapters/02-lexical-analysis.md#27-lex-input-buffering-and-lexical-errors)): Lex (and its free version Flex) takes a file of regular expressions with actions and generates the whole DFA in C (Dragon Book 3.5).
+- **buffer pair** ([§2.7](chapters/02-lexical-analysis.md#27-lex-input-buffering-and-lexical-errors)): So it uses a buffer pair: two halves of N characters (N is one disk block, say 4096), reloaded alternately.
+- **lexical error** ([§2.7](chapters/02-lexical-analysis.md#27-lex-input-buffering-and-lexical-errors)): `fi (a == b)` is not a lexical error: `fi` is a perfectly good identifier.
+
+## Chapter 3: Grammars and top-down parsing
+
+- **context-free grammar** ([§3.1](chapters/03-grammars-and-top-down-parsing.md#31-grammars-derivations-and-parse-trees)): A context-free grammar (CFG) has four parts: - Terminals: the tokens, such as `id`, `+`, `*`, `(`, `)`.
+- **derivation** ([§3.1](chapters/03-grammars-and-top-down-parsing.md#31-grammars-derivations-and-parse-trees)): A derivation starts from the start symbol and applies one production at a time until only terminals remain.
+- **parse tree** ([§3.1](chapters/03-grammars-and-top-down-parsing.md#31-grammars-derivations-and-parse-trees)): A parse tree shows which production was applied to which nonterminal, but forgets the order.
+- **ambiguous grammar** ([§3.2](chapters/03-grammars-and-top-down-parsing.md#32-ambiguity-and-how-to-get-rid-of-it)): This can be written into the grammar with "matched" and "unmatched" statement nonterminals, but parser generators usually keep the ambiguous grammar and resolve the conflict ...
+- **precedence** ([§3.2](chapters/03-grammars-and-top-down-parsing.md#32-ambiguity-and-how-to-get-rid-of-it)): (no definition found)
+- **left recursion** ([§3.3](chapters/03-grammars-and-top-down-parsing.md#33-left-recursion-and-left-factoring)): `E → E + T` is left recursive: E appears as the first symbol of its own body.
+- **left factoring** ([§3.3](chapters/03-grammars-and-top-down-parsing.md#33-left-recursion-and-left-factoring)): Left factoring pulls out the common prefix and defers the choice until the parser has seen enough: The dangling-else grammar, abbreviated (`i` = if, `t` ...
+- **FIRST set** ([§3.4](chapters/03-grammars-and-top-down-parsing.md#34-first-and-follow)): FIRST(α) is the set of terminals that begin strings derived from α, plus ε if α can derive the empty string.
+- **FOLLOW set** ([§3.4](chapters/03-grammars-and-top-down-parsing.md#34-first-and-follow)): FOLLOW(A) is the set of terminals that can appear immediately to the right of A in some sentential form.
+- **LL(1) parsing table** ([§3.5](chapters/03-grammars-and-top-down-parsing.md#35-building-the-ll1-table)): With FIRST and FOLLOW in hand, building the LL(1) parsing table is a mechanical fill-in.
+- **LL(1) condition** ([§3.5](chapters/03-grammars-and-top-down-parsing.md#35-building-the-ll1-table)): (no definition found)
+- **recursive descent** ([§3.6](chapters/03-grammars-and-top-down-parsing.md#36-recursive-descent-and-the-predictive-parsing-loop)): Recursive descent: one function per nonterminal.
+- **predictive parsing trace** ([§3.6](chapters/03-grammars-and-top-down-parsing.md#36-recursive-descent-and-the-predictive-parsing-loop)): The table-driven loop replaces the recursion with an explicit stack.
+
+## Chapter 4: Bottom-up parsing: the LR family
+
+- **shift-reduce parsing** ([§4.1](chapters/04-bottom-up-parsing.md#41-shift-reduce-and-handles)): A shift-reduce parser has a stack and the remaining input, and four moves: - Shift: move the next input token onto the top of the ...
+- **handle** ([§4.1](chapters/04-bottom-up-parsing.md#41-shift-reduce-and-handles)): The parser must reduce only at a handle: a substring that matches a production body *and* whose reduction is one step back along the rightmost ...
+- **LR(0) item** ([§4.2](chapters/04-bottom-up-parsing.md#42-lr0-items-and-the-canonical-automaton)): An LR(0) item is a production with a dot somewhere in its body.
+- **CLOSURE** ([§4.2](chapters/04-bottom-up-parsing.md#42-lr0-items-and-the-canonical-automaton)): CLOSURE(I): if an item in I has the dot before a nonterminal B (`A → α · B β`), then the parser might be at ...
+- **LR(0) parsing table** ([§4.3](chapters/04-bottom-up-parsing.md#43-lr0-and-slr1-tables)): ACTION[state, terminal] says shift (and to which state), reduce (by which production), accept, or error.
+- **SLR(1) parsing table** ([§4.3](chapters/04-bottom-up-parsing.md#43-lr0-and-slr1-tables)): SLR (Simple LR) changes rule 2 only: reduce by `A → β` on terminal a only if a ∈ FOLLOW(A).
+- **LR(0) grammar** ([§4.3](chapters/04-bottom-up-parsing.md#43-lr0-and-slr1-tables)): An LR(0) grammar must have, in every state, either only shift items or exactly one complete item and nothing else.
+- **LR(1) item** ([§4.4](chapters/04-bottom-up-parsing.md#44-canonical-lr1)): To answer, each item carries its own lookahead: an LR(1) item is `[A → α·β, a]`, meaning "I am in this production at this point, ...
+- **canonical LR(1) table** ([§4.4](chapters/04-bottom-up-parsing.md#44-canonical-lr1)): (no definition found)
+- **LALR(1)** ([§4.5](chapters/04-bottom-up-parsing.md#45-lalr1-merging-look-alike-states)): The part without lookaheads is called the core.
+- **reduce/reduce conflict from merging** ([§4.5](chapters/04-bottom-up-parsing.md#45-lalr1-merging-look-alike-states)): But only one kind: - Merging cannot create a shift/reduce conflict.
+- **parser hierarchy** ([§4.6](chapters/04-bottom-up-parsing.md#46-the-power-ladder)): For grammars:
+- **operator precedence parsing** ([§4.7](chapters/04-bottom-up-parsing.md#47-operator-precedence-and-yaccs-tie-breaking)): An operator grammar has no ε-productions and no body with two adjacent nonterminals (`E → E + E` is fine, `E → E E` is ...
+- **YACC conflict resolution** ([§4.7](chapters/04-bottom-up-parsing.md#47-operator-precedence-and-yaccs-tie-breaking)): (no definition found)

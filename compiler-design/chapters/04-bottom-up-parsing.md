@@ -1,6 +1,14 @@
 # Chapter 4: Bottom-up parsing: the LR family
 
 <!-- contents -->
+- [4.1 Shift, reduce and handles](#41-shift-reduce-and-handles)
+- [4.2 LR(0) items and the canonical automaton](#42-lr0-items-and-the-canonical-automaton)
+- [4.3 LR(0) and SLR(1) tables](#43-lr0-and-slr1-tables)
+- [4.4 Canonical LR(1)](#44-canonical-lr1)
+- [4.5 LALR(1): merging look-alike states](#45-lalr1-merging-look-alike-states)
+- [4.6 The power ladder](#46-the-power-ladder)
+- [4.7 Operator precedence and YACC's tie-breaking](#47-operator-precedence-and-yaccs-tie-breaking)
+- [4.8 Practice: the full LR workout](#48-practice-the-full-lr-workout)
 <!-- /contents -->
 
 ## 4.1 Shift, reduce and handles

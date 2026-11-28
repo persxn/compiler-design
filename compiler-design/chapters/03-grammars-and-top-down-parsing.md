@@ -1,6 +1,13 @@
 # Chapter 3: Grammars and top-down parsing
 
 <!-- contents -->
+- [3.1 Grammars, derivations and parse trees](#31-grammars-derivations-and-parse-trees)
+- [3.2 Ambiguity, and how to get rid of it](#32-ambiguity-and-how-to-get-rid-of-it)
+- [3.3 Left recursion and left factoring](#33-left-recursion-and-left-factoring)
+- [3.4 FIRST and FOLLOW](#34-first-and-follow)
+- [3.5 Building the LL(1) table](#35-building-the-ll1-table)
+- [3.6 Recursive descent and the predictive parsing loop](#36-recursive-descent-and-the-predictive-parsing-loop)
+- [3.7 Practice: an LL(1) parser on paper](#37-practice-an-ll1-parser-on-paper)
 <!-- /contents -->
 
 ## 3.1 Grammars, derivations and parse trees
