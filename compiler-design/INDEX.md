@@ -11,6 +11,9 @@
 
 ## B
 
+- back-end cheat sheet: [10.7](chapters/10-cheat-sheets.md#107-cheat-sheet-code-generation-and-optimization)
+- back-end flashcard: [11.5](chapters/11-flashcards.md#115-flashcards-back-end-and-optimization)
+- back-end model answer: [13.5](chapters/13-semester-exam-survival.md#135-model-answers-run-time-code-generation-and-optimization)
 - backpatching: [6.6](chapters/06-intermediate-code.md#66-boolean-expressions-jumps-and-backpatching)
 - basic block: [8.1](chapters/08-basic-blocks-and-code-generation.md#81-basic-blocks-and-flow-graphs)
 - bootstrapping: [1.5](chapters/01-what-a-compiler-does.md#15-bootstrapping-and-cross-compilers)
@@ -23,6 +26,7 @@
 - call by value: [7.5](chapters/07-run-time-environments.md#75-parameter-passing)
 - call by value-result: [7.5](chapters/07-run-time-environments.md#75-parameter-passing)
 - canonical LR(1) table: [4.4](chapters/04-bottom-up-parsing.md#44-canonical-lr1)
+- cheat sheet: [10.1](chapters/10-cheat-sheets.md#101-cheat-sheet-phases-and-lexical-analysis)
 - CLOSURE: [4.2](chapters/04-bottom-up-parsing.md#42-lr0-items-and-the-canonical-automaton)
 - code area: [7.1](chapters/07-run-time-environments.md#71-where-a-running-program-keeps-things)
 - common subexpression elimination: [9.1](chapters/09-code-optimization-and-data-flow.md#91-the-optimizers-toolbox)
@@ -56,13 +60,22 @@
 
 - first fit: [7.6](chapters/07-run-time-environments.md#76-the-heap-and-garbage-collection)
 - FIRST set: [3.4](chapters/03-grammars-and-top-down-parsing.md#34-first-and-follow)
+- flashcard: [11.1](chapters/11-flashcards.md#111-flashcards-phases-and-lexing)
 - flow graph: [8.1](chapters/08-basic-blocks-and-code-generation.md#81-basic-blocks-and-flow-graphs)
 - FOLLOW set: [3.4](chapters/03-grammars-and-top-down-parsing.md#34-first-and-follow)
 - front end: [1.3](chapters/01-what-a-compiler-does.md#13-front-end-back-end-and-passes)
+- front-end model answer: [13.2](chapters/13-semester-exam-survival.md#132-model-answers-front-end)
 
 ## G
 
 - garbage collection: [7.6](chapters/07-run-time-environments.md#76-the-heap-and-garbage-collection)
+- GATE data-flow pattern: [12.7](chapters/12-gate-pattern-solved-problems.md#127-solved-optimization-and-data-flow)
+- GATE intermediate-code pattern: [12.5](chapters/12-gate-pattern-solved-problems.md#125-solved-intermediate-code-and-basic-blocks)
+- GATE lexing pattern: [12.1](chapters/12-gate-pattern-solved-problems.md#121-solved-lexical-analysis)
+- GATE LL pattern: [12.2](chapters/12-gate-pattern-solved-problems.md#122-solved-grammars-first-follow-and-ll1)
+- GATE LR pattern: [12.3](chapters/12-gate-pattern-solved-problems.md#123-solved-the-lr-family)
+- GATE run-time pattern: [12.6](chapters/12-gate-pattern-solved-problems.md#126-solved-run-time-and-parameter-passing)
+- GATE SDT pattern: [12.4](chapters/12-gate-pattern-solved-problems.md#124-solved-syntax-directed-translation)
 - gen set: [9.3](chapters/09-code-optimization-and-data-flow.md#93-data-flow-analysis-one-recipe-for-many-questions)
 
 ## H
@@ -75,6 +88,7 @@
 - induction variable: [9.2](chapters/09-code-optimization-and-data-flow.md#92-loop-optimizations)
 - inherited attribute: [5.1](chapters/05-syntax-directed-translation.md#51-attributes-a-backpack-for-every-grammar-symbol)
 - interference graph: [8.5](chapters/08-basic-blocks-and-code-generation.md#85-register-allocation-by-graph-coloring)
+- intermediate code cheat sheet: [10.5](chapters/10-cheat-sheets.md#105-cheat-sheet-intermediate-code)
 - interpreter: [1.2](chapters/01-what-a-compiler-does.md#12-compilers-interpreters-and-their-helpers)
 
 ## L
@@ -88,9 +102,12 @@
 - lexeme: [2.1](chapters/02-lexical-analysis.md#21-tokens-lexemes-and-patterns)
 - lexical error: [2.7](chapters/02-lexical-analysis.md#27-lex-input-buffering-and-lexical-errors)
 - live variable analysis: [9.5](chapters/09-code-optimization-and-data-flow.md#95-live-variables)
+- LL(1) cheat sheet: [10.2](chapters/10-cheat-sheets.md#102-cheat-sheet-grammars-first-follow-and-ll1)
 - LL(1) condition: [3.5](chapters/03-grammars-and-top-down-parsing.md#35-building-the-ll1-table)
 - LL(1) parsing table: [3.5](chapters/03-grammars-and-top-down-parsing.md#35-building-the-ll1-table)
+- long-answer structure: [13.1](chapters/13-semester-exam-survival.md#131-how-to-write-a-long-answer-that-scores)
 - loop-invariant code motion: [9.2](chapters/09-code-optimization-and-data-flow.md#92-loop-optimizations)
+- LR cheat sheet: [10.3](chapters/10-cheat-sheets.md#103-cheat-sheet-the-lr-family)
 - LR(0) grammar: [4.3](chapters/04-bottom-up-parsing.md#43-lr0-and-slr1-tables)
 - LR(0) item: [4.2](chapters/04-bottom-up-parsing.md#42-lr0-items-and-the-canonical-automaton)
 - LR(0) parsing table: [4.3](chapters/04-bottom-up-parsing.md#43-lr0-and-slr1-tables)
@@ -114,6 +131,8 @@
 
 - parse tree: [3.1](chapters/03-grammars-and-top-down-parsing.md#31-grammars-derivations-and-parse-trees)
 - parser hierarchy: [4.6](chapters/04-bottom-up-parsing.md#46-the-power-ladder)
+- parsing flashcard: [11.2](chapters/11-flashcards.md#112-flashcards-parsing)
+- parsing model answer: [13.3](chapters/13-semester-exam-survival.md#133-model-answers-parsing)
 - pass: [1.3](chapters/01-what-a-compiler-does.md#13-front-end-back-end-and-passes)
 - pattern: [2.1](chapters/02-lexical-analysis.md#21-tokens-lexemes-and-patterns)
 - peephole optimization: [8.6](chapters/08-basic-blocks-and-code-generation.md#86-peephole-optimization)
@@ -134,10 +153,13 @@
 - register descriptor: [8.3](chapters/08-basic-blocks-and-code-generation.md#83-a-simple-code-generator)
 - regular expression: [2.3](chapters/02-lexical-analysis.md#23-regular-expressions-and-regular-definitions)
 - row-major order: [6.5](chapters/06-intermediate-code.md#65-translating-array-references)
+- run-time cheat sheet: [10.6](chapters/10-cheat-sheets.md#106-cheat-sheet-run-time-environments)
+- run-time flashcard: [11.4](chapters/11-flashcards.md#114-flashcards-run-time)
 
 ## S
 
 - S-attributed definition: [5.3](chapters/05-syntax-directed-translation.md#53-s-attributed-and-l-attributed-definitions)
+- SDT cheat sheet: [10.4](chapters/10-cheat-sheets.md#104-cheat-sheet-syntax-directed-translation)
 - Sethi-Ullman numbering: [8.4](chapters/08-basic-blocks-and-code-generation.md#84-how-many-registers-sethi-ullman-numbering)
 - shift-reduce parsing: [4.1](chapters/04-bottom-up-parsing.md#41-shift-reduce-and-handles)
 - short-circuit evaluation: [6.6](chapters/06-intermediate-code.md#66-boolean-expressions-jumps-and-backpatching)
@@ -158,6 +180,8 @@
 - Thompson's construction: [2.4](chapters/02-lexical-analysis.md#24-from-a-regular-expression-to-an-nfa)
 - three-address code: [6.2](chapters/06-intermediate-code.md#62-three-address-code)
 - token: [2.1](chapters/02-lexical-analysis.md#21-tokens-lexemes-and-patterns)
+- translation flashcard: [11.3](chapters/11-flashcards.md#113-flashcards-translation-and-intermediate-code)
+- translation model answer: [13.4](chapters/13-semester-exam-survival.md#134-model-answers-translation-and-intermediate-code)
 - triple: [6.3](chapters/06-intermediate-code.md#63-quadruples-triples-and-indirect-triples)
 - type checking: [5.5](chapters/05-syntax-directed-translation.md#55-type-checking-and-type-expressions)
 - type expression: [5.5](chapters/05-syntax-directed-translation.md#55-type-checking-and-type-expressions)

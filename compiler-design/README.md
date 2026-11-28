@@ -23,9 +23,9 @@ For a CS undergraduate preparing for semester exams and GATE, who knows basic C 
 
 ## Part IV · Exam kit
 
-- 10 Cheat sheets · planned · 0 of 8 sections
-- 11 Flashcards · planned · 0 of 6 sections
-- 12 GATE-pattern solved problems · planned · 0 of 8 sections
-- 13 Semester exam survival · planned · 0 of 6 sections
+- [10 Cheat sheets](chapters/10-cheat-sheets.md) · written · 8 of 8 sections
+- [11 Flashcards](chapters/11-flashcards.md) · written · 6 of 6 sections
+- [12 GATE-pattern solved problems](chapters/12-gate-pattern-solved-problems.md) · written · 8 of 8 sections
+- [13 Semester exam survival](chapters/13-semester-exam-survival.md) · written · 6 of 6 sections
 
 [Key terms](KEYTERMS.md) · [Index](INDEX.md)

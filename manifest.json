@@ -911,17 +911,17 @@
       {
        "n": 10,
        "title": "Cheat sheets",
-       "file": null,
-       "state": "planned",
-       "words": 0,
+       "file": "compiler-design/chapters/10-cheat-sheets.md",
+       "state": "written",
+       "words": 2097,
        "sections": [
         {
          "id": "10.1",
          "title": "Cheat sheet: phases and lexical analysis",
          "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 309,
          "teaches": [
           "cheat-front"
          ],
@@ -932,8 +932,8 @@
          "title": "Cheat sheet: grammars, FIRST, FOLLOW and LL(1)",
          "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 225,
          "teaches": [
           "cheat-ll"
          ],
@@ -944,8 +944,8 @@
          "title": "Cheat sheet: the LR family",
          "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 268,
          "teaches": [
           "cheat-lr"
          ],
@@ -956,8 +956,8 @@
          "title": "Cheat sheet: syntax-directed translation",
          "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 248,
          "teaches": [
           "cheat-sdt"
          ],
@@ -968,8 +968,8 @@
          "title": "Cheat sheet: intermediate code",
          "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 200,
          "teaches": [
           "cheat-icg"
          ],
@@ -980,8 +980,8 @@
          "title": "Cheat sheet: run-time environments",
          "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 231,
          "teaches": [
           "cheat-runtime"
          ],
@@ -992,8 +992,8 @@
          "title": "Cheat sheet: code generation and optimization",
          "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 283,
          "teaches": [
           "cheat-backend"
          ],
@@ -1004,8 +1004,8 @@
          "title": "Practice: the one-page recall test",
          "kind": "practice",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 333,
          "teaches": [],
          "anchor": "108-practice-the-one-page-recall-test"
         }
@@ -1014,17 +1014,17 @@
       {
        "n": 11,
        "title": "Flashcards",
-       "file": null,
-       "state": "planned",
-       "words": 0,
+       "file": "compiler-design/chapters/11-flashcards.md",
+       "state": "written",
+       "words": 1736,
        "sections": [
         {
          "id": "11.1",
          "title": "Flashcards: phases and lexing",
          "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 344,
          "teaches": [
           "cards-front"
          ],
@@ -1035,8 +1035,8 @@
          "title": "Flashcards: parsing",
          "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 321,
          "teaches": [
           "cards-parsing"
          ],
@@ -1047,8 +1047,8 @@
          "title": "Flashcards: translation and intermediate code",
          "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 254,
          "teaches": [
           "cards-middle"
          ],
@@ -1059,8 +1059,8 @@
          "title": "Flashcards: run time",
          "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 243,
          "teaches": [
           "cards-runtime"
          ],
@@ -1071,8 +1071,8 @@
          "title": "Flashcards: back end and optimization",
          "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 298,
          "teaches": [
           "cards-backend"
          ],
@@ -1083,8 +1083,8 @@
          "title": "Practice: shuffle and go",
          "kind": "practice",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 276,
          "teaches": [],
          "anchor": "116-practice-shuffle-and-go"
         }
@@ -1093,17 +1093,17 @@
       {
        "n": 12,
        "title": "GATE-pattern solved problems",
-       "file": null,
-       "state": "planned",
-       "words": 0,
+       "file": "compiler-design/chapters/12-gate-pattern-solved-problems.md",
+       "state": "written",
+       "words": 3308,
        "sections": [
         {
          "id": "12.1",
          "title": "Solved: lexical analysis",
-         "kind": "lesson",
+         "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 394,
          "teaches": [
           "gate-lexing"
          ],
@@ -1112,10 +1112,10 @@
         {
          "id": "12.2",
          "title": "Solved: grammars, FIRST, FOLLOW and LL(1)",
-         "kind": "lesson",
+         "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 386,
          "teaches": [
           "gate-ll"
          ],
@@ -1124,10 +1124,10 @@
         {
          "id": "12.3",
          "title": "Solved: the LR family",
-         "kind": "lesson",
+         "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 503,
          "teaches": [
           "gate-lr"
          ],
@@ -1136,10 +1136,10 @@
         {
          "id": "12.4",
          "title": "Solved: syntax-directed translation",
-         "kind": "lesson",
+         "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 295,
          "teaches": [
           "gate-sdt"
          ],
@@ -1148,10 +1148,10 @@
         {
          "id": "12.5",
          "title": "Solved: intermediate code and basic blocks",
-         "kind": "lesson",
+         "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 378,
          "teaches": [
           "gate-icg"
          ],
@@ -1160,10 +1160,10 @@
         {
          "id": "12.6",
          "title": "Solved: run time and parameter passing",
-         "kind": "lesson",
+         "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 317,
          "teaches": [
           "gate-runtime"
          ],
@@ -1172,10 +1172,10 @@
         {
          "id": "12.7",
          "title": "Solved: optimization and data flow",
-         "kind": "lesson",
+         "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 424,
          "teaches": [
           "gate-dataflow"
          ],
@@ -1186,8 +1186,8 @@
          "title": "Practice: a timed GATE mock",
          "kind": "practice",
          "level": 3,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 611,
          "teaches": [],
          "anchor": "128-practice-a-timed-gate-mock"
         }
@@ -1196,17 +1196,17 @@
       {
        "n": 13,
        "title": "Semester exam survival",
-       "file": null,
-       "state": "planned",
-       "words": 0,
+       "file": "compiler-design/chapters/13-semester-exam-survival.md",
+       "state": "written",
+       "words": 2542,
        "sections": [
         {
          "id": "13.1",
          "title": "How to write a long answer that scores",
          "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 316,
          "teaches": [
           "long-answer-shape"
          ],
@@ -1215,10 +1215,10 @@
         {
          "id": "13.2",
          "title": "Model answers: front end",
-         "kind": "lesson",
+         "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 455,
          "teaches": [
           "sem-front"
          ],
@@ -1227,10 +1227,10 @@
         {
          "id": "13.3",
          "title": "Model answers: parsing",
-         "kind": "lesson",
+         "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 369,
          "teaches": [
           "sem-parsing"
          ],
@@ -1239,10 +1239,10 @@
         {
          "id": "13.4",
          "title": "Model answers: translation and intermediate code",
-         "kind": "lesson",
+         "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 202,
          "teaches": [
           "sem-middle"
          ],
@@ -1251,10 +1251,10 @@
         {
          "id": "13.5",
          "title": "Model answers: run time, code generation and optimization",
-         "kind": "lesson",
+         "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 344,
          "teaches": [
           "sem-backend"
          ],
@@ -1265,8 +1265,8 @@
          "title": "Practice: a full mock semester paper",
          "kind": "practice",
          "level": 3,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 856,
          "teaches": [],
          "anchor": "136-practice-a-full-mock-semester-paper"
         }
@@ -1277,6 +1277,368 @@
    ]
   }
  ],
- "edges": [],
- "chapter_edges": []
+ "edges": [
+  {
+   "from": "compiler-design:2.1",
+   "to": "compiler-design:1.1",
+   "idea": "phase"
+  },
+  {
+   "from": "compiler-design:3.1",
+   "to": "compiler-design:2.1",
+   "idea": "token"
+  },
+  {
+   "from": "compiler-design:4.1",
+   "to": "compiler-design:3.1",
+   "idea": "derivation"
+  },
+  {
+   "from": "compiler-design:4.1",
+   "to": "compiler-design:3.1",
+   "idea": "parse-tree"
+  },
+  {
+   "from": "compiler-design:4.3",
+   "to": "compiler-design:3.4",
+   "idea": "follow-set"
+  },
+  {
+   "from": "compiler-design:4.4",
+   "to": "compiler-design:3.4",
+   "idea": "first-set"
+  },
+  {
+   "from": "compiler-design:5.1",
+   "to": "compiler-design:3.1",
+   "idea": "parse-tree"
+  },
+  {
+   "from": "compiler-design:5.3",
+   "to": "compiler-design:4.1",
+   "idea": "shift-reduce"
+  },
+  {
+   "from": "compiler-design:5.3",
+   "to": "compiler-design:3.6",
+   "idea": "recursive-descent"
+  },
+  {
+   "from": "compiler-design:6.1",
+   "to": "compiler-design:5.1",
+   "idea": "synthesized-attribute"
+  },
+  {
+   "from": "compiler-design:6.6",
+   "to": "compiler-design:5.4",
+   "idea": "sdt-scheme"
+  },
+  {
+   "from": "compiler-design:7.2",
+   "to": "compiler-design:1.4",
+   "idea": "symbol-table"
+  },
+  {
+   "from": "compiler-design:8.1",
+   "to": "compiler-design:6.2",
+   "idea": "three-address-code"
+  },
+  {
+   "from": "compiler-design:8.2",
+   "to": "compiler-design:6.1",
+   "idea": "expression-dag"
+  },
+  {
+   "from": "compiler-design:8.3",
+   "to": "compiler-design:6.2",
+   "idea": "three-address-code"
+  },
+  {
+   "from": "compiler-design:9.1",
+   "to": "compiler-design:8.2",
+   "idea": "block-dag"
+  },
+  {
+   "from": "compiler-design:9.3",
+   "to": "compiler-design:8.1",
+   "idea": "flow-graph"
+  },
+  {
+   "from": "compiler-design:9.5",
+   "to": "compiler-design:8.3",
+   "idea": "next-use"
+  },
+  {
+   "from": "compiler-design:10.1",
+   "to": "compiler-design:2.2",
+   "idea": "token-counting"
+  },
+  {
+   "from": "compiler-design:10.1",
+   "to": "compiler-design:2.6",
+   "idea": "dfa-minimization"
+  },
+  {
+   "from": "compiler-design:10.2",
+   "to": "compiler-design:3.5",
+   "idea": "ll1-table"
+  },
+  {
+   "from": "compiler-design:10.3",
+   "to": "compiler-design:4.5",
+   "idea": "lalr"
+  },
+  {
+   "from": "compiler-design:10.4",
+   "to": "compiler-design:5.3",
+   "idea": "l-attributed"
+  },
+  {
+   "from": "compiler-design:10.5",
+   "to": "compiler-design:6.6",
+   "idea": "backpatching"
+  },
+  {
+   "from": "compiler-design:10.6",
+   "to": "compiler-design:7.5",
+   "idea": "call-by-name"
+  },
+  {
+   "from": "compiler-design:10.7",
+   "to": "compiler-design:9.5",
+   "idea": "live-variables"
+  },
+  {
+   "from": "compiler-design:11.1",
+   "to": "compiler-design:10.1",
+   "idea": "cheat-front"
+  },
+  {
+   "from": "compiler-design:11.2",
+   "to": "compiler-design:10.2",
+   "idea": "cheat-ll"
+  },
+  {
+   "from": "compiler-design:11.2",
+   "to": "compiler-design:10.3",
+   "idea": "cheat-lr"
+  },
+  {
+   "from": "compiler-design:11.3",
+   "to": "compiler-design:10.4",
+   "idea": "cheat-sdt"
+  },
+  {
+   "from": "compiler-design:11.3",
+   "to": "compiler-design:10.5",
+   "idea": "cheat-icg"
+  },
+  {
+   "from": "compiler-design:11.4",
+   "to": "compiler-design:10.6",
+   "idea": "cheat-runtime"
+  },
+  {
+   "from": "compiler-design:11.5",
+   "to": "compiler-design:10.7",
+   "idea": "cheat-backend"
+  },
+  {
+   "from": "compiler-design:12.1",
+   "to": "compiler-design:2.2",
+   "idea": "token-counting"
+  },
+  {
+   "from": "compiler-design:12.2",
+   "to": "compiler-design:3.5",
+   "idea": "ll1-test"
+  },
+  {
+   "from": "compiler-design:12.3",
+   "to": "compiler-design:4.6",
+   "idea": "parser-hierarchy"
+  },
+  {
+   "from": "compiler-design:12.4",
+   "to": "compiler-design:5.4",
+   "idea": "sdt-scheme"
+  },
+  {
+   "from": "compiler-design:12.5",
+   "to": "compiler-design:8.1",
+   "idea": "basic-block"
+  },
+  {
+   "from": "compiler-design:12.6",
+   "to": "compiler-design:7.3",
+   "idea": "dynamic-scope"
+  },
+  {
+   "from": "compiler-design:12.7",
+   "to": "compiler-design:9.5",
+   "idea": "live-variables"
+  },
+  {
+   "from": "compiler-design:13.2",
+   "to": "compiler-design:1.1",
+   "idea": "phase"
+  },
+  {
+   "from": "compiler-design:13.3",
+   "to": "compiler-design:4.3",
+   "idea": "slr-table"
+  },
+  {
+   "from": "compiler-design:13.4",
+   "to": "compiler-design:6.6",
+   "idea": "backpatching"
+  },
+  {
+   "from": "compiler-design:13.5",
+   "to": "compiler-design:9.4",
+   "idea": "reaching-definitions"
+  }
+ ],
+ "chapter_edges": [
+  {
+   "from": "compiler-design:10",
+   "to": "compiler-design:2",
+   "ideas": 2
+  },
+  {
+   "from": "compiler-design:10",
+   "to": "compiler-design:3",
+   "ideas": 1
+  },
+  {
+   "from": "compiler-design:10",
+   "to": "compiler-design:4",
+   "ideas": 1
+  },
+  {
+   "from": "compiler-design:10",
+   "to": "compiler-design:5",
+   "ideas": 1
+  },
+  {
+   "from": "compiler-design:10",
+   "to": "compiler-design:6",
+   "ideas": 1
+  },
+  {
+   "from": "compiler-design:10",
+   "to": "compiler-design:7",
+   "ideas": 1
+  },
+  {
+   "from": "compiler-design:10",
+   "to": "compiler-design:9",
+   "ideas": 1
+  },
+  {
+   "from": "compiler-design:11",
+   "to": "compiler-design:10",
+   "ideas": 7
+  },
+  {
+   "from": "compiler-design:12",
+   "to": "compiler-design:2",
+   "ideas": 1
+  },
+  {
+   "from": "compiler-design:12",
+   "to": "compiler-design:3",
+   "ideas": 1
+  },
+  {
+   "from": "compiler-design:12",
+   "to": "compiler-design:4",
+   "ideas": 1
+  },
+  {
+   "from": "compiler-design:12",
+   "to": "compiler-design:5",
+   "ideas": 1
+  },
+  {
+   "from": "compiler-design:12",
+   "to": "compiler-design:7",
+   "ideas": 1
+  },
+  {
+   "from": "compiler-design:12",
+   "to": "compiler-design:8",
+   "ideas": 1
+  },
+  {
+   "from": "compiler-design:12",
+   "to": "compiler-design:9",
+   "ideas": 1
+  },
+  {
+   "from": "compiler-design:13",
+   "to": "compiler-design:1",
+   "ideas": 1
+  },
+  {
+   "from": "compiler-design:13",
+   "to": "compiler-design:4",
+   "ideas": 1
+  },
+  {
+   "from": "compiler-design:13",
+   "to": "compiler-design:6",
+   "ideas": 1
+  },
+  {
+   "from": "compiler-design:13",
+   "to": "compiler-design:9",
+   "ideas": 1
+  },
+  {
+   "from": "compiler-design:2",
+   "to": "compiler-design:1",
+   "ideas": 1
+  },
+  {
+   "from": "compiler-design:3",
+   "to": "compiler-design:2",
+   "ideas": 1
+  },
+  {
+   "from": "compiler-design:4",
+   "to": "compiler-design:3",
+   "ideas": 4
+  },
+  {
+   "from": "compiler-design:5",
+   "to": "compiler-design:3",
+   "ideas": 2
+  },
+  {
+   "from": "compiler-design:5",
+   "to": "compiler-design:4",
+   "ideas": 1
+  },
+  {
+   "from": "compiler-design:6",
+   "to": "compiler-design:5",
+   "ideas": 2
+  },
+  {
+   "from": "compiler-design:7",
+   "to": "compiler-design:1",
+   "ideas": 1
+  },
+  {
+   "from": "compiler-design:8",
+   "to": "compiler-design:6",
+   "ideas": 3
+  },
+  {
+   "from": "compiler-design:9",
+   "to": "compiler-design:8",
+   "ideas": 3
+  }
+ ]
 }

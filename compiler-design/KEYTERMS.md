@@ -135,3 +135,39 @@
 - **constant propagation** ([§9.6](chapters/09-code-optimization-and-data-flow.md#96-available-expressions-and-constant-propagation)): Constant propagation replaces a variable with a constant when every path gives it that same constant (Dragon Book 9.4).
 - **dominator** ([§9.7](chapters/09-code-optimization-and-data-flow.md#97-dominators-and-natural-loops)): Node d dominates node n (d dom n) if every path from ENTRY to n goes through d.
 - **natural loop** ([§9.7](chapters/09-code-optimization-and-data-flow.md#97-dominators-and-natural-loops)): The natural loop of a back edge n → h is h (the header) plus every node that can reach n without going through h.
+
+## Chapter 10: Cheat sheets
+
+- **cheat sheet** ([§10.1](chapters/10-cheat-sheets.md#101-cheat-sheet-phases-and-lexical-analysis)): Each cheat sheet in this chapter is one screen you read the night before the exam.
+- **LL(1) cheat sheet** ([§10.2](chapters/10-cheat-sheets.md#102-cheat-sheet-grammars-first-follow-and-ll1)): Grammars (§3.1, §3.2) - One parse tree ↔ one leftmost derivation ↔ one rightmost derivation. - Ambiguous = some string has two parse trees (two ...
+- **LR cheat sheet** ([§10.3](chapters/10-cheat-sheets.md#103-cheat-sheet-the-lr-family)): - Bottom-up = rightmost derivation in reverse.
+- **SDT cheat sheet** ([§10.4](chapters/10-cheat-sheets.md#104-cheat-sheet-syntax-directed-translation)): SDT = actions placed at positions inside bodies (§5.1, §5.4). - Synthesized: computed at the head from children (flows up).
+- **intermediate code cheat sheet** ([§10.5](chapters/10-cheat-sheets.md#105-cheat-sheet-intermediate-code)): `((a+a)+(a+a))+((a+a)+(a+a))`: DAG 4. - TAC: at most one operator on the right; forms `x = y op z`, `x = op y`, `x = y`, ...
+- **run-time cheat sheet** ([§10.6](chapters/10-cheat-sheets.md#106-cheat-sheet-run-time-environments)): Static allocation forbids recursion and dynamic sizes. - Activation record: actual parameters, return value, control link (caller's frame), access link (enclosing scope's frame), saved status ...
+- **back-end cheat sheet** ([§10.7](chapters/10-cheat-sheets.md#107-cheat-sheet-code-generation-and-optimization)): Blocks (§8.1): leaders = first instruction, every jump target, every instruction after a jump.
+
+## Chapter 11: Flashcards
+
+- **flashcard** ([§11.1](chapters/11-flashcards.md#111-flashcards-phases-and-lexing)): (no definition found)
+- **parsing flashcard** ([§11.2](chapters/11-flashcards.md#112-flashcards-parsing)): (no definition found)
+- **translation flashcard** ([§11.3](chapters/11-flashcards.md#113-flashcards-translation-and-intermediate-code)): (no definition found)
+- **run-time flashcard** ([§11.4](chapters/11-flashcards.md#114-flashcards-run-time)): (no definition found)
+- **back-end flashcard** ([§11.5](chapters/11-flashcards.md#115-flashcards-back-end-and-optimization)): (no definition found)
+
+## Chapter 12: GATE-pattern solved problems
+
+- **GATE lexing pattern** ([§12.1](chapters/12-gate-pattern-solved-problems.md#121-solved-lexical-analysis)): Every problem in this chapter follows a GATE lexing pattern or its cousins: a pattern that has appeared in GATE CS papers again and again, ...
+- **GATE LL pattern** ([§12.2](chapters/12-gate-pattern-solved-problems.md#122-solved-grammars-first-follow-and-ll1)): The GATE LL pattern: compute one FIRST or FOLLOW set, fill one table cell, or decide LL(1).
+- **GATE LR pattern** ([§12.3](chapters/12-gate-pattern-solved-problems.md#123-solved-the-lr-family)): The GATE LR pattern: count states or items, place a grammar in the hierarchy, find a conflict, or say what YACC does.
+- **GATE SDT pattern** ([§12.4](chapters/12-gate-pattern-solved-problems.md#124-solved-syntax-directed-translation)): The GATE SDT pattern: "what does this print / evaluate to?" or "which SDD is L-attributed?".
+- **GATE intermediate-code pattern** ([§12.5](chapters/12-gate-pattern-solved-problems.md#125-solved-intermediate-code-and-basic-blocks)): The GATE intermediate-code pattern: count DAG nodes, temporaries, quadruples or triples, SSA versions, basic blocks; compute an array address.
+- **GATE run-time pattern** ([§12.6](chapters/12-gate-pattern-solved-problems.md#126-solved-run-time-and-parameter-passing)): The GATE run-time pattern: predict output under static vs dynamic scope or under four parameter-passing methods, or count activations and stack depth.
+- **GATE data-flow pattern** ([§12.7](chapters/12-gate-pattern-solved-problems.md#127-solved-optimization-and-data-flow)): The GATE data-flow pattern: live variables at a point, reaching definitions, available expressions, minimum registers, or naming an optimization.
+
+## Chapter 13: Semester exam survival
+
+- **long-answer structure** ([§13.1](chapters/13-semester-exam-survival.md#131-how-to-write-a-long-answer-that-scores)): The same knowledge scores very differently depending on the long-answer structure you use.
+- **front-end model answer** ([§13.2](chapters/13-semester-exam-survival.md#132-model-answers-front-end)): Each front-end model answer below is written the way to write it in the exam: skeleton first, then the content you should put in each ...
+- **parsing model answer** ([§13.3](chapters/13-semester-exam-survival.md#133-model-answers-parsing)): Every parsing model answer has the same backbone: transform the grammar if needed, compute sets, build the table, decide, then parse a string.
+- **translation model answer** ([§13.4](chapters/13-semester-exam-survival.md#134-model-answers-translation-and-intermediate-code)): (no definition found)
+- **back-end model answer** ([§13.5](chapters/13-semester-exam-survival.md#135-model-answers-run-time-code-generation-and-optimization)): (no definition found)
