@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 344 944" width="344" height="944" role="img" aria-labelledby="flow-graph-t flow-graph-d" data-kind="flow" data-count="8">
+<title id="flow-graph-t">Flow graph of the matrix code</title>
+<desc id="flow-graph-d">Flow chart, top to bottom. ENTRY leads to B1 i = 1. B1 i = 1 leads to B2 j = 1. B2 j = 1 leads to B3 lines 3 to 9, also loops to itself. B3 lines 3 to 9, also loops to itself leads to B4 lines 10 to 11 (j &gt; 10). B4 lines 10 to 11 leads back to B2 j = 1 (i &lt;= 10). B4 lines 10 to 11 leads to B5 i = 1 (i &gt; 10). B5 i = 1 leads to B6 lines 13 to 17, also loops to itself. B6 lines 13 to 17, also loops to itself leads to EXIT (i &gt; 10).</desc>
+<style>.bg{fill:#E6ECF0}.sh{fill:#000000}.box{fill:#FFFFFF;stroke:#000000;stroke-width:2.5}.hot{fill:#FFE600;stroke:#000000;stroke-width:4.5}.mut{fill:#CDD5DC;stroke:#000000;stroke-width:2.5;stroke-dasharray:6 4}.band{fill:#F6F8FA;stroke:#000000;stroke-width:2.5}.note{fill:#FFFFFF;stroke:#000000;stroke-width:1.5}.deco{stroke:#000000;fill:none;stroke-width:2}.ek{stroke:#000000;fill:none;stroke-width:2}.er{stroke:#D92B2B;fill:none;stroke-width:3}.eb{stroke:#1F4BFF;fill:none;stroke-dasharray:7 5;stroke-width:2}.ep{stroke:#1F4BFF;fill:none;stroke-dasharray:7 5;stroke-width:2}.hk{fill:#000000}.hr{fill:#D92B2B}.hb{fill:#1F4BFF}.hp{stroke:#1F4BFF;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:2.5}.dot{fill:#1F4BFF}.tick{fill:#000000}.life{stroke:#3B4651;fill:none;stroke-dasharray:4 5;stroke-width:1.5}.plate{fill:#E6ECF0}.plateb{fill:#F6F8FA}.ink{fill:#000000}.soft{fill:#3B4651}.hink{fill:#000000}.t{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:15px;font-weight:600}.s{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:13px;font-weight:600}.tt{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:17px;font-weight:700}.m{font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace}@media (prefers-color-scheme:dark){svg:not([data-theme="light"]) .bg{fill:#08090B}svg:not([data-theme="light"]) .sh{fill:#000000}svg:not([data-theme="light"]) .box{fill:#121417;stroke:#E8E5DE}svg:not([data-theme="light"]) .hot{fill:#F2D13A;stroke:#E8E5DE}svg:not([data-theme="light"]) .mut{fill:#0E1013;stroke:#E8E5DE}svg:not([data-theme="light"]) .band{fill:#1D2025;stroke:#E8E5DE}svg:not([data-theme="light"]) .note{fill:#121417;stroke:#E8E5DE}svg:not([data-theme="light"]) .deco{stroke:#E8E5DE}svg:not([data-theme="light"]) .ek{stroke:#E8E5DE}svg:not([data-theme="light"]) .er{stroke:#FF7B72}svg:not([data-theme="light"]) .eb{stroke:#8EA6FF}svg:not([data-theme="light"]) .ep{stroke:#8EA6FF}svg:not([data-theme="light"]) .hk{fill:#E8E5DE}svg:not([data-theme="light"]) .hr{fill:#FF7B72}svg:not([data-theme="light"]) .hb{fill:#8EA6FF}svg:not([data-theme="light"]) .hp{stroke:#8EA6FF}svg:not([data-theme="light"]) .dot{fill:#8EA6FF}svg:not([data-theme="light"]) .tick{fill:#E8E5DE}svg:not([data-theme="light"]) .life{stroke:#A7AEB7}svg:not([data-theme="light"]) .plate{fill:#08090B}svg:not([data-theme="light"]) .plateb{fill:#1D2025}svg:not([data-theme="light"]) .ink{fill:#E8E5DE}svg:not([data-theme="light"]) .soft{fill:#A7AEB7}svg:not([data-theme="light"]) .hink{fill:#000000}}svg[data-theme="dark"] .bg{fill:#08090B}svg[data-theme="dark"] .sh{fill:#000000}svg[data-theme="dark"] .box{fill:#121417;stroke:#E8E5DE}svg[data-theme="dark"] .hot{fill:#F2D13A;stroke:#E8E5DE}svg[data-theme="dark"] .mut{fill:#0E1013;stroke:#E8E5DE}svg[data-theme="dark"] .band{fill:#1D2025;stroke:#E8E5DE}svg[data-theme="dark"] .note{fill:#121417;stroke:#E8E5DE}svg[data-theme="dark"] .deco{stroke:#E8E5DE}svg[data-theme="dark"] .ek{stroke:#E8E5DE}svg[data-theme="dark"] .er{stroke:#FF7B72}svg[data-theme="dark"] .eb{stroke:#8EA6FF}svg[data-theme="dark"] .ep{stroke:#8EA6FF}svg[data-theme="dark"] .hk{fill:#E8E5DE}svg[data-theme="dark"] .hr{fill:#FF7B72}svg[data-theme="dark"] .hb{fill:#8EA6FF}svg[data-theme="dark"] .hp{stroke:#8EA6FF}svg[data-theme="dark"] .dot{fill:#8EA6FF}svg[data-theme="dark"] .tick{fill:#E8E5DE}svg[data-theme="dark"] .life{stroke:#A7AEB7}svg[data-theme="dark"] .plate{fill:#08090B}svg[data-theme="dark"] .plateb{fill:#1D2025}svg[data-theme="dark"] .ink{fill:#E8E5DE}svg[data-theme="dark"] .soft{fill:#A7AEB7}svg[data-theme="dark"] .hink{fill:#000000}</style>
+<rect class="bg" data-role="bg" x="0" y="0" width="344" height="944"/>
+<rect class="sh" data-role="shadow" data-for="entry" x="68" y="68" width="128" height="48" rx="24"/>
+<rect class="box" data-role="node" data-id="entry" data-shape="pill" x="64" y="64" width="128" height="48" rx="24"/>
+<rect class="sh" data-role="shadow" data-for="b1" x="76" y="164" width="112" height="48"/>
+<rect class="box" data-role="node" data-id="b1" data-shape="box" x="72" y="160" width="112" height="48"/>
+<rect class="sh" data-role="shadow" data-for="b2" x="76" y="260" width="112" height="48"/>
+<rect class="box" data-role="node" data-id="b2" data-shape="box" x="72" y="256" width="112" height="48"/>
+<rect class="sh" data-role="shadow" data-for="b3" x="36" y="356" width="192" height="64"/>
+<rect class="box" data-role="node" data-id="b3" data-shape="box" x="32" y="352" width="192" height="64"/>
+<rect class="sh" data-role="shadow" data-for="b4" x="44" y="500" width="176" height="48"/>
+<rect class="box" data-role="node" data-id="b4" data-shape="box" x="40" y="496" width="176" height="48"/>
+<rect class="sh" data-role="shadow" data-for="b5" x="68" y="628" width="128" height="48"/>
+<rect class="box" data-role="node" data-id="b5" data-shape="box" x="64" y="624" width="128" height="48"/>
+<rect class="sh" data-role="shadow" data-for="b6" x="36" y="724" width="192" height="64"/>
+<rect class="box" data-role="node" data-id="b6" data-shape="box" x="32" y="720" width="192" height="64"/>
+<rect class="sh" data-role="shadow" data-for="exit" x="76" y="868" width="112" height="48" rx="24"/>
+<rect class="box" data-role="node" data-id="exit" data-shape="pill" x="72" y="864" width="112" height="48" rx="24"/>
+<path class="ek" data-role="edge" data-id="e1" data-from="entry" data-to="b1" d="M128 116L128 151"/>
+<path class="hk" data-role="head" data-for="e1" d="M128 160L123 150L133 150Z"/>
+<path class="ek" data-role="edge" data-id="e2" data-from="b1" data-to="b2" d="M128 212L128 247"/>
+<path class="hk" data-role="head" data-for="e2" d="M128 256L123 246L133 246Z"/>
+<path class="ek" data-role="edge" data-id="e3" data-from="b2" data-to="b3" d="M128 308L128 343"/>
+<path class="hk" data-role="head" data-for="e3" d="M128 352L123 342L133 342Z"/>
+<path class="ek" data-role="edge" data-id="e4" data-from="b3" data-to="b4" d="M128 420L128 487"/>
+<path class="hk" data-role="head" data-for="e4" d="M128 496L123 486L133 486Z"/>
+<path class="ek" data-role="edge" data-id="e5" data-from="b4" data-to="b2" d="M220 520L288 520L288 280L197 280"/>
+<path class="hk" data-role="head" data-for="e5" d="M188 280L198 275L198 285Z"/>
+<path class="ek" data-role="edge" data-id="e6" data-from="b4" data-to="b5" d="M128 548L128 615"/>
+<path class="hk" data-role="head" data-for="e6" d="M128 624L123 614L133 614Z"/>
+<path class="ek" data-role="edge" data-id="e7" data-from="b5" data-to="b6" d="M128 676L128 711"/>
+<path class="hk" data-role="head" data-for="e7" d="M128 720L123 710L133 710Z"/>
+<path class="ek" data-role="edge" data-id="e8" data-from="b6" data-to="exit" d="M128 788L128 855"/>
+<path class="hk" data-role="head" data-for="e8" d="M128 864L123 854L133 854Z"/>
+<text class="tt ink" data-role="title" data-id="title"><tspan x="24" y="41">Flow graph of the matrix code</tspan></text>
+<text class="t ink" data-role="label" data-id="entry" data-in="entry" text-anchor="middle"><tspan x="128" y="93.2">ENTRY</tspan></text>
+<text class="t ink" data-role="label" data-id="b1" data-in="b1" text-anchor="middle"><tspan x="128" y="189.2">B1 <tspan class="m">i = 1</tspan></tspan></text>
+<text class="t ink" data-role="label" data-id="b2" data-in="b2" text-anchor="middle"><tspan x="128" y="285.2">B2 <tspan class="m">j = 1</tspan></tspan></text>
+<text class="t ink" data-role="label" data-id="b3" data-in="b3" text-anchor="middle"><tspan x="128" y="379.5">B3 lines 3 to 9,</tspan><tspan x="128" y="399">also loops to itself</tspan></text>
+<text class="t ink" data-role="label" data-id="b4" data-in="b4" text-anchor="middle"><tspan x="128" y="525.2">B4 lines 10 to 11</tspan></text>
+<text class="t ink" data-role="label" data-id="b5" data-in="b5" text-anchor="middle"><tspan x="128" y="653.2">B5 <tspan class="m">i = 1</tspan></tspan></text>
+<text class="t ink" data-role="label" data-id="b6" data-in="b6" text-anchor="middle"><tspan x="128" y="747.5">B6 lines 13 to 17,</tspan><tspan x="128" y="767">also loops to itself</tspan></text>
+<text class="t ink" data-role="label" data-id="exit" data-in="exit" text-anchor="middle"><tspan x="128" y="893.2">EXIT</tspan></text>
+<rect class="plate" data-role="plate" data-for="e4" x="103.4" y="445.6" width="49.1" height="20.9"/>
+<text class="s ink" data-role="label" data-id="e4" text-anchor="middle"><tspan x="128" y="460.6">j &gt; 10</tspan></text>
+<rect class="plate" data-role="plate" data-for="e5" x="258.4" y="389.6" width="59.3" height="20.9"/>
+<text class="s ink" data-role="label" data-id="e5" text-anchor="middle"><tspan x="288" y="404.6">i &lt;= 10</tspan></text>
+<rect class="plate" data-role="plate" data-for="e6" x="103.4" y="573.5" width="49.1" height="20.9"/>
+<text class="s ink" data-role="label" data-id="e6" text-anchor="middle"><tspan x="128" y="588.5">i &gt; 10</tspan></text>
+<rect class="plate" data-role="plate" data-for="e8" x="103.4" y="813.5" width="49.1" height="20.9"/>
+<text class="s ink" data-role="label" data-id="e8" text-anchor="middle"><tspan x="128" y="828.5">i &gt; 10</tspan></text>
+</svg>

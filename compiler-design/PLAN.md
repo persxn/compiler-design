@@ -45,37 +45,37 @@ kind: system
 4.8 Practice: the full LR workout | practice | level: 3
 
 ### 5 Syntax-directed translation
-5.1 Attributes: a backpack for every grammar symbol | teaches: sdd, synthesized-attribute, inherited-attribute
-5.2 Annotated parse trees and dependency graphs | teaches: annotated-tree, dependency-graph
-5.3 S-attributed and L-attributed definitions | teaches: s-attributed, l-attributed
-5.4 Translation schemes: actions inside productions | teaches: sdt-scheme, embedded-action
+5.1 Attributes: a backpack for every grammar symbol | short | teaches: sdd, synthesized-attribute, inherited-attribute
+5.2 Annotated parse trees and dependency graphs | short | teaches: annotated-tree, dependency-graph
+5.3 S-attributed and L-attributed definitions | short | teaches: s-attributed, l-attributed
+5.4 Translation schemes: actions inside productions | short | teaches: sdt-scheme, embedded-action
 5.5 Type checking and type expressions | short | teaches: type-checking, type-expression
 5.6 Practice: run the translator by hand | practice | level: 3
 
 ### 6 Intermediate code
-6.1 Syntax trees and DAGs | teaches: syntax-tree, expression-dag
-6.2 Three-address code | teaches: three-address-code
+6.1 Syntax trees and DAGs | short | teaches: syntax-tree, expression-dag
+6.2 Three-address code | short | teaches: three-address-code
 6.3 Quadruples, triples and indirect triples | short | teaches: quadruple, triple, indirect-triple
 6.4 Static single assignment | short | teaches: ssa
 6.5 Translating array references | short | teaches: array-addressing
-6.6 Boolean expressions, jumps and backpatching | teaches: short-circuit, backpatching
+6.6 Boolean expressions, jumps and backpatching | short | teaches: short-circuit, backpatching
 6.7 Practice: from source to three-address code | practice | level: 3
 
 ## Part III · The back end
 
 ### 7 Run-time environments
 7.1 Where a running program keeps things | short | teaches: storage-layout, static-allocation
-7.2 Activation records and the call stack | teaches: activation-record, activation-tree | fig
-7.3 Static scope and dynamic scope | teaches: static-scope, dynamic-scope
+7.2 Activation records and the call stack | short | teaches: activation-record, activation-tree | fig
+7.3 Static scope and dynamic scope | short | teaches: static-scope, dynamic-scope
 7.4 Reaching non-local names: access links and displays | short | teaches: access-link, display
-7.5 Parameter passing | teaches: call-by-value, call-by-reference, call-by-value-result, call-by-name
+7.5 Parameter passing | short | teaches: call-by-value, call-by-reference, call-by-value-result, call-by-name
 7.6 The heap and garbage collection | short | teaches: heap-allocation, garbage-collection
 7.7 Practice: trace the stack | practice | level: 3
 
 ### 8 Basic blocks and code generation
-8.1 Basic blocks and flow graphs | teaches: leader, basic-block, flow-graph | fig
-8.2 Optimizing a block with a DAG | teaches: block-dag
-8.3 A simple code generator | teaches: next-use, register-descriptor
+8.1 Basic blocks and flow graphs | short | teaches: leader, basic-block, flow-graph | fig
+8.2 Optimizing a block with a DAG | short | teaches: block-dag
+8.3 A simple code generator | short | teaches: next-use, register-descriptor
 8.4 How many registers? Sethi-Ullman numbering | short | teaches: sethi-ullman
 8.5 Register allocation by graph coloring | short | teaches: interference-graph
 8.6 Peephole optimization | short | teaches: peephole
