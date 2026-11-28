@@ -3,36 +3,67 @@
 
 ## A
 
+- activation record: [7.2](chapters/07-run-time-environments.md#72-activation-records-and-the-call-stack)
+- activation tree: [7.2](chapters/07-run-time-environments.md#72-activation-records-and-the-call-stack)
 - ambiguous grammar: [3.2](chapters/03-grammars-and-top-down-parsing.md#32-ambiguity-and-how-to-get-rid-of-it)
+- annotated parse tree: [5.2](chapters/05-syntax-directed-translation.md#52-annotated-parse-trees-and-dependency-graphs)
+- available expressions: [9.6](chapters/09-code-optimization-and-data-flow.md#96-available-expressions-and-constant-propagation)
 
 ## B
 
+- backpatching: [6.6](chapters/06-intermediate-code.md#66-boolean-expressions-jumps-and-backpatching)
+- basic block: [8.1](chapters/08-basic-blocks-and-code-generation.md#81-basic-blocks-and-flow-graphs)
 - bootstrapping: [1.5](chapters/01-what-a-compiler-does.md#15-bootstrapping-and-cross-compilers)
 - buffer pair: [2.7](chapters/02-lexical-analysis.md#27-lex-input-buffering-and-lexical-errors)
 
 ## C
 
+- call by name: [7.5](chapters/07-run-time-environments.md#75-parameter-passing)
+- call by reference: [7.5](chapters/07-run-time-environments.md#75-parameter-passing)
+- call by value: [7.5](chapters/07-run-time-environments.md#75-parameter-passing)
+- call by value-result: [7.5](chapters/07-run-time-environments.md#75-parameter-passing)
 - canonical LR(1) table: [4.4](chapters/04-bottom-up-parsing.md#44-canonical-lr1)
 - CLOSURE: [4.2](chapters/04-bottom-up-parsing.md#42-lr0-items-and-the-canonical-automaton)
+- code area: [7.1](chapters/07-run-time-environments.md#71-where-a-running-program-keeps-things)
+- common subexpression elimination: [9.1](chapters/09-code-optimization-and-data-flow.md#91-the-optimizers-toolbox)
 - compiler: [1.1](chapters/01-what-a-compiler-does.md#11-one-lines-journey-through-a-compiler)
+- constant folding: [9.1](chapters/09-code-optimization-and-data-flow.md#91-the-optimizers-toolbox)
+- constant propagation: [9.6](chapters/09-code-optimization-and-data-flow.md#96-available-expressions-and-constant-propagation)
 - context-free grammar: [3.1](chapters/03-grammars-and-top-down-parsing.md#31-grammars-derivations-and-parse-trees)
+- copy propagation: [9.1](chapters/09-code-optimization-and-data-flow.md#91-the-optimizers-toolbox)
 - cross compiler: [1.5](chapters/01-what-a-compiler-does.md#15-bootstrapping-and-cross-compilers)
 
 ## D
 
+- DAG of a basic block: [8.2](chapters/08-basic-blocks-and-code-generation.md#82-optimizing-a-block-with-a-dag)
+- data-flow framework: [9.3](chapters/09-code-optimization-and-data-flow.md#93-data-flow-analysis-one-recipe-for-many-questions)
+- dead code elimination: [9.1](chapters/09-code-optimization-and-data-flow.md#91-the-optimizers-toolbox)
+- dependency graph: [5.2](chapters/05-syntax-directed-translation.md#52-annotated-parse-trees-and-dependency-graphs)
 - derivation: [3.1](chapters/03-grammars-and-top-down-parsing.md#31-grammars-derivations-and-parse-trees)
 - DFA minimization: [2.6](chapters/02-lexical-analysis.md#26-making-the-dfa-as-small-as-possible)
+- directed acyclic graph: [6.1](chapters/06-intermediate-code.md#61-syntax-trees-and-dags)
+- display: [7.4](chapters/07-run-time-environments.md#74-reaching-non-local-names-access-links-and-displays)
+- dominator: [9.7](chapters/09-code-optimization-and-data-flow.md#97-dominators-and-natural-loops)
+- dynamic scope: [7.3](chapters/07-run-time-environments.md#73-static-scope-and-dynamic-scope)
 
 ## E
 
+- embedded action: [5.4](chapters/05-syntax-directed-translation.md#54-translation-schemes-actions-inside-productions)
 - epsilon-closure: [2.5](chapters/02-lexical-analysis.md#25-from-an-nfa-to-a-dfa)
 - error recovery: [1.4](chapters/01-what-a-compiler-does.md#14-the-symbol-table-and-errors-in-every-phase)
 
 ## F
 
+- first fit: [7.6](chapters/07-run-time-environments.md#76-the-heap-and-garbage-collection)
 - FIRST set: [3.4](chapters/03-grammars-and-top-down-parsing.md#34-first-and-follow)
+- flow graph: [8.1](chapters/08-basic-blocks-and-code-generation.md#81-basic-blocks-and-flow-graphs)
 - FOLLOW set: [3.4](chapters/03-grammars-and-top-down-parsing.md#34-first-and-follow)
 - front end: [1.3](chapters/01-what-a-compiler-does.md#13-front-end-back-end-and-passes)
+
+## G
+
+- garbage collection: [7.6](chapters/07-run-time-environments.md#76-the-heap-and-garbage-collection)
+- gen set: [9.3](chapters/09-code-optimization-and-data-flow.md#93-data-flow-analysis-one-recipe-for-many-questions)
 
 ## H
 
@@ -40,18 +71,26 @@
 
 ## I
 
+- indirect triple: [6.3](chapters/06-intermediate-code.md#63-quadruples-triples-and-indirect-triples)
+- induction variable: [9.2](chapters/09-code-optimization-and-data-flow.md#92-loop-optimizations)
+- inherited attribute: [5.1](chapters/05-syntax-directed-translation.md#51-attributes-a-backpack-for-every-grammar-symbol)
+- interference graph: [8.5](chapters/08-basic-blocks-and-code-generation.md#85-register-allocation-by-graph-coloring)
 - interpreter: [1.2](chapters/01-what-a-compiler-does.md#12-compilers-interpreters-and-their-helpers)
 
 ## L
 
+- L-attributed definition: [5.3](chapters/05-syntax-directed-translation.md#53-s-attributed-and-l-attributed-definitions)
 - LALR(1): [4.5](chapters/04-bottom-up-parsing.md#45-lalr1-merging-look-alike-states)
+- leader: [8.1](chapters/08-basic-blocks-and-code-generation.md#81-basic-blocks-and-flow-graphs)
 - left factoring: [3.3](chapters/03-grammars-and-top-down-parsing.md#33-left-recursion-and-left-factoring)
 - left recursion: [3.3](chapters/03-grammars-and-top-down-parsing.md#33-left-recursion-and-left-factoring)
 - Lex: [2.7](chapters/02-lexical-analysis.md#27-lex-input-buffering-and-lexical-errors)
 - lexeme: [2.1](chapters/02-lexical-analysis.md#21-tokens-lexemes-and-patterns)
 - lexical error: [2.7](chapters/02-lexical-analysis.md#27-lex-input-buffering-and-lexical-errors)
+- live variable analysis: [9.5](chapters/09-code-optimization-and-data-flow.md#95-live-variables)
 - LL(1) condition: [3.5](chapters/03-grammars-and-top-down-parsing.md#35-building-the-ll1-table)
 - LL(1) parsing table: [3.5](chapters/03-grammars-and-top-down-parsing.md#35-building-the-ll1-table)
+- loop-invariant code motion: [9.2](chapters/09-code-optimization-and-data-flow.md#92-loop-optimizations)
 - LR(0) grammar: [4.3](chapters/04-bottom-up-parsing.md#43-lr0-and-slr1-tables)
 - LR(0) item: [4.2](chapters/04-bottom-up-parsing.md#42-lr0-items-and-the-canonical-automaton)
 - LR(0) parsing table: [4.3](chapters/04-bottom-up-parsing.md#43-lr0-and-slr1-tables)
@@ -60,6 +99,12 @@
 ## M
 
 - maximal munch: [2.2](chapters/02-lexical-analysis.md#22-counting-tokens-like-a-gate-examiner)
+
+## N
+
+- natural loop: [9.7](chapters/09-code-optimization-and-data-flow.md#97-dominators-and-natural-loops)
+- nesting depth: [7.4](chapters/07-run-time-environments.md#74-reaching-non-local-names-access-links-and-displays)
+- next-use information: [8.3](chapters/08-basic-blocks-and-code-generation.md#83-a-simple-code-generator)
 
 ## O
 
@@ -71,28 +116,51 @@
 - parser hierarchy: [4.6](chapters/04-bottom-up-parsing.md#46-the-power-ladder)
 - pass: [1.3](chapters/01-what-a-compiler-does.md#13-front-end-back-end-and-passes)
 - pattern: [2.1](chapters/02-lexical-analysis.md#21-tokens-lexemes-and-patterns)
+- peephole optimization: [8.6](chapters/08-basic-blocks-and-code-generation.md#86-peephole-optimization)
 - phase: [1.1](chapters/01-what-a-compiler-does.md#11-one-lines-journey-through-a-compiler)
 - precedence: [3.2](chapters/03-grammars-and-top-down-parsing.md#32-ambiguity-and-how-to-get-rid-of-it)
 - predictive parsing trace: [3.6](chapters/03-grammars-and-top-down-parsing.md#36-recursive-descent-and-the-predictive-parsing-loop)
 - preprocessor: [1.2](chapters/01-what-a-compiler-does.md#12-compilers-interpreters-and-their-helpers)
 
+## Q
+
+- quadruple: [6.3](chapters/06-intermediate-code.md#63-quadruples-triples-and-indirect-triples)
+
 ## R
 
+- reaching definitions: [9.4](chapters/09-code-optimization-and-data-flow.md#94-reaching-definitions)
 - recursive descent: [3.6](chapters/03-grammars-and-top-down-parsing.md#36-recursive-descent-and-the-predictive-parsing-loop)
 - reduce/reduce conflict from merging: [4.5](chapters/04-bottom-up-parsing.md#45-lalr1-merging-look-alike-states)
+- register descriptor: [8.3](chapters/08-basic-blocks-and-code-generation.md#83-a-simple-code-generator)
 - regular expression: [2.3](chapters/02-lexical-analysis.md#23-regular-expressions-and-regular-definitions)
+- row-major order: [6.5](chapters/06-intermediate-code.md#65-translating-array-references)
 
 ## S
 
+- S-attributed definition: [5.3](chapters/05-syntax-directed-translation.md#53-s-attributed-and-l-attributed-definitions)
+- Sethi-Ullman numbering: [8.4](chapters/08-basic-blocks-and-code-generation.md#84-how-many-registers-sethi-ullman-numbering)
 - shift-reduce parsing: [4.1](chapters/04-bottom-up-parsing.md#41-shift-reduce-and-handles)
+- short-circuit evaluation: [6.6](chapters/06-intermediate-code.md#66-boolean-expressions-jumps-and-backpatching)
 - SLR(1) parsing table: [4.3](chapters/04-bottom-up-parsing.md#43-lr0-and-slr1-tables)
+- static allocation: [7.1](chapters/07-run-time-environments.md#71-where-a-running-program-keeps-things)
+- static scope: [7.3](chapters/07-run-time-environments.md#73-static-scope-and-dynamic-scope)
+- static single-assignment form: [6.4](chapters/06-intermediate-code.md#64-static-single-assignment)
+- strength reduction: [9.2](chapters/09-code-optimization-and-data-flow.md#92-loop-optimizations)
 - subset construction: [2.5](chapters/02-lexical-analysis.md#25-from-an-nfa-to-a-dfa)
 - symbol table: [1.4](chapters/01-what-a-compiler-does.md#14-the-symbol-table-and-errors-in-every-phase)
+- syntax tree: [6.1](chapters/06-intermediate-code.md#61-syntax-trees-and-dags)
+- syntax-directed definition: [5.1](chapters/05-syntax-directed-translation.md#51-attributes-a-backpack-for-every-grammar-symbol)
+- syntax-directed translation scheme: [5.4](chapters/05-syntax-directed-translation.md#54-translation-schemes-actions-inside-productions)
+- synthesized attribute: [5.1](chapters/05-syntax-directed-translation.md#51-attributes-a-backpack-for-every-grammar-symbol)
 
 ## T
 
 - Thompson's construction: [2.4](chapters/02-lexical-analysis.md#24-from-a-regular-expression-to-an-nfa)
+- three-address code: [6.2](chapters/06-intermediate-code.md#62-three-address-code)
 - token: [2.1](chapters/02-lexical-analysis.md#21-tokens-lexemes-and-patterns)
+- triple: [6.3](chapters/06-intermediate-code.md#63-quadruples-triples-and-indirect-triples)
+- type checking: [5.5](chapters/05-syntax-directed-translation.md#55-type-checking-and-type-expressions)
+- type expression: [5.5](chapters/05-syntax-directed-translation.md#55-type-checking-and-type-expressions)
 
 ## Y
 

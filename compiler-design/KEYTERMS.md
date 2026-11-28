@@ -61,3 +61,77 @@
 - **parser hierarchy** ([§4.6](chapters/04-bottom-up-parsing.md#46-the-power-ladder)): For grammars:
 - **operator precedence parsing** ([§4.7](chapters/04-bottom-up-parsing.md#47-operator-precedence-and-yaccs-tie-breaking)): An operator grammar has no ε-productions and no body with two adjacent nonterminals (`E → E + E` is fine, `E → E E` is ...
 - **YACC conflict resolution** ([§4.7](chapters/04-bottom-up-parsing.md#47-operator-precedence-and-yaccs-tie-breaking)): (no definition found)
+
+## Chapter 5: Syntax-directed translation
+
+- **syntax-directed definition** ([§5.1](chapters/05-syntax-directed-translation.md#51-attributes-a-backpack-for-every-grammar-symbol)): Then attach to each production a semantic rule saying how to fill the backpacks of the symbols in that production.
+- **synthesized attribute** ([§5.1](chapters/05-syntax-directed-translation.md#51-attributes-a-backpack-for-every-grammar-symbol)): A synthesized attribute of a node is computed from its children (and itself).
+- **inherited attribute** ([§5.1](chapters/05-syntax-directed-translation.md#51-attributes-a-backpack-for-every-grammar-symbol)): An inherited attribute of a node is computed from its parent and siblings.
+- **annotated parse tree** ([§5.2](chapters/05-syntax-directed-translation.md#52-annotated-parse-trees-and-dependency-graphs)): An annotated parse tree is a parse tree with the attribute values written at each node.
+- **dependency graph** ([§5.2](chapters/05-syntax-directed-translation.md#52-annotated-parse-trees-and-dependency-graphs)): Draw a dependency graph: one node per attribute instance in the tree, and an arrow from b to c whenever c's rule uses b.
+- **S-attributed definition** ([§5.3](chapters/05-syntax-directed-translation.md#53-s-attributed-and-l-attributed-definitions)): (no definition found)
+- **L-attributed definition** ([§5.3](chapters/05-syntax-directed-translation.md#53-s-attributed-and-l-attributed-definitions)): (no definition found)
+- **syntax-directed translation scheme** ([§5.4](chapters/05-syntax-directed-translation.md#54-translation-schemes-actions-inside-productions)): A syntax-directed translation scheme (SDT) says *when*: it puts program fragments, called semantic actions, in braces at exact positions inside production bodies.
+- **embedded action** ([§5.4](chapters/05-syntax-directed-translation.md#54-translation-schemes-actions-inside-productions)): (no definition found)
+- **type checking** ([§5.5](chapters/05-syntax-directed-translation.md#55-type-checking-and-type-expressions)): Type checking is the semantic analyzer's main job: make sure every operator gets operands of acceptable types (Dragon Book 6.5).
+- **type expression** ([§5.5](chapters/05-syntax-directed-translation.md#55-type-checking-and-type-expressions)): Name equivalence treats each type *name* as distinct: with `typedef int A; typedef int B;`, A and B are equivalent structurally but not by name.
+
+## Chapter 6: Intermediate code
+
+- **syntax tree** ([§6.1](chapters/06-intermediate-code.md#61-syntax-trees-and-dags)): A syntax tree (abstract syntax tree, AST) keeps only what matters for meaning: each interior node is an operator and its children are its operands.
+- **directed acyclic graph** ([§6.1](chapters/06-intermediate-code.md#61-syntax-trees-and-dags)): A directed acyclic graph (DAG) builds each distinct subexpression once and lets every user point to it.
+- **three-address code** ([§6.2](chapters/06-intermediate-code.md#62-three-address-code)): Three-address code (TAC) is a list of instructions, each with at most one operator on the right side and at most three addresses (two operands, ...
+- **quadruple** ([§6.3](chapters/06-intermediate-code.md#63-quadruples-triples-and-indirect-triples)): Quadruples: four fields, `op, arg1, arg2, result`.
+- **triple** ([§6.3](chapters/06-intermediate-code.md#63-quadruples-triples-and-indirect-triples)): No result field: an instruction's result is referred to by its position in parentheses. | | op | arg1 | arg2 | |---|---|---|---| | 0 ...
+- **indirect triple** ([§6.3](chapters/06-intermediate-code.md#63-quadruples-triples-and-indirect-triples)): Indirect triples: the triples as above, plus a separate list of pointers giving the execution order: | instruction | points to | |---|---| | 35 ...
+- **static single-assignment form** ([§6.4](chapters/06-intermediate-code.md#64-static-single-assignment)): In static single-assignment form (SSA), every variable is assigned exactly once in the program text.
+- **row-major order** ([§6.5](chapters/06-intermediate-code.md#65-translating-array-references)): For a 2-D array stored row-major (row after row, as in C), with n₂ columns, element width w, and indexes starting at 0:
+- **short-circuit evaluation** ([§6.6](chapters/06-intermediate-code.md#66-boolean-expressions-jumps-and-backpatching)): This is short-circuit evaluation (jumping code): `B₁ || B₂` jumps to "true" as soon as B₁ is true, without evaluating B₂; `B₁ && B₂` jumps ...
+- **backpatching** ([§6.6](chapters/06-intermediate-code.md#66-boolean-expressions-jumps-and-backpatching)): Backpatching leaves the target blank, remembers the instruction in a list, and fills in all the blanks of a list at once when the target ...
+
+## Chapter 7: Run-time environments
+
+- **code area** ([§7.1](chapters/07-run-time-environments.md#71-where-a-running-program-keeps-things)): (no definition found)
+- **static allocation** ([§7.1](chapters/07-run-time-environments.md#71-where-a-running-program-keeps-things)): If every name's address is fixed at compile time, that is static allocation.
+- **activation record** ([§7.2](chapters/07-run-time-environments.md#72-activation-records-and-the-call-stack)): That room is the activation record (or frame), and the rooms are stacked: the newest call's room is on top, and returning removes it.
+- **activation tree** ([§7.2](chapters/07-run-time-environments.md#72-activation-records-and-the-call-stack)): Every run of a program has an activation tree: one node per call, children in the order they are called.
+- **static scope** ([§7.3](chapters/07-run-time-environments.md#73-static-scope-and-dynamic-scope)): Static scope (lexical scope): look in the source text.
+- **dynamic scope** ([§7.3](chapters/07-run-time-environments.md#73-static-scope-and-dynamic-scope)): Dynamic scope: look at the call history.
+- **nesting depth** ([§7.4](chapters/07-run-time-environments.md#74-reaching-non-local-names-access-links-and-displays)): In languages with nested functions (Pascal, ML, JavaScript, Python), a function may use variables of the function it is written inside.
+- **display** ([§7.4](chapters/07-run-time-environments.md#74-reaching-non-local-names-access-links-and-displays)): A display is an array d[1], d[2], ... where d[i] points to the most recent active frame at nesting depth i.
+- **call by value** ([§7.5](chapters/07-run-time-environments.md#75-parameter-passing)): (no definition found)
+- **call by reference** ([§7.5](chapters/07-run-time-environments.md#75-parameter-passing)): Two names for one location is called aliasing, and it causes the surprises.
+- **call by value-result** ([§7.5](chapters/07-run-time-environments.md#75-parameter-passing)): (no definition found)
+- **call by name** ([§7.5](chapters/07-run-time-environments.md#75-parameter-passing)): Implemented with a small hidden function called a thunk.
+- **first fit** ([§7.6](chapters/07-run-time-environments.md#76-the-heap-and-garbage-collection)): It lives on the heap, managed by a memory manager with two operations: allocate a block of a given size, and free it (Dragon Book ...
+- **garbage collection** ([§7.6](chapters/07-run-time-environments.md#76-the-heap-and-garbage-collection)): Garbage collection frees automatically any object the program can no longer reach from its root set (globals, stack variables, registers): - Reference counting: each object ...
+
+## Chapter 8: Basic blocks and code generation
+
+- **leader** ([§8.1](chapters/08-basic-blocks-and-code-generation.md#81-basic-blocks-and-flow-graphs)): A leader is the first instruction of a block.
+- **basic block** ([§8.1](chapters/08-basic-blocks-and-code-generation.md#81-basic-blocks-and-flow-graphs)): A basic block is a maximal sequence of consecutive instructions such that control can enter only at the first instruction and leave only at the ...
+- **flow graph** ([§8.1](chapters/08-basic-blocks-and-code-generation.md#81-basic-blocks-and-flow-graphs)): A flow graph has the blocks as nodes and an edge B → C when C can run immediately after B: either B ends in ...
+- **DAG of a basic block** ([§8.2](chapters/08-basic-blocks-and-code-generation.md#82-optimizing-a-block-with-a-dag)): The DAG of a basic block has (Dragon Book 8.5):
+- **next-use information** ([§8.3](chapters/08-basic-blocks-and-code-generation.md#83-a-simple-code-generator)): (no definition found)
+- **register descriptor** ([§8.3](chapters/08-basic-blocks-and-code-generation.md#83-a-simple-code-generator)): Two tables, updated after every instruction: - Register descriptor: for each register, which variables' values it currently holds. - Address descriptor: for each variable, where ...
+- **Sethi-Ullman numbering** ([§8.4](chapters/08-basic-blocks-and-code-generation.md#84-how-many-registers-sethi-ullman-numbering)): For an expression tree with no shared subexpressions, there is a neat way to find the minimum number of registers needed to evaluate it without ...
+- **interference graph** ([§8.5](chapters/08-basic-blocks-and-code-generation.md#85-register-allocation-by-graph-coloring)): Across a whole function, the standard method turns register allocation into coloring a graph (Dragon Book 8.8.4): 1.
+- **peephole optimization** ([§8.6](chapters/08-basic-blocks-and-code-generation.md#86-peephole-optimization)): After code generation, a cheap final polish: slide a small window (the peephole, a few instructions) over the target code and replace any pattern inside ...
+
+## Chapter 9: Code optimization and data-flow analysis
+
+- **common subexpression elimination** ([§9.1](chapters/09-code-optimization-and-data-flow.md#91-the-optimizers-toolbox)): (no definition found)
+- **constant folding** ([§9.1](chapters/09-code-optimization-and-data-flow.md#91-the-optimizers-toolbox)): (no definition found)
+- **copy propagation** ([§9.1](chapters/09-code-optimization-and-data-flow.md#91-the-optimizers-toolbox)): After the copy propagation above, if x is dead, `x = t3` goes.
+- **dead code elimination** ([§9.1](chapters/09-code-optimization-and-data-flow.md#91-the-optimizers-toolbox)): (no definition found)
+- **loop-invariant code motion** ([§9.2](chapters/09-code-optimization-and-data-flow.md#92-loop-optimizations)): (no definition found)
+- **induction variable** ([§9.2](chapters/09-code-optimization-and-data-flow.md#92-loop-optimizations)): A variable that changes by a fixed amount each iteration is an induction variable: the loop counter i (i = i + 1), and anything ...
+- **strength reduction** ([§9.2](chapters/09-code-optimization-and-data-flow.md#92-loop-optimizations)): (no definition found)
+- **data-flow framework** ([§9.3](chapters/09-code-optimization-and-data-flow.md#93-data-flow-analysis-one-recipe-for-many-questions)): Transfer function of a block: how the block changes the facts. 4.
+- **gen set** ([§9.3](chapters/09-code-optimization-and-data-flow.md#93-data-flow-analysis-one-recipe-for-many-questions)): (no definition found)
+- **reaching definitions** ([§9.4](chapters/09-code-optimization-and-data-flow.md#94-reaching-definitions)): A definition of x is an instruction that assigns x.
+- **live variable analysis** ([§9.5](chapters/09-code-optimization-and-data-flow.md#95-live-variables)): A variable x is live at point p if its value at p may be used along some path starting at p, before x is ...
+- **available expressions** ([§9.6](chapters/09-code-optimization-and-data-flow.md#96-available-expressions-and-constant-propagation)): (no definition found)
+- **constant propagation** ([§9.6](chapters/09-code-optimization-and-data-flow.md#96-available-expressions-and-constant-propagation)): Constant propagation replaces a variable with a constant when every path gives it that same constant (Dragon Book 9.4).
+- **dominator** ([§9.7](chapters/09-code-optimization-and-data-flow.md#97-dominators-and-natural-loops)): Node d dominates node n (d dom n) if every path from ENTRY to n goes through d.
+- **natural loop** ([§9.7](chapters/09-code-optimization-and-data-flow.md#97-dominators-and-natural-loops)): The natural loop of a back edge n → h is h (the header) plus every node that can reach n without going through h.

@@ -1,6 +1,12 @@
 # Chapter 5: Syntax-directed translation
 
 <!-- contents -->
+- [5.1 Attributes: a backpack for every grammar symbol](#51-attributes-a-backpack-for-every-grammar-symbol)
+- [5.2 Annotated parse trees and dependency graphs](#52-annotated-parse-trees-and-dependency-graphs)
+- [5.3 S-attributed and L-attributed definitions](#53-s-attributed-and-l-attributed-definitions)
+- [5.4 Translation schemes: actions inside productions](#54-translation-schemes-actions-inside-productions)
+- [5.5 Type checking and type expressions](#55-type-checking-and-type-expressions)
+- [5.6 Practice: run the translator by hand](#56-practice-run-the-translator-by-hand)
 <!-- /contents -->
 
 ## 5.1 Attributes: a backpack for every grammar symbol

@@ -1,6 +1,13 @@
 # Chapter 8: Basic blocks and code generation
 
 <!-- contents -->
+- [8.1 Basic blocks and flow graphs](#81-basic-blocks-and-flow-graphs)
+- [8.2 Optimizing a block with a DAG](#82-optimizing-a-block-with-a-dag)
+- [8.3 A simple code generator](#83-a-simple-code-generator)
+- [8.4 How many registers? Sethi-Ullman numbering](#84-how-many-registers-sethi-ullman-numbering)
+- [8.5 Register allocation by graph coloring](#85-register-allocation-by-graph-coloring)
+- [8.6 Peephole optimization](#86-peephole-optimization)
+- [8.7 Practice: from blocks to machine code](#87-practice-from-blocks-to-machine-code)
 <!-- /contents -->
 
 ## 8.1 Basic blocks and flow graphs

@@ -1,6 +1,13 @@
 # Chapter 6: Intermediate code
 
 <!-- contents -->
+- [6.1 Syntax trees and DAGs](#61-syntax-trees-and-dags)
+- [6.2 Three-address code](#62-three-address-code)
+- [6.3 Quadruples, triples and indirect triples](#63-quadruples-triples-and-indirect-triples)
+- [6.4 Static single assignment](#64-static-single-assignment)
+- [6.5 Translating array references](#65-translating-array-references)
+- [6.6 Boolean expressions, jumps and backpatching](#66-boolean-expressions-jumps-and-backpatching)
+- [6.7 Practice: from source to three-address code](#67-practice-from-source-to-three-address-code)
 <!-- /contents -->
 
 ## 6.1 Syntax trees and DAGs

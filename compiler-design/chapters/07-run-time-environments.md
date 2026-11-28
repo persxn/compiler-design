@@ -1,6 +1,13 @@
 # Chapter 7: Run-time environments
 
 <!-- contents -->
+- [7.1 Where a running program keeps things](#71-where-a-running-program-keeps-things)
+- [7.2 Activation records and the call stack](#72-activation-records-and-the-call-stack)
+- [7.3 Static scope and dynamic scope](#73-static-scope-and-dynamic-scope)
+- [7.4 Reaching non-local names: access links and displays](#74-reaching-non-local-names-access-links-and-displays)
+- [7.5 Parameter passing](#75-parameter-passing)
+- [7.6 The heap and garbage collection](#76-the-heap-and-garbage-collection)
+- [7.7 Practice: trace the stack](#77-practice-trace-the-stack)
 <!-- /contents -->
 
 ## 7.1 Where a running program keeps things

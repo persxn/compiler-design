@@ -417,17 +417,17 @@
       {
        "n": 5,
        "title": "Syntax-directed translation",
-       "file": null,
-       "state": "planned",
-       "words": 0,
+       "file": "compiler-design/chapters/05-syntax-directed-translation.md",
+       "state": "written",
+       "words": 2670,
        "sections": [
         {
          "id": "5.1",
          "title": "Attributes: a backpack for every grammar symbol",
-         "kind": "lesson",
+         "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 510,
          "teaches": [
           "sdd",
           "synthesized-attribute",
@@ -438,10 +438,10 @@
         {
          "id": "5.2",
          "title": "Annotated parse trees and dependency graphs",
-         "kind": "lesson",
+         "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 336,
          "teaches": [
           "annotated-tree",
           "dependency-graph"
@@ -451,10 +451,10 @@
         {
          "id": "5.3",
          "title": "S-attributed and L-attributed definitions",
-         "kind": "lesson",
+         "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 532,
          "teaches": [
           "s-attributed",
           "l-attributed"
@@ -464,10 +464,10 @@
         {
          "id": "5.4",
          "title": "Translation schemes: actions inside productions",
-         "kind": "lesson",
+         "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 520,
          "teaches": [
           "sdt-scheme",
           "embedded-action"
@@ -479,8 +479,8 @@
          "title": "Type checking and type expressions",
          "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 253,
          "teaches": [
           "type-checking",
           "type-expression"
@@ -492,8 +492,8 @@
          "title": "Practice: run the translator by hand",
          "kind": "practice",
          "level": 3,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 519,
          "teaches": [],
          "anchor": "56-practice-run-the-translator-by-hand"
         }
@@ -502,17 +502,17 @@
       {
        "n": 6,
        "title": "Intermediate code",
-       "file": null,
-       "state": "planned",
-       "words": 0,
+       "file": "compiler-design/chapters/06-intermediate-code.md",
+       "state": "written",
+       "words": 2918,
        "sections": [
         {
          "id": "6.1",
          "title": "Syntax trees and DAGs",
-         "kind": "lesson",
+         "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 488,
          "teaches": [
           "syntax-tree",
           "expression-dag"
@@ -522,10 +522,10 @@
         {
          "id": "6.2",
          "title": "Three-address code",
-         "kind": "lesson",
+         "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 473,
          "teaches": [
           "three-address-code"
          ],
@@ -536,8 +536,8 @@
          "title": "Quadruples, triples and indirect triples",
          "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 337,
          "teaches": [
           "quadruple",
           "triple",
@@ -550,8 +550,8 @@
          "title": "Static single assignment",
          "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 278,
          "teaches": [
           "ssa"
          ],
@@ -562,8 +562,8 @@
          "title": "Translating array references",
          "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 214,
          "teaches": [
           "array-addressing"
          ],
@@ -572,10 +572,10 @@
         {
          "id": "6.6",
          "title": "Boolean expressions, jumps and backpatching",
-         "kind": "lesson",
+         "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 542,
          "teaches": [
           "short-circuit",
           "backpatching"
@@ -587,8 +587,8 @@
          "title": "Practice: from source to three-address code",
          "kind": "practice",
          "level": 3,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 586,
          "teaches": [],
          "anchor": "67-practice-from-source-to-three-address-code"
         }
@@ -602,17 +602,17 @@
       {
        "n": 7,
        "title": "Run-time environments",
-       "file": null,
-       "state": "planned",
-       "words": 0,
+       "file": "compiler-design/chapters/07-run-time-environments.md",
+       "state": "written",
+       "words": 3294,
        "sections": [
         {
          "id": "7.1",
          "title": "Where a running program keeps things",
          "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 337,
          "teaches": [
           "storage-layout",
           "static-allocation"
@@ -622,10 +622,10 @@
         {
          "id": "7.2",
          "title": "Activation records and the call stack",
-         "kind": "lesson",
+         "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 606,
          "teaches": [
           "activation-record",
           "activation-tree"
@@ -635,10 +635,10 @@
         {
          "id": "7.3",
          "title": "Static scope and dynamic scope",
-         "kind": "lesson",
+         "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 397,
          "teaches": [
           "static-scope",
           "dynamic-scope"
@@ -650,8 +650,8 @@
          "title": "Reaching non-local names: access links and displays",
          "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 371,
          "teaches": [
           "access-link",
           "display"
@@ -661,10 +661,10 @@
         {
          "id": "7.5",
          "title": "Parameter passing",
-         "kind": "lesson",
+         "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 642,
          "teaches": [
           "call-by-value",
           "call-by-reference",
@@ -678,8 +678,8 @@
          "title": "The heap and garbage collection",
          "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 325,
          "teaches": [
           "heap-allocation",
           "garbage-collection"
@@ -691,8 +691,8 @@
          "title": "Practice: trace the stack",
          "kind": "practice",
          "level": 3,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 616,
          "teaches": [],
          "anchor": "77-practice-trace-the-stack"
         }
@@ -701,20 +701,20 @@
       {
        "n": 8,
        "title": "Basic blocks and code generation",
-       "file": null,
-       "state": "planned",
-       "words": 0,
+       "file": "compiler-design/chapters/08-basic-blocks-and-code-generation.md",
+       "state": "written",
+       "words": 3583,
        "sections": [
         {
          "id": "8.1",
          "title": "Basic blocks and flow graphs",
-         "kind": "lesson",
+         "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 788,
          "teaches": [
-          "leader",
           "basic-block",
+          "leader",
           "flow-graph"
          ],
          "anchor": "81-basic-blocks-and-flow-graphs"
@@ -722,10 +722,10 @@
         {
          "id": "8.2",
          "title": "Optimizing a block with a DAG",
-         "kind": "lesson",
+         "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 462,
          "teaches": [
           "block-dag"
          ],
@@ -734,10 +734,10 @@
         {
          "id": "8.3",
          "title": "A simple code generator",
-         "kind": "lesson",
+         "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 741,
          "teaches": [
           "next-use",
           "register-descriptor"
@@ -749,8 +749,8 @@
          "title": "How many registers? Sethi-Ullman numbering",
          "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 303,
          "teaches": [
           "sethi-ullman"
          ],
@@ -761,8 +761,8 @@
          "title": "Register allocation by graph coloring",
          "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 409,
          "teaches": [
           "interference-graph"
          ],
@@ -773,8 +773,8 @@
          "title": "Peephole optimization",
          "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 275,
          "teaches": [
           "peephole"
          ],
@@ -785,8 +785,8 @@
          "title": "Practice: from blocks to machine code",
          "kind": "practice",
          "level": 3,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 605,
          "teaches": [],
          "anchor": "87-practice-from-blocks-to-machine-code"
         }
@@ -795,32 +795,32 @@
       {
        "n": 9,
        "title": "Code optimization and data-flow analysis",
-       "file": null,
-       "state": "planned",
-       "words": 0,
+       "file": "compiler-design/chapters/09-code-optimization-and-data-flow.md",
+       "state": "written",
+       "words": 3640,
        "sections": [
         {
          "id": "9.1",
          "title": "The optimizer's toolbox",
-         "kind": "lesson",
+         "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 502,
          "teaches": [
           "cse",
-          "constant-folding",
           "copy-propagation",
-          "dead-code"
+          "dead-code",
+          "constant-folding"
          ],
          "anchor": "91-the-optimizers-toolbox"
         },
         {
          "id": "9.2",
          "title": "Loop optimizations",
-         "kind": "lesson",
+         "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 404,
          "teaches": [
           "code-motion",
           "induction-variable",
@@ -831,10 +831,10 @@
         {
          "id": "9.3",
          "title": "Data-flow analysis: one recipe for many questions",
-         "kind": "lesson",
+         "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 350,
          "teaches": [
           "dataflow-framework",
           "gen-kill"
@@ -844,10 +844,10 @@
         {
          "id": "9.4",
          "title": "Reaching definitions",
-         "kind": "lesson",
+         "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 411,
          "teaches": [
           "reaching-definitions"
          ],
@@ -856,10 +856,10 @@
         {
          "id": "9.5",
          "title": "Live variables",
-         "kind": "lesson",
+         "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 482,
          "teaches": [
           "live-variables"
          ],
@@ -868,10 +868,10 @@
         {
          "id": "9.6",
          "title": "Available expressions and constant propagation",
-         "kind": "lesson",
+         "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 500,
          "teaches": [
           "available-expressions",
           "constant-propagation"
@@ -883,8 +883,8 @@
          "title": "Dominators and natural loops",
          "kind": "short",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 363,
          "teaches": [
           "dominator",
           "natural-loop"
@@ -896,8 +896,8 @@
          "title": "Practice: the data-flow workout",
          "kind": "practice",
          "level": 3,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 628,
          "teaches": [],
          "anchor": "98-practice-the-data-flow-workout"
         }

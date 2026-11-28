@@ -82,12 +82,12 @@ kind: system
 8.7 Practice: from blocks to machine code | practice | level: 3
 
 ### 9 Code optimization and data-flow analysis
-9.1 The optimizer's toolbox | teaches: cse, constant-folding, copy-propagation, dead-code
-9.2 Loop optimizations | teaches: code-motion, induction-variable, strength-reduction
-9.3 Data-flow analysis: one recipe for many questions | teaches: dataflow-framework, gen-kill
-9.4 Reaching definitions | teaches: reaching-definitions
-9.5 Live variables | teaches: live-variables
-9.6 Available expressions and constant propagation | teaches: available-expressions, constant-propagation
+9.1 The optimizer's toolbox | short | teaches: cse, constant-folding, copy-propagation, dead-code
+9.2 Loop optimizations | short | teaches: code-motion, induction-variable, strength-reduction
+9.3 Data-flow analysis: one recipe for many questions | short | teaches: dataflow-framework, gen-kill
+9.4 Reaching definitions | short | teaches: reaching-definitions
+9.5 Live variables | short | teaches: live-variables
+9.6 Available expressions and constant propagation | short | teaches: available-expressions, constant-propagation
 9.7 Dominators and natural loops | short | teaches: dominator, natural-loop
 9.8 Practice: the data-flow workout | practice | level: 3
 

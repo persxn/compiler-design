@@ -12,14 +12,14 @@ For a CS undergraduate preparing for semester exams and GATE, who knows basic C 
 - [2 Lexical analysis: chopping text into tokens](chapters/02-lexical-analysis.md) · written · 8 of 8 sections
 - [3 Grammars and top-down parsing](chapters/03-grammars-and-top-down-parsing.md) · written · 7 of 7 sections
 - [4 Bottom-up parsing: the LR family](chapters/04-bottom-up-parsing.md) · written · 8 of 8 sections
-- 5 Syntax-directed translation · planned · 0 of 6 sections
-- 6 Intermediate code · planned · 0 of 7 sections
+- [5 Syntax-directed translation](chapters/05-syntax-directed-translation.md) · written · 6 of 6 sections
+- [6 Intermediate code](chapters/06-intermediate-code.md) · written · 7 of 7 sections
 
 ## Part III · The back end
 
-- 7 Run-time environments · planned · 0 of 7 sections
-- 8 Basic blocks and code generation · planned · 0 of 7 sections
-- 9 Code optimization and data-flow analysis · planned · 0 of 8 sections
+- [7 Run-time environments](chapters/07-run-time-environments.md) · written · 7 of 7 sections
+- [8 Basic blocks and code generation](chapters/08-basic-blocks-and-code-generation.md) · written · 7 of 7 sections
+- [9 Code optimization and data-flow analysis](chapters/09-code-optimization-and-data-flow.md) · written · 8 of 8 sections
 
 ## Part IV · Exam kit
 
