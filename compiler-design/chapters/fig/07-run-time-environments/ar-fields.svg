@@ -1,32 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 392 768" width="392" height="768" role="img" aria-labelledby="ar-fields-t ar-fields-d" data-kind="layers" data-count="0">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 392 800" width="392" height="800" role="img" aria-labelledby="ar-fields-t ar-fields-d" data-kind="layers" data-count="0">
 <title id="ar-fields-t">One activation record (frame)</title>
-<desc id="ar-fields-d">Layers, top to bottom. actual parameters (written by the caller). returned value. control link (points to the caller's frame). access link (points to the enclosing scope's frame). saved machine status (return address, saved registers). local data. temporaries.</desc>
+<desc id="ar-fields-d">Layers, top to bottom. actual parameters (written by the caller). returned value. control link (points to the caller's frame). link to the enclosing function's frame (for nested functions only). saved machine status (return address, saved registers). local data. temporaries.</desc>
 <style>.bg{fill:#E6ECF0}.sh{fill:#000000}.box{fill:#FFFFFF;stroke:#000000;stroke-width:2.5}.hot{fill:#FFE600;stroke:#000000;stroke-width:4.5}.mut{fill:#CDD5DC;stroke:#000000;stroke-width:2.5;stroke-dasharray:6 4}.band{fill:#F6F8FA;stroke:#000000;stroke-width:2.5}.note{fill:#FFFFFF;stroke:#000000;stroke-width:1.5}.deco{stroke:#000000;fill:none;stroke-width:2}.ek{stroke:#000000;fill:none;stroke-width:2}.er{stroke:#D92B2B;fill:none;stroke-width:3}.eb{stroke:#1F4BFF;fill:none;stroke-dasharray:7 5;stroke-width:2}.ep{stroke:#1F4BFF;fill:none;stroke-dasharray:7 5;stroke-width:2}.hk{fill:#000000}.hr{fill:#D92B2B}.hb{fill:#1F4BFF}.hp{stroke:#1F4BFF;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:2.5}.dot{fill:#1F4BFF}.tick{fill:#000000}.life{stroke:#3B4651;fill:none;stroke-dasharray:4 5;stroke-width:1.5}.plate{fill:#E6ECF0}.plateb{fill:#F6F8FA}.ink{fill:#000000}.soft{fill:#3B4651}.hink{fill:#000000}.t{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:15px;font-weight:600}.s{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:13px;font-weight:600}.tt{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:17px;font-weight:700}.m{font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace}@media (prefers-color-scheme:dark){svg:not([data-theme="light"]) .bg{fill:#08090B}svg:not([data-theme="light"]) .sh{fill:#000000}svg:not([data-theme="light"]) .box{fill:#121417;stroke:#E8E5DE}svg:not([data-theme="light"]) .hot{fill:#F2D13A;stroke:#E8E5DE}svg:not([data-theme="light"]) .mut{fill:#0E1013;stroke:#E8E5DE}svg:not([data-theme="light"]) .band{fill:#1D2025;stroke:#E8E5DE}svg:not([data-theme="light"]) .note{fill:#121417;stroke:#E8E5DE}svg:not([data-theme="light"]) .deco{stroke:#E8E5DE}svg:not([data-theme="light"]) .ek{stroke:#E8E5DE}svg:not([data-theme="light"]) .er{stroke:#FF7B72}svg:not([data-theme="light"]) .eb{stroke:#8EA6FF}svg:not([data-theme="light"]) .ep{stroke:#8EA6FF}svg:not([data-theme="light"]) .hk{fill:#E8E5DE}svg:not([data-theme="light"]) .hr{fill:#FF7B72}svg:not([data-theme="light"]) .hb{fill:#8EA6FF}svg:not([data-theme="light"]) .hp{stroke:#8EA6FF}svg:not([data-theme="light"]) .dot{fill:#8EA6FF}svg:not([data-theme="light"]) .tick{fill:#E8E5DE}svg:not([data-theme="light"]) .life{stroke:#A7AEB7}svg:not([data-theme="light"]) .plate{fill:#08090B}svg:not([data-theme="light"]) .plateb{fill:#1D2025}svg:not([data-theme="light"]) .ink{fill:#E8E5DE}svg:not([data-theme="light"]) .soft{fill:#A7AEB7}svg:not([data-theme="light"]) .hink{fill:#000000}}svg[data-theme="dark"] .bg{fill:#08090B}svg[data-theme="dark"] .sh{fill:#000000}svg[data-theme="dark"] .box{fill:#121417;stroke:#E8E5DE}svg[data-theme="dark"] .hot{fill:#F2D13A;stroke:#E8E5DE}svg[data-theme="dark"] .mut{fill:#0E1013;stroke:#E8E5DE}svg[data-theme="dark"] .band{fill:#1D2025;stroke:#E8E5DE}svg[data-theme="dark"] .note{fill:#121417;stroke:#E8E5DE}svg[data-theme="dark"] .deco{stroke:#E8E5DE}svg[data-theme="dark"] .ek{stroke:#E8E5DE}svg[data-theme="dark"] .er{stroke:#FF7B72}svg[data-theme="dark"] .eb{stroke:#8EA6FF}svg[data-theme="dark"] .ep{stroke:#8EA6FF}svg[data-theme="dark"] .hk{fill:#E8E5DE}svg[data-theme="dark"] .hr{fill:#FF7B72}svg[data-theme="dark"] .hb{fill:#8EA6FF}svg[data-theme="dark"] .hp{stroke:#8EA6FF}svg[data-theme="dark"] .dot{fill:#8EA6FF}svg[data-theme="dark"] .tick{fill:#E8E5DE}svg[data-theme="dark"] .life{stroke:#A7AEB7}svg[data-theme="dark"] .plate{fill:#08090B}svg[data-theme="dark"] .plateb{fill:#1D2025}svg[data-theme="dark"] .ink{fill:#E8E5DE}svg[data-theme="dark"] .soft{fill:#A7AEB7}svg[data-theme="dark"] .hink{fill:#000000}</style>
-<rect class="bg" data-role="bg" x="0" y="0" width="392" height="768"/>
+<rect class="bg" data-role="bg" x="0" y="0" width="392" height="800"/>
 <rect class="sh" data-role="shadow" data-for="params" x="28" y="68" width="208" height="80"/>
 <rect class="band" data-role="band" data-id="params" x="24" y="64" width="208" height="80"/>
 <rect class="sh" data-role="shadow" data-for="ret" x="28" y="164" width="208" height="80"/>
 <rect class="band" data-role="band" data-id="ret" x="24" y="160" width="208" height="80"/>
 <rect class="sh" data-role="shadow" data-for="ctl" x="28" y="260" width="208" height="80"/>
 <rect class="band" data-role="band" data-id="ctl" x="24" y="256" width="208" height="80"/>
-<rect class="sh" data-role="shadow" data-for="acc" x="28" y="356" width="208" height="80"/>
-<rect class="band" data-role="band" data-id="acc" x="24" y="352" width="208" height="80"/>
-<rect class="sh" data-role="shadow" data-for="saved" x="28" y="452" width="208" height="96"/>
-<rect class="band" data-role="band" data-id="saved" x="24" y="448" width="208" height="96"/>
-<rect class="sh" data-role="shadow" data-for="locals" x="28" y="564" width="208" height="80"/>
-<rect class="band" data-role="band" data-id="locals" x="24" y="560" width="208" height="80"/>
-<rect class="sh" data-role="shadow" data-for="temps" x="28" y="660" width="208" height="80"/>
-<rect class="band" data-role="band" data-id="temps" x="24" y="656" width="208" height="80"/>
+<rect class="sh" data-role="shadow" data-for="acc" x="28" y="356" width="208" height="112"/>
+<rect class="band" data-role="band" data-id="acc" x="24" y="352" width="208" height="112"/>
+<rect class="sh" data-role="shadow" data-for="saved" x="28" y="484" width="208" height="96"/>
+<rect class="band" data-role="band" data-id="saved" x="24" y="480" width="208" height="96"/>
+<rect class="sh" data-role="shadow" data-for="locals" x="28" y="596" width="208" height="80"/>
+<rect class="band" data-role="band" data-id="locals" x="24" y="592" width="208" height="80"/>
+<rect class="sh" data-role="shadow" data-for="temps" x="28" y="692" width="208" height="80"/>
+<rect class="band" data-role="band" data-id="temps" x="24" y="688" width="208" height="80"/>
 <text class="tt ink" data-role="title" data-id="title"><tspan x="24" y="41">One activation record (frame)</tspan></text>
 <text class="t ink" data-role="label" data-id="params" data-in="params"><tspan x="40" y="99.5">actual</tspan><tspan x="40" y="119">parameters</tspan></text>
 <text class="s soft" data-role="label" data-id="params:side"><tspan x="248" y="100.1">written by the</tspan><tspan x="248" y="117">caller</tspan></text>
 <text class="t ink" data-role="label" data-id="ret" data-in="ret"><tspan x="40" y="205.2">returned value</tspan></text>
 <text class="t ink" data-role="label" data-id="ctl" data-in="ctl"><tspan x="40" y="301.2">control link</tspan></text>
 <text class="s soft" data-role="label" data-id="ctl:side"><tspan x="248" y="292.1">points to the</tspan><tspan x="248" y="309">caller's frame</tspan></text>
-<text class="t ink" data-role="label" data-id="acc" data-in="acc"><tspan x="40" y="397.2">access link</tspan></text>
-<text class="s soft" data-role="label" data-id="acc:side"><tspan x="248" y="379.6">points to the</tspan><tspan x="248" y="396.6">enclosing</tspan><tspan x="248" y="413.4">scope's frame</tspan></text>
-<text class="t ink" data-role="label" data-id="saved" data-in="saved"><tspan x="40" y="481.8">saved</tspan><tspan x="40" y="501.2">machine</tspan><tspan x="40" y="520.8">status</tspan></text>
-<text class="s soft" data-role="label" data-id="saved:side"><tspan x="248" y="492.1">return address,</tspan><tspan x="248" y="509">saved registers</tspan></text>
-<text class="t ink" data-role="label" data-id="locals" data-in="locals"><tspan x="40" y="605.2">local data</tspan></text>
-<text class="t ink" data-role="label" data-id="temps" data-in="temps"><tspan x="40" y="701.2">temporaries</tspan></text>
+<text class="t ink" data-role="label" data-id="acc" data-in="acc"><tspan x="40" y="384">link to the</tspan><tspan x="40" y="403.5">enclosing</tspan><tspan x="40" y="423">function's</tspan><tspan x="40" y="442.5">frame</tspan></text>
+<text class="s soft" data-role="label" data-id="acc:side"><tspan x="248" y="404.1">for nested</tspan><tspan x="248" y="421">functions only</tspan></text>
+<text class="t ink" data-role="label" data-id="saved" data-in="saved"><tspan x="40" y="513.8">saved</tspan><tspan x="40" y="533.2">machine</tspan><tspan x="40" y="552.8">status</tspan></text>
+<text class="s soft" data-role="label" data-id="saved:side"><tspan x="248" y="524.1">return address,</tspan><tspan x="248" y="541">saved registers</tspan></text>
+<text class="t ink" data-role="label" data-id="locals" data-in="locals"><tspan x="40" y="637.2">local data</tspan></text>
+<text class="t ink" data-role="label" data-id="temps" data-in="temps"><tspan x="40" y="733.2">temporaries</tspan></text>
 </svg>

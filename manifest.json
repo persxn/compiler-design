@@ -13,8 +13,8 @@
        "n": 1,
        "title": "What a compiler does, phase by phase",
        "file": "compiler-design/chapters/01-what-a-compiler-does.md",
-       "state": "written",
-       "words": 3136,
+       "state": "reviewed",
+       "words": 5293,
        "sections": [
         {
          "id": "1.1",
@@ -22,7 +22,7 @@
          "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 986,
+         "words": 1850,
          "teaches": [
           "compiler",
           "phase"
@@ -35,7 +35,7 @@
          "kind": "short",
          "level": 1,
          "state": "written",
-         "words": 347,
+         "words": 638,
          "teaches": [
           "interpreter",
           "language-processing-system"
@@ -48,7 +48,7 @@
          "kind": "short",
          "level": 1,
          "state": "written",
-         "words": 336,
+         "words": 700,
          "teaches": [
           "front-end",
           "pass"
@@ -61,7 +61,7 @@
          "kind": "short",
          "level": 1,
          "state": "written",
-         "words": 355,
+         "words": 683,
          "teaches": [
           "symbol-table",
           "error-phase"
@@ -74,7 +74,7 @@
          "kind": "short",
          "level": 1,
          "state": "written",
-         "words": 370,
+         "words": 642,
          "teaches": [
           "bootstrapping",
           "cross-compiler"
@@ -87,7 +87,7 @@
          "kind": "practice",
          "level": 2,
          "state": "written",
-         "words": 742,
+         "words": 780,
          "teaches": [],
          "anchor": "16-practice-name-the-phase"
         }
@@ -102,16 +102,16 @@
        "n": 2,
        "title": "Lexical analysis: chopping text into tokens",
        "file": "compiler-design/chapters/02-lexical-analysis.md",
-       "state": "written",
-       "words": 4397,
+       "state": "reviewed",
+       "words": 8142,
        "sections": [
         {
          "id": "2.1",
          "title": "Tokens, lexemes and patterns",
-         "kind": "short",
+         "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 720,
+         "words": 1239,
          "teaches": [
           "token",
           "lexeme",
@@ -122,10 +122,10 @@
         {
          "id": "2.2",
          "title": "Counting tokens like a GATE examiner",
-         "kind": "short",
+         "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 476,
+         "words": 1220,
          "teaches": [
           "token-counting"
          ],
@@ -137,7 +137,7 @@
          "kind": "short",
          "level": 1,
          "state": "written",
-         "words": 262,
+         "words": 446,
          "teaches": [
           "regular-definition"
          ],
@@ -146,10 +146,10 @@
         {
          "id": "2.4",
          "title": "From a regular expression to an NFA",
-         "kind": "short",
+         "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 619,
+         "words": 1265,
          "teaches": [
           "thompson-construction"
          ],
@@ -158,10 +158,10 @@
         {
          "id": "2.5",
          "title": "From an NFA to a DFA",
-         "kind": "short",
+         "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 577,
+         "words": 1328,
          "teaches": [
           "epsilon-closure",
           "subset-construction"
@@ -171,10 +171,10 @@
         {
          "id": "2.6",
          "title": "Making the DFA as small as possible",
-         "kind": "short",
+         "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 577,
+         "words": 1280,
          "teaches": [
           "dfa-minimization"
          ],
@@ -186,7 +186,7 @@
          "kind": "short",
          "level": 1,
          "state": "written",
-         "words": 415,
+         "words": 613,
          "teaches": [
           "lex-tool",
           "input-buffering",
@@ -210,16 +210,16 @@
        "n": 3,
        "title": "Grammars and top-down parsing",
        "file": "compiler-design/chapters/03-grammars-and-top-down-parsing.md",
-       "state": "written",
-       "words": 3917,
+       "state": "reviewed",
+       "words": 7519,
        "sections": [
         {
          "id": "3.1",
          "title": "Grammars, derivations and parse trees",
-         "kind": "short",
+         "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 678,
+         "words": 1368,
          "teaches": [
           "cfg",
           "derivation",
@@ -230,10 +230,10 @@
         {
          "id": "3.2",
          "title": "Ambiguity, and how to get rid of it",
-         "kind": "short",
+         "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 532,
+         "words": 1223,
          "teaches": [
           "ambiguity",
           "precedence-grammar"
@@ -243,10 +243,10 @@
         {
          "id": "3.3",
          "title": "Left recursion and left factoring",
-         "kind": "short",
+         "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 462,
+         "words": 1210,
          "teaches": [
           "left-recursion",
           "left-factoring"
@@ -256,10 +256,10 @@
         {
          "id": "3.4",
          "title": "FIRST and FOLLOW",
-         "kind": "short",
+         "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 638,
+         "words": 1212,
          "teaches": [
           "first-set",
           "follow-set"
@@ -269,10 +269,10 @@
         {
          "id": "3.5",
          "title": "Building the LL(1) table",
-         "kind": "short",
+         "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 607,
+         "words": 1288,
          "teaches": [
           "ll1-table",
           "ll1-test"
@@ -285,7 +285,7 @@
          "kind": "short",
          "level": 1,
          "state": "written",
-         "words": 387,
+         "words": 605,
          "teaches": [
           "recursive-descent",
           "predictive-trace"
@@ -308,16 +308,16 @@
        "n": 4,
        "title": "Bottom-up parsing: the LR family",
        "file": "compiler-design/chapters/04-bottom-up-parsing.md",
-       "state": "written",
-       "words": 4638,
+       "state": "reviewed",
+       "words": 13450,
        "sections": [
         {
          "id": "4.1",
          "title": "Shift, reduce and handles",
-         "kind": "short",
+         "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 662,
+         "words": 2181,
          "teaches": [
           "shift-reduce",
           "handle"
@@ -327,10 +327,10 @@
         {
          "id": "4.2",
          "title": "LR(0) items and the canonical automaton",
-         "kind": "short",
+         "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 729,
+         "words": 2183,
          "teaches": [
           "lr0-item",
           "closure-goto"
@@ -340,10 +340,10 @@
         {
          "id": "4.3",
          "title": "LR(0) and SLR(1) tables",
-         "kind": "short",
+         "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 779,
+         "words": 2643,
          "teaches": [
           "lr0-table",
           "sr-conflict",
@@ -354,10 +354,10 @@
         {
          "id": "4.4",
          "title": "Canonical LR(1)",
-         "kind": "short",
+         "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 525,
+         "words": 2048,
          "teaches": [
           "lr1-item",
           "clr-table"
@@ -367,10 +367,10 @@
         {
          "id": "4.5",
          "title": "LALR(1): merging look-alike states",
-         "kind": "short",
+         "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 502,
+         "words": 1809,
          "teaches": [
           "lalr",
           "merge-conflict"
@@ -383,7 +383,7 @@
          "kind": "short",
          "level": 1,
          "state": "written",
-         "words": 276,
+         "words": 530,
          "teaches": [
           "parser-hierarchy"
          ],
@@ -395,7 +395,7 @@
          "kind": "short",
          "level": 1,
          "state": "written",
-         "words": 337,
+         "words": 478,
          "teaches": [
           "operator-precedence",
           "yacc-resolution"
@@ -408,7 +408,7 @@
          "kind": "practice",
          "level": 3,
          "state": "written",
-         "words": 828,
+         "words": 1578,
          "teaches": [],
          "anchor": "48-practice-the-full-lr-workout"
         }
@@ -418,16 +418,16 @@
        "n": 5,
        "title": "Syntax-directed translation",
        "file": "compiler-design/chapters/05-syntax-directed-translation.md",
-       "state": "written",
-       "words": 2670,
+       "state": "reviewed",
+       "words": 7335,
        "sections": [
         {
          "id": "5.1",
          "title": "Attributes: a backpack for every grammar symbol",
-         "kind": "short",
+         "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 510,
+         "words": 1580,
          "teaches": [
           "sdd",
           "synthesized-attribute",
@@ -438,10 +438,10 @@
         {
          "id": "5.2",
          "title": "Annotated parse trees and dependency graphs",
-         "kind": "short",
+         "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 336,
+         "words": 1301,
          "teaches": [
           "annotated-tree",
           "dependency-graph"
@@ -451,10 +451,10 @@
         {
          "id": "5.3",
          "title": "S-attributed and L-attributed definitions",
-         "kind": "short",
+         "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 532,
+         "words": 1626,
          "teaches": [
           "s-attributed",
           "l-attributed"
@@ -464,10 +464,10 @@
         {
          "id": "5.4",
          "title": "Translation schemes: actions inside productions",
-         "kind": "short",
+         "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 520,
+         "words": 1722,
          "teaches": [
           "sdt-scheme",
           "embedded-action"
@@ -480,7 +480,7 @@
          "kind": "short",
          "level": 1,
          "state": "written",
-         "words": 253,
+         "words": 394,
          "teaches": [
           "type-checking",
           "type-expression"
@@ -493,7 +493,7 @@
          "kind": "practice",
          "level": 3,
          "state": "written",
-         "words": 519,
+         "words": 712,
          "teaches": [],
          "anchor": "56-practice-run-the-translator-by-hand"
         }
@@ -503,16 +503,16 @@
        "n": 6,
        "title": "Intermediate code",
        "file": "compiler-design/chapters/06-intermediate-code.md",
-       "state": "written",
-       "words": 2918,
+       "state": "reviewed",
+       "words": 7886,
        "sections": [
         {
          "id": "6.1",
          "title": "Syntax trees and DAGs",
-         "kind": "short",
+         "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 488,
+         "words": 1945,
          "teaches": [
           "syntax-tree",
           "expression-dag"
@@ -522,10 +522,10 @@
         {
          "id": "6.2",
          "title": "Three-address code",
-         "kind": "short",
+         "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 473,
+         "words": 1793,
          "teaches": [
           "three-address-code"
          ],
@@ -537,7 +537,7 @@
          "kind": "short",
          "level": 1,
          "state": "written",
-         "words": 337,
+         "words": 469,
          "teaches": [
           "quadruple",
           "triple",
@@ -551,7 +551,7 @@
          "kind": "short",
          "level": 1,
          "state": "written",
-         "words": 278,
+         "words": 541,
          "teaches": [
           "ssa"
          ],
@@ -563,7 +563,7 @@
          "kind": "short",
          "level": 1,
          "state": "written",
-         "words": 214,
+         "words": 442,
          "teaches": [
           "array-addressing"
          ],
@@ -572,10 +572,10 @@
         {
          "id": "6.6",
          "title": "Boolean expressions, jumps and backpatching",
-         "kind": "short",
+         "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 542,
+         "words": 2011,
          "teaches": [
           "short-circuit",
           "backpatching"
@@ -588,7 +588,7 @@
          "kind": "practice",
          "level": 3,
          "state": "written",
-         "words": 586,
+         "words": 685,
          "teaches": [],
          "anchor": "67-practice-from-source-to-three-address-code"
         }
@@ -603,8 +603,8 @@
        "n": 7,
        "title": "Run-time environments",
        "file": "compiler-design/chapters/07-run-time-environments.md",
-       "state": "written",
-       "words": 3294,
+       "state": "reviewed",
+       "words": 7071,
        "sections": [
         {
          "id": "7.1",
@@ -612,7 +612,7 @@
          "kind": "short",
          "level": 1,
          "state": "written",
-         "words": 337,
+         "words": 357,
          "teaches": [
           "storage-layout",
           "static-allocation"
@@ -622,10 +622,10 @@
         {
          "id": "7.2",
          "title": "Activation records and the call stack",
-         "kind": "short",
+         "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 606,
+         "words": 1687,
          "teaches": [
           "activation-record",
           "activation-tree"
@@ -635,10 +635,10 @@
         {
          "id": "7.3",
          "title": "Static scope and dynamic scope",
-         "kind": "short",
+         "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 397,
+         "words": 1591,
          "teaches": [
           "static-scope",
           "dynamic-scope"
@@ -651,7 +651,7 @@
          "kind": "short",
          "level": 1,
          "state": "written",
-         "words": 371,
+         "words": 581,
          "teaches": [
           "access-link",
           "display"
@@ -661,10 +661,10 @@
         {
          "id": "7.5",
          "title": "Parameter passing",
-         "kind": "short",
+         "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 642,
+         "words": 1666,
          "teaches": [
           "call-by-value",
           "call-by-reference",
@@ -679,7 +679,7 @@
          "kind": "short",
          "level": 1,
          "state": "written",
-         "words": 325,
+         "words": 497,
          "teaches": [
           "heap-allocation",
           "garbage-collection"
@@ -692,7 +692,7 @@
          "kind": "practice",
          "level": 3,
          "state": "written",
-         "words": 616,
+         "words": 692,
          "teaches": [],
          "anchor": "77-practice-trace-the-stack"
         }
@@ -702,16 +702,16 @@
        "n": 8,
        "title": "Basic blocks and code generation",
        "file": "compiler-design/chapters/08-basic-blocks-and-code-generation.md",
-       "state": "written",
-       "words": 3583,
+       "state": "reviewed",
+       "words": 8235,
        "sections": [
         {
          "id": "8.1",
          "title": "Basic blocks and flow graphs",
-         "kind": "short",
+         "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 788,
+         "words": 2079,
          "teaches": [
           "basic-block",
           "leader",
@@ -722,10 +722,10 @@
         {
          "id": "8.2",
          "title": "Optimizing a block with a DAG",
-         "kind": "short",
+         "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 462,
+         "words": 1736,
          "teaches": [
           "block-dag"
          ],
@@ -734,10 +734,10 @@
         {
          "id": "8.3",
          "title": "A simple code generator",
-         "kind": "short",
+         "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 741,
+         "words": 2239,
          "teaches": [
           "next-use",
           "register-descriptor"
@@ -750,7 +750,7 @@
          "kind": "short",
          "level": 1,
          "state": "written",
-         "words": 303,
+         "words": 448,
          "teaches": [
           "sethi-ullman"
          ],
@@ -762,7 +762,7 @@
          "kind": "short",
          "level": 1,
          "state": "written",
-         "words": 409,
+         "words": 426,
          "teaches": [
           "interference-graph"
          ],
@@ -774,7 +774,7 @@
          "kind": "short",
          "level": 1,
          "state": "written",
-         "words": 275,
+         "words": 479,
          "teaches": [
           "peephole"
          ],
@@ -786,7 +786,7 @@
          "kind": "practice",
          "level": 3,
          "state": "written",
-         "words": 605,
+         "words": 828,
          "teaches": [],
          "anchor": "87-practice-from-blocks-to-machine-code"
         }
@@ -796,16 +796,16 @@
        "n": 9,
        "title": "Code optimization and data-flow analysis",
        "file": "compiler-design/chapters/09-code-optimization-and-data-flow.md",
-       "state": "written",
-       "words": 3640,
+       "state": "reviewed",
+       "words": 9987,
        "sections": [
         {
          "id": "9.1",
          "title": "The optimizer's toolbox",
-         "kind": "short",
+         "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 502,
+         "words": 1457,
          "teaches": [
           "cse",
           "copy-propagation",
@@ -817,10 +817,10 @@
         {
          "id": "9.2",
          "title": "Loop optimizations",
-         "kind": "short",
+         "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 404,
+         "words": 1588,
          "teaches": [
           "code-motion",
           "induction-variable",
@@ -831,10 +831,10 @@
         {
          "id": "9.3",
          "title": "Data-flow analysis: one recipe for many questions",
-         "kind": "short",
+         "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 350,
+         "words": 1491,
          "teaches": [
           "dataflow-framework",
           "gen-kill"
@@ -844,10 +844,10 @@
         {
          "id": "9.4",
          "title": "Reaching definitions",
-         "kind": "short",
+         "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 411,
+         "words": 1362,
          "teaches": [
           "reaching-definitions"
          ],
@@ -856,10 +856,10 @@
         {
          "id": "9.5",
          "title": "Live variables",
-         "kind": "short",
+         "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 482,
+         "words": 1426,
          "teaches": [
           "live-variables"
          ],
@@ -868,10 +868,10 @@
         {
          "id": "9.6",
          "title": "Available expressions and constant propagation",
-         "kind": "short",
+         "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 500,
+         "words": 1459,
          "teaches": [
           "available-expressions",
           "constant-propagation"
@@ -884,7 +884,7 @@
          "kind": "short",
          "level": 1,
          "state": "written",
-         "words": 363,
+         "words": 386,
          "teaches": [
           "dominator",
           "natural-loop"
@@ -897,7 +897,7 @@
          "kind": "practice",
          "level": 3,
          "state": "written",
-         "words": 628,
+         "words": 818,
          "teaches": [],
          "anchor": "98-practice-the-data-flow-workout"
         }
@@ -912,8 +912,8 @@
        "n": 10,
        "title": "Cheat sheets",
        "file": "compiler-design/chapters/10-cheat-sheets.md",
-       "state": "written",
-       "words": 2097,
+       "state": "reviewed",
+       "words": 3642,
        "sections": [
         {
          "id": "10.1",
@@ -921,7 +921,7 @@
          "kind": "short",
          "level": 1,
          "state": "written",
-         "words": 309,
+         "words": 491,
          "teaches": [
           "cheat-front"
          ],
@@ -933,7 +933,7 @@
          "kind": "short",
          "level": 1,
          "state": "written",
-         "words": 225,
+         "words": 414,
          "teaches": [
           "cheat-ll"
          ],
@@ -945,7 +945,7 @@
          "kind": "short",
          "level": 1,
          "state": "written",
-         "words": 268,
+         "words": 482,
          "teaches": [
           "cheat-lr"
          ],
@@ -957,7 +957,7 @@
          "kind": "short",
          "level": 1,
          "state": "written",
-         "words": 248,
+         "words": 394,
          "teaches": [
           "cheat-sdt"
          ],
@@ -969,7 +969,7 @@
          "kind": "short",
          "level": 1,
          "state": "written",
-         "words": 200,
+         "words": 406,
          "teaches": [
           "cheat-icg"
          ],
@@ -981,7 +981,7 @@
          "kind": "short",
          "level": 1,
          "state": "written",
-         "words": 231,
+         "words": 372,
          "teaches": [
           "cheat-runtime"
          ],
@@ -993,7 +993,7 @@
          "kind": "short",
          "level": 1,
          "state": "written",
-         "words": 283,
+         "words": 598,
          "teaches": [
           "cheat-backend"
          ],
@@ -1005,7 +1005,7 @@
          "kind": "practice",
          "level": 1,
          "state": "written",
-         "words": 333,
+         "words": 485,
          "teaches": [],
          "anchor": "108-practice-the-one-page-recall-test"
         }
@@ -1015,8 +1015,8 @@
        "n": 11,
        "title": "Flashcards",
        "file": "compiler-design/chapters/11-flashcards.md",
-       "state": "written",
-       "words": 1736,
+       "state": "reviewed",
+       "words": 2899,
        "sections": [
         {
          "id": "11.1",
@@ -1024,7 +1024,7 @@
          "kind": "short",
          "level": 1,
          "state": "written",
-         "words": 344,
+         "words": 586,
          "teaches": [
           "cards-front"
          ],
@@ -1036,7 +1036,7 @@
          "kind": "short",
          "level": 1,
          "state": "written",
-         "words": 321,
+         "words": 507,
          "teaches": [
           "cards-parsing"
          ],
@@ -1048,7 +1048,7 @@
          "kind": "short",
          "level": 1,
          "state": "written",
-         "words": 254,
+         "words": 459,
          "teaches": [
           "cards-middle"
          ],
@@ -1060,7 +1060,7 @@
          "kind": "short",
          "level": 1,
          "state": "written",
-         "words": 243,
+         "words": 399,
          "teaches": [
           "cards-runtime"
          ],
@@ -1072,7 +1072,7 @@
          "kind": "short",
          "level": 1,
          "state": "written",
-         "words": 298,
+         "words": 495,
          "teaches": [
           "cards-backend"
          ],
@@ -1084,7 +1084,7 @@
          "kind": "practice",
          "level": 1,
          "state": "written",
-         "words": 276,
+         "words": 453,
          "teaches": [],
          "anchor": "116-practice-shuffle-and-go"
         }
@@ -1094,16 +1094,16 @@
        "n": 12,
        "title": "GATE-pattern solved problems",
        "file": "compiler-design/chapters/12-gate-pattern-solved-problems.md",
-       "state": "written",
-       "words": 3308,
+       "state": "reviewed",
+       "words": 14679,
        "sections": [
         {
          "id": "12.1",
          "title": "Solved: lexical analysis",
-         "kind": "short",
+         "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 394,
+         "words": 2046,
          "teaches": [
           "gate-lexing"
          ],
@@ -1112,10 +1112,10 @@
         {
          "id": "12.2",
          "title": "Solved: grammars, FIRST, FOLLOW and LL(1)",
-         "kind": "short",
+         "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 386,
+         "words": 1796,
          "teaches": [
           "gate-ll"
          ],
@@ -1124,10 +1124,10 @@
         {
          "id": "12.3",
          "title": "Solved: the LR family",
-         "kind": "short",
+         "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 503,
+         "words": 1986,
          "teaches": [
           "gate-lr"
          ],
@@ -1136,10 +1136,10 @@
         {
          "id": "12.4",
          "title": "Solved: syntax-directed translation",
-         "kind": "short",
+         "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 295,
+         "words": 1508,
          "teaches": [
           "gate-sdt"
          ],
@@ -1148,10 +1148,10 @@
         {
          "id": "12.5",
          "title": "Solved: intermediate code and basic blocks",
-         "kind": "short",
+         "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 378,
+         "words": 1754,
          "teaches": [
           "gate-icg"
          ],
@@ -1160,10 +1160,10 @@
         {
          "id": "12.6",
          "title": "Solved: run time and parameter passing",
-         "kind": "short",
+         "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 317,
+         "words": 2009,
          "teaches": [
           "gate-runtime"
          ],
@@ -1172,10 +1172,10 @@
         {
          "id": "12.7",
          "title": "Solved: optimization and data flow",
-         "kind": "short",
+         "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 424,
+         "words": 2138,
          "teaches": [
           "gate-dataflow"
          ],
@@ -1187,7 +1187,7 @@
          "kind": "practice",
          "level": 3,
          "state": "written",
-         "words": 611,
+         "words": 1442,
          "teaches": [],
          "anchor": "128-practice-a-timed-gate-mock"
         }
@@ -1197,8 +1197,8 @@
        "n": 13,
        "title": "Semester exam survival",
        "file": "compiler-design/chapters/13-semester-exam-survival.md",
-       "state": "written",
-       "words": 2542,
+       "state": "reviewed",
+       "words": 12600,
        "sections": [
         {
          "id": "13.1",
@@ -1206,7 +1206,7 @@
          "kind": "short",
          "level": 1,
          "state": "written",
-         "words": 316,
+         "words": 440,
          "teaches": [
           "long-answer-shape"
          ],
@@ -1215,10 +1215,10 @@
         {
          "id": "13.2",
          "title": "Model answers: front end",
-         "kind": "short",
+         "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 455,
+         "words": 2446,
          "teaches": [
           "sem-front"
          ],
@@ -1227,10 +1227,10 @@
         {
          "id": "13.3",
          "title": "Model answers: parsing",
-         "kind": "short",
+         "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 369,
+         "words": 2961,
          "teaches": [
           "sem-parsing"
          ],
@@ -1239,10 +1239,10 @@
         {
          "id": "13.4",
          "title": "Model answers: translation and intermediate code",
-         "kind": "short",
+         "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 202,
+         "words": 2128,
          "teaches": [
           "sem-middle"
          ],
@@ -1251,10 +1251,10 @@
         {
          "id": "13.5",
          "title": "Model answers: run time, code generation and optimization",
-         "kind": "short",
+         "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 344,
+         "words": 3620,
          "teaches": [
           "sem-backend"
          ],
@@ -1266,7 +1266,7 @@
          "kind": "practice",
          "level": 3,
          "state": "written",
-         "words": 856,
+         "words": 1005,
          "teaches": [],
          "anchor": "136-practice-a-full-mock-semester-paper"
         }
@@ -1410,38 +1410,38 @@
   },
   {
    "from": "compiler-design:11.1",
-   "to": "compiler-design:10.1",
-   "idea": "cheat-front"
+   "to": "compiler-design:2.2",
+   "idea": "token-counting"
   },
   {
    "from": "compiler-design:11.2",
-   "to": "compiler-design:10.2",
-   "idea": "cheat-ll"
+   "to": "compiler-design:3.5",
+   "idea": "ll1-table"
   },
   {
    "from": "compiler-design:11.2",
-   "to": "compiler-design:10.3",
-   "idea": "cheat-lr"
+   "to": "compiler-design:4.5",
+   "idea": "lalr"
   },
   {
    "from": "compiler-design:11.3",
-   "to": "compiler-design:10.4",
-   "idea": "cheat-sdt"
+   "to": "compiler-design:5.4",
+   "idea": "sdt-scheme"
   },
   {
    "from": "compiler-design:11.3",
-   "to": "compiler-design:10.5",
-   "idea": "cheat-icg"
+   "to": "compiler-design:6.6",
+   "idea": "backpatching"
   },
   {
    "from": "compiler-design:11.4",
-   "to": "compiler-design:10.6",
-   "idea": "cheat-runtime"
+   "to": "compiler-design:7.5",
+   "idea": "call-by-name"
   },
   {
    "from": "compiler-design:11.5",
-   "to": "compiler-design:10.7",
-   "idea": "cheat-backend"
+   "to": "compiler-design:9.5",
+   "idea": "live-variables"
   },
   {
    "from": "compiler-design:12.1",
@@ -1537,8 +1537,38 @@
   },
   {
    "from": "compiler-design:11",
-   "to": "compiler-design:10",
-   "ideas": 7
+   "to": "compiler-design:2",
+   "ideas": 1
+  },
+  {
+   "from": "compiler-design:11",
+   "to": "compiler-design:3",
+   "ideas": 1
+  },
+  {
+   "from": "compiler-design:11",
+   "to": "compiler-design:4",
+   "ideas": 1
+  },
+  {
+   "from": "compiler-design:11",
+   "to": "compiler-design:5",
+   "ideas": 1
+  },
+  {
+   "from": "compiler-design:11",
+   "to": "compiler-design:6",
+   "ideas": 1
+  },
+  {
+   "from": "compiler-design:11",
+   "to": "compiler-design:7",
+   "ideas": 1
+  },
+  {
+   "from": "compiler-design:11",
+   "to": "compiler-design:9",
+   "ideas": 1
   },
   {
    "from": "compiler-design:12",

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 536 432" width="536" height="432" role="img" aria-labelledby="line-tree-t line-tree-d" data-kind="tree" data-count="7">
+<title id="line-tree-t">The tree the parser builds for the running line</title>
+<desc id="line-tree-d">Tree, top to bottom. = leads to &lt;id,1&gt;. = leads to +. + leads to &lt;id,2&gt;. + leads to *. * leads to &lt;id,3&gt;. * leads to 60. * is highlighted.</desc>
+<style>.bg{fill:#E6ECF0}.sh{fill:#000000}.box{fill:#FFFFFF;stroke:#000000;stroke-width:2.5}.hot{fill:#FFE600;stroke:#000000;stroke-width:4.5}.mut{fill:#CDD5DC;stroke:#000000;stroke-width:2.5;stroke-dasharray:6 4}.band{fill:#F6F8FA;stroke:#000000;stroke-width:2.5}.note{fill:#FFFFFF;stroke:#000000;stroke-width:1.5}.deco{stroke:#000000;fill:none;stroke-width:2}.ek{stroke:#000000;fill:none;stroke-width:2}.er{stroke:#D92B2B;fill:none;stroke-width:3}.eb{stroke:#1F4BFF;fill:none;stroke-dasharray:7 5;stroke-width:2}.ep{stroke:#1F4BFF;fill:none;stroke-dasharray:7 5;stroke-width:2}.hk{fill:#000000}.hr{fill:#D92B2B}.hb{fill:#1F4BFF}.hp{stroke:#1F4BFF;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:2.5}.dot{fill:#1F4BFF}.tick{fill:#000000}.life{stroke:#3B4651;fill:none;stroke-dasharray:4 5;stroke-width:1.5}.plate{fill:#E6ECF0}.plateb{fill:#F6F8FA}.ink{fill:#000000}.soft{fill:#3B4651}.hink{fill:#000000}.t{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:15px;font-weight:600}.s{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:13px;font-weight:600}.tt{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:17px;font-weight:700}.m{font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace}@media (prefers-color-scheme:dark){svg:not([data-theme="light"]) .bg{fill:#08090B}svg:not([data-theme="light"]) .sh{fill:#000000}svg:not([data-theme="light"]) .box{fill:#121417;stroke:#E8E5DE}svg:not([data-theme="light"]) .hot{fill:#F2D13A;stroke:#E8E5DE}svg:not([data-theme="light"]) .mut{fill:#0E1013;stroke:#E8E5DE}svg:not([data-theme="light"]) .band{fill:#1D2025;stroke:#E8E5DE}svg:not([data-theme="light"]) .note{fill:#121417;stroke:#E8E5DE}svg:not([data-theme="light"]) .deco{stroke:#E8E5DE}svg:not([data-theme="light"]) .ek{stroke:#E8E5DE}svg:not([data-theme="light"]) .er{stroke:#FF7B72}svg:not([data-theme="light"]) .eb{stroke:#8EA6FF}svg:not([data-theme="light"]) .ep{stroke:#8EA6FF}svg:not([data-theme="light"]) .hk{fill:#E8E5DE}svg:not([data-theme="light"]) .hr{fill:#FF7B72}svg:not([data-theme="light"]) .hb{fill:#8EA6FF}svg:not([data-theme="light"]) .hp{stroke:#8EA6FF}svg:not([data-theme="light"]) .dot{fill:#8EA6FF}svg:not([data-theme="light"]) .tick{fill:#E8E5DE}svg:not([data-theme="light"]) .life{stroke:#A7AEB7}svg:not([data-theme="light"]) .plate{fill:#08090B}svg:not([data-theme="light"]) .plateb{fill:#1D2025}svg:not([data-theme="light"]) .ink{fill:#E8E5DE}svg:not([data-theme="light"]) .soft{fill:#A7AEB7}svg:not([data-theme="light"]) .hink{fill:#000000}}svg[data-theme="dark"] .bg{fill:#08090B}svg[data-theme="dark"] .sh{fill:#000000}svg[data-theme="dark"] .box{fill:#121417;stroke:#E8E5DE}svg[data-theme="dark"] .hot{fill:#F2D13A;stroke:#E8E5DE}svg[data-theme="dark"] .mut{fill:#0E1013;stroke:#E8E5DE}svg[data-theme="dark"] .band{fill:#1D2025;stroke:#E8E5DE}svg[data-theme="dark"] .note{fill:#121417;stroke:#E8E5DE}svg[data-theme="dark"] .deco{stroke:#E8E5DE}svg[data-theme="dark"] .ek{stroke:#E8E5DE}svg[data-theme="dark"] .er{stroke:#FF7B72}svg[data-theme="dark"] .eb{stroke:#8EA6FF}svg[data-theme="dark"] .ep{stroke:#8EA6FF}svg[data-theme="dark"] .hk{fill:#E8E5DE}svg[data-theme="dark"] .hr{fill:#FF7B72}svg[data-theme="dark"] .hb{fill:#8EA6FF}svg[data-theme="dark"] .hp{stroke:#8EA6FF}svg[data-theme="dark"] .dot{fill:#8EA6FF}svg[data-theme="dark"] .tick{fill:#E8E5DE}svg[data-theme="dark"] .life{stroke:#A7AEB7}svg[data-theme="dark"] .plate{fill:#08090B}svg[data-theme="dark"] .plateb{fill:#1D2025}svg[data-theme="dark"] .ink{fill:#E8E5DE}svg[data-theme="dark"] .soft{fill:#A7AEB7}svg[data-theme="dark"] .hink{fill:#000000}</style>
+<rect class="bg" data-role="bg" x="0" y="0" width="536" height="432"/>
+<rect class="sh" data-role="shadow" data-for="asg" x="140" y="68" width="96" height="48"/>
+<rect class="box" data-role="node" data-id="asg" data-shape="box" x="136" y="64" width="96" height="48"/>
+<rect class="sh" data-role="shadow" data-for="p" x="28" y="164" width="96" height="48"/>
+<rect class="box" data-role="node" data-id="p" data-shape="box" x="24" y="160" width="96" height="48"/>
+<rect class="sh" data-role="shadow" data-for="plus" x="252" y="164" width="96" height="48"/>
+<rect class="box" data-role="node" data-id="plus" data-shape="box" x="248" y="160" width="96" height="48"/>
+<rect class="sh" data-role="shadow" data-for="i" x="156" y="260" width="96" height="48"/>
+<rect class="box" data-role="node" data-id="i" data-shape="box" x="152" y="256" width="96" height="48"/>
+<rect class="sh" data-role="shadow" data-for="times" x="348" y="260" width="96" height="48"/>
+<rect class="hot" data-role="node" data-id="times" data-shape="box" x="344" y="256" width="96" height="48"/>
+<rect class="sh" data-role="shadow" data-for="r" x="284" y="356" width="96" height="48"/>
+<rect class="box" data-role="node" data-id="r" data-shape="box" x="280" y="352" width="96" height="48"/>
+<rect class="sh" data-role="shadow" data-for="n" x="412" y="356" width="96" height="48"/>
+<rect class="box" data-role="node" data-id="n" data-shape="box" x="408" y="352" width="96" height="48"/>
+<path class="ek" data-role="edge" data-id="e1" data-from="asg" data-to="p" d="M184 116L184 136L72 136L72 151"/>
+<path class="hk" data-role="head" data-for="e1" d="M72 160L67 150L77 150Z"/>
+<path class="ek" data-role="edge" data-id="e2" data-from="asg" data-to="plus" d="M184 116L184 136L296 136L296 151"/>
+<path class="hk" data-role="head" data-for="e2" d="M296 160L291 150L301 150Z"/>
+<path class="ek" data-role="edge" data-id="e3" data-from="plus" data-to="i" d="M296 212L296 232L200 232L200 247"/>
+<path class="hk" data-role="head" data-for="e3" d="M200 256L195 246L205 246Z"/>
+<path class="ek" data-role="edge" data-id="e4" data-from="plus" data-to="times" d="M296 212L296 232L392 232L392 247"/>
+<path class="hk" data-role="head" data-for="e4" d="M392 256L387 246L397 246Z"/>
+<path class="ek" data-role="edge" data-id="e5" data-from="times" data-to="r" d="M392 308L392 328L328 328L328 343"/>
+<path class="hk" data-role="head" data-for="e5" d="M328 352L323 342L333 342Z"/>
+<path class="ek" data-role="edge" data-id="e6" data-from="times" data-to="n" d="M392 308L392 328L456 328L456 343"/>
+<path class="hk" data-role="head" data-for="e6" d="M456 352L451 342L461 342Z"/>
+<text class="tt ink" data-role="title" data-id="title"><tspan x="24" y="41">The tree the parser builds for the running line</tspan></text>
+<text class="t ink" data-role="label" data-id="asg" data-in="asg" text-anchor="middle"><tspan x="184" y="93.2">=</tspan></text>
+<text class="t ink" data-role="label" data-id="p" data-in="p" text-anchor="middle"><tspan x="72" y="189.2">&lt;id,1&gt;</tspan></text>
+<text class="t ink" data-role="label" data-id="plus" data-in="plus" text-anchor="middle"><tspan x="296" y="189.2">+</tspan></text>
+<text class="t ink" data-role="label" data-id="i" data-in="i" text-anchor="middle"><tspan x="200" y="285.2">&lt;id,2&gt;</tspan></text>
+<text class="t hink" data-role="label" data-id="times" data-in="times" text-anchor="middle"><tspan x="392" y="285.2">*</tspan></text>
+<text class="t ink" data-role="label" data-id="r" data-in="r" text-anchor="middle"><tspan x="328" y="381.2">&lt;id,3&gt;</tspan></text>
+<text class="t ink" data-role="label" data-id="n" data-in="n" text-anchor="middle"><tspan x="456" y="381.2">60</tspan></text>
+</svg>

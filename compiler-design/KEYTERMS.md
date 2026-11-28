@@ -6,12 +6,12 @@
 - **compiler** ([§1.1](chapters/01-what-a-compiler-does.md#11-one-lines-journey-through-a-compiler)): That program is a compiler: it reads a program in one language, the source program, and translates it into an equivalent program in another language, ...
 - **phase** ([§1.1](chapters/01-what-a-compiler-does.md#11-one-lines-journey-through-a-compiler)): Each desk is called a phase.
 - **interpreter** ([§1.2](chapters/01-what-a-compiler-does.md#12-compilers-interpreters-and-their-helpers)): That is an interpreter: instead of producing a target program, it executes the source program's operations directly, statement by statement, on the input you give ...
-- **preprocessor** ([§1.2](chapters/01-what-a-compiler-does.md#12-compilers-interpreters-and-their-helpers)): The compiler is one desk in a bigger building, the language-processing system (Dragon Book, Fig. 1.5): - Preprocessor: pure text substitution.
-- **front end** ([§1.3](chapters/01-what-a-compiler-does.md#13-front-end-back-end-and-passes)): Instead, split every compiler in the middle: - The front end (analysis) understands the source language: lexer, parser, semantic analyzer, intermediate code generator.
+- **preprocessor** ([§1.2](chapters/01-what-a-compiler-does.md#12-compilers-interpreters-and-their-helpers)): (Checked with gcc 13.3 on Linux.) - Preprocessor: pure text substitution.
+- **front end** ([§1.3](chapters/01-what-a-compiler-does.md#13-front-end-back-end-and-passes)): Instead, cut every compiler in the middle: - The front end (analysis) understands the source language: lexer, parser, semantic analyzer, intermediate code generator.
 - **pass** ([§1.3](chapters/01-what-a-compiler-does.md#13-front-end-back-end-and-passes)): A pass is one reading of the whole program from start to end, writing an output file.
 - **symbol table** ([§1.4](chapters/01-what-a-compiler-does.md#14-the-symbol-table-and-errors-in-every-phase)): The symbol table is a data structure with one record per name in the program: its name, kind (variable, function, type), type, scope, storage location, ...
 - **error recovery** ([§1.4](chapters/01-what-a-compiler-does.md#14-the-symbol-table-and-errors-in-every-phase)): So each phase tries to recover and keep going: - Panic mode (the most common): on an error, throw away input until a synchronizing token ...
-- **bootstrapping** ([§1.5](chapters/01-what-a-compiler-does.md#15-bootstrapping-and-cross-compilers)): This chicken-and-egg trick is bootstrapping.
+- **bootstrapping** ([§1.5](chapters/01-what-a-compiler-does.md#15-bootstrapping-and-cross-compilers)): It sounds like lifting yourself up by your own bootstraps, which is where the name comes from: bootstrapping.
 - **cross compiler** ([§1.5](chapters/01-what-a-compiler-does.md#15-bootstrapping-and-cross-compilers)): A cross compiler runs on one machine but produces code for another: it runs on your x86 laptop and writes ARM code for a phone, ...
 
 ## Chapter 2: Lexical analysis: chopping text into tokens
@@ -19,23 +19,23 @@
 - **token** ([§2.1](chapters/02-lexical-analysis.md#21-tokens-lexemes-and-patterns)): - A token is a pair `<token-name, attribute-value>`.
 - **lexeme** ([§2.1](chapters/02-lexical-analysis.md#21-tokens-lexemes-and-patterns)): - A lexeme is the actual sequence of characters in the source that matched: `position`, `60`, `<=`.
 - **pattern** ([§2.1](chapters/02-lexical-analysis.md#21-tokens-lexemes-and-patterns)): - A pattern is the rule describing which lexemes belong to a token: "a letter followed by letters or digits" for `id`, "one or more ...
-- **maximal munch** ([§2.2](chapters/02-lexical-analysis.md#22-counting-tokens-like-a-gate-examiner)): (no definition found)
+- **maximal munch** ([§2.2](chapters/02-lexical-analysis.md#22-counting-tokens-like-a-gate-examiner)): You want to divide `b` by the value `p` points at: Maximal munch reads `/*` as one token-starter, the opening of a comment, and the ...
 - **regular expression** ([§2.3](chapters/02-lexical-analysis.md#23-regular-expressions-and-regular-definitions)): You met regular expressions in automata theory: `|` for "or", juxtaposition for "followed by", `*` for "zero or more", plus parentheses.
 - **Thompson's construction** ([§2.4](chapters/02-lexical-analysis.md#24-from-a-regular-expression-to-an-nfa)): Thompson's construction (Dragon Book 3.7.4) builds the NFA the way you build with Lego: there is one brick for each basic piece, and one rule ...
 - **epsilon-closure** ([§2.5](chapters/02-lexical-analysis.md#25-from-an-nfa-to-a-dfa)): - ε-closure(T): all NFA states reachable from states in T using ε-arrows alone, including T itself.
-- **subset construction** ([§2.5](chapters/02-lexical-analysis.md#25-from-an-nfa-to-a-dfa)): (no definition found)
-- **DFA minimization** ([§2.6](chapters/02-lexical-analysis.md#26-making-the-dfa-as-small-as-possible)): DFA minimization merges all such twins, giving the unique smallest DFA for the language (Dragon Book 3.9.6).
-- **Lex** ([§2.7](chapters/02-lexical-analysis.md#27-lex-input-buffering-and-lexical-errors)): Lex (and its free version Flex) takes a file of regular expressions with actions and generates the whole DFA in C (Dragon Book 3.5).
+- **subset construction** ([§2.5](chapters/02-lexical-analysis.md#25-from-an-nfa-to-a-dfa)): The subset construction is faithful, not clever: it keeps whatever redundancy the NFA had.
+- **DFA minimization** ([§2.6](chapters/02-lexical-analysis.md#26-making-the-dfa-as-small-as-possible)): DFA minimization answers that: it merges all twins, giving the unique smallest DFA for the language (Dragon Book 3.9.6).
+- **Lex** ([§2.7](chapters/02-lexical-analysis.md#27-lex-input-buffering-and-lexical-errors)): Lex (and its free version Flex) takes a file of regular expressions with actions and generates the whole DFA in C, doing §2.4 to §2.6 ...
 - **buffer pair** ([§2.7](chapters/02-lexical-analysis.md#27-lex-input-buffering-and-lexical-errors)): So it uses a buffer pair: two halves of N characters (N is one disk block, say 4096), reloaded alternately.
 - **lexical error** ([§2.7](chapters/02-lexical-analysis.md#27-lex-input-buffering-and-lexical-errors)): `fi (a == b)` is not a lexical error: `fi` is a perfectly good identifier.
 
 ## Chapter 3: Grammars and top-down parsing
 
-- **context-free grammar** ([§3.1](chapters/03-grammars-and-top-down-parsing.md#31-grammars-derivations-and-parse-trees)): A context-free grammar (CFG) has four parts: - Terminals: the tokens, such as `id`, `+`, `*`, `(`, `)`.
+- **context-free grammar** ([§3.1](chapters/03-grammars-and-top-down-parsing.md#31-grammars-derivations-and-parse-trees)): A context-free grammar (CFG) has four parts.
 - **derivation** ([§3.1](chapters/03-grammars-and-top-down-parsing.md#31-grammars-derivations-and-parse-trees)): A derivation starts from the start symbol and applies one production at a time until only terminals remain.
 - **parse tree** ([§3.1](chapters/03-grammars-and-top-down-parsing.md#31-grammars-derivations-and-parse-trees)): A parse tree shows which production was applied to which nonterminal, but forgets the order.
-- **ambiguous grammar** ([§3.2](chapters/03-grammars-and-top-down-parsing.md#32-ambiguity-and-how-to-get-rid-of-it)): This can be written into the grammar with "matched" and "unmatched" statement nonterminals, but parser generators usually keep the ambiguous grammar and resolve the conflict ...
-- **precedence** ([§3.2](chapters/03-grammars-and-top-down-parsing.md#32-ambiguity-and-how-to-get-rid-of-it)): (no definition found)
+- **ambiguous grammar** ([§3.2](chapters/03-grammars-and-top-down-parsing.md#32-ambiguity-and-how-to-get-rid-of-it)): One sentence with two trees proves ambiguity; no number of sentences with one tree proves the opposite. - An ambiguous grammar is never LL(1) (§3.5) ...
+- **precedence** ([§3.2](chapters/03-grammars-and-top-down-parsing.md#32-ambiguity-and-how-to-get-rid-of-it)): That is the price of having the grammar itself say which tree is meant, and it is one reason tools like YACC let you keep ...
 - **left recursion** ([§3.3](chapters/03-grammars-and-top-down-parsing.md#33-left-recursion-and-left-factoring)): `E → E + T` is left recursive: E appears as the first symbol of its own body.
 - **left factoring** ([§3.3](chapters/03-grammars-and-top-down-parsing.md#33-left-recursion-and-left-factoring)): Left factoring pulls out the common prefix and defers the choice until the parser has seen enough: The dangling-else grammar, abbreviated (`i` = if, `t` ...
 - **FIRST set** ([§3.4](chapters/03-grammars-and-top-down-parsing.md#34-first-and-follow)): FIRST(α) is the set of terminals that begin strings derived from α, plus ε if α can derive the empty string.
@@ -47,16 +47,16 @@
 
 ## Chapter 4: Bottom-up parsing: the LR family
 
-- **shift-reduce parsing** ([§4.1](chapters/04-bottom-up-parsing.md#41-shift-reduce-and-handles)): A shift-reduce parser has a stack and the remaining input, and four moves: - Shift: move the next input token onto the top of the ...
-- **handle** ([§4.1](chapters/04-bottom-up-parsing.md#41-shift-reduce-and-handles)): The parser must reduce only at a handle: a substring that matches a production body *and* whose reduction is one step back along the rightmost ...
+- **shift-reduce parsing** ([§4.1](chapters/04-bottom-up-parsing.md#41-shift-reduce-and-handles)): A shift-reduce parser owns such a stack and the rest of the input, and it has exactly four moves:
+- **handle** ([§4.1](chapters/04-bottom-up-parsing.md#41-shift-reduce-and-handles)): A handle is a substring of the stack top that matches the body of a production *and* whose reduction is one step back along the ...
 - **LR(0) item** ([§4.2](chapters/04-bottom-up-parsing.md#42-lr0-items-and-the-canonical-automaton)): An LR(0) item is a production with a dot somewhere in its body.
-- **CLOSURE** ([§4.2](chapters/04-bottom-up-parsing.md#42-lr0-items-and-the-canonical-automaton)): CLOSURE(I): if an item in I has the dot before a nonterminal B (`A → α · B β`), then the parser might be at ...
+- **CLOSURE** ([§4.2](chapters/04-bottom-up-parsing.md#42-lr0-items-and-the-canonical-automaton)): CLOSURE(I) writes all of them down: whenever an item in I has the dot just before a nonterminal B, add `B → ·γ` for every ...
 - **LR(0) parsing table** ([§4.3](chapters/04-bottom-up-parsing.md#43-lr0-and-slr1-tables)): ACTION[state, terminal] says shift (and to which state), reduce (by which production), accept, or error.
-- **SLR(1) parsing table** ([§4.3](chapters/04-bottom-up-parsing.md#43-lr0-and-slr1-tables)): SLR (Simple LR) changes rule 2 only: reduce by `A → β` on terminal a only if a ∈ FOLLOW(A).
-- **LR(0) grammar** ([§4.3](chapters/04-bottom-up-parsing.md#43-lr0-and-slr1-tables)): An LR(0) grammar must have, in every state, either only shift items or exactly one complete item and nothing else.
-- **LR(1) item** ([§4.4](chapters/04-bottom-up-parsing.md#44-canonical-lr1)): To answer, each item carries its own lookahead: an LR(1) item is `[A → α·β, a]`, meaning "I am in this production at this point, ...
-- **canonical LR(1) table** ([§4.4](chapters/04-bottom-up-parsing.md#44-canonical-lr1)): (no definition found)
-- **LALR(1)** ([§4.5](chapters/04-bottom-up-parsing.md#45-lalr1-merging-look-alike-states)): The part without lookaheads is called the core.
+- **SLR(1) parsing table** ([§4.3](chapters/04-bottom-up-parsing.md#43-lr0-and-slr1-tables)): SLR (Simple LR) changes rule 2 and nothing else:
+- **LR(0) grammar** ([§4.3](chapters/04-bottom-up-parsing.md#43-lr0-and-slr1-tables)): That is a shift/reduce conflict, the step-9 dilemma of §4.1 turned into a table cell.
+- **LR(1) item** ([§4.4](chapters/04-bottom-up-parsing.md#44-canonical-lr1)): An LR(1) item is a pair `[A → α·β, a]`: "I am inside `A → αβ` at the dot, and when this A is finished, ...
+- **canonical LR(1) table** ([§4.4](chapters/04-bottom-up-parsing.md#44-canonical-lr1)): A grammar whose canonical LR(1) table has no conflict is an LR(1) grammar.
+- **LALR(1)** ([§4.5](chapters/04-bottom-up-parsing.md#45-lalr1-merging-look-alike-states)): The core of an LR(1) state is its set of items with the lookaheads rubbed out: the LR(0) items underneath.
 - **reduce/reduce conflict from merging** ([§4.5](chapters/04-bottom-up-parsing.md#45-lalr1-merging-look-alike-states)): But only one kind: - Merging cannot create a shift/reduce conflict.
 - **parser hierarchy** ([§4.6](chapters/04-bottom-up-parsing.md#46-the-power-ladder)): For grammars:
 - **operator precedence parsing** ([§4.7](chapters/04-bottom-up-parsing.md#47-operator-precedence-and-yaccs-tie-breaking)): An operator grammar has no ε-productions and no body with two adjacent nonterminals (`E → E + E` is fine, `E → E E` is ...
@@ -68,10 +68,10 @@
 - **synthesized attribute** ([§5.1](chapters/05-syntax-directed-translation.md#51-attributes-a-backpack-for-every-grammar-symbol)): A synthesized attribute of a node is computed from its children (and itself).
 - **inherited attribute** ([§5.1](chapters/05-syntax-directed-translation.md#51-attributes-a-backpack-for-every-grammar-symbol)): An inherited attribute of a node is computed from its parent and siblings.
 - **annotated parse tree** ([§5.2](chapters/05-syntax-directed-translation.md#52-annotated-parse-trees-and-dependency-graphs)): An annotated parse tree is a parse tree with the attribute values written at each node.
-- **dependency graph** ([§5.2](chapters/05-syntax-directed-translation.md#52-annotated-parse-trees-and-dependency-graphs)): Draw a dependency graph: one node per attribute instance in the tree, and an arrow from b to c whenever c's rule uses b.
+- **dependency graph** ([§5.2](chapters/05-syntax-directed-translation.md#52-annotated-parse-trees-and-dependency-graphs)): Draw a dependency graph: one node per attribute *instance* in the tree (so each L node's `inh` is its own graph node), and an arrow ...
 - **S-attributed definition** ([§5.3](chapters/05-syntax-directed-translation.md#53-s-attributed-and-l-attributed-definitions)): (no definition found)
 - **L-attributed definition** ([§5.3](chapters/05-syntax-directed-translation.md#53-s-attributed-and-l-attributed-definitions)): (no definition found)
-- **syntax-directed translation scheme** ([§5.4](chapters/05-syntax-directed-translation.md#54-translation-schemes-actions-inside-productions)): A syntax-directed translation scheme (SDT) says *when*: it puts program fragments, called semantic actions, in braces at exact positions inside production bodies.
+- **syntax-directed translation scheme** ([§5.4](chapters/05-syntax-directed-translation.md#54-translation-schemes-actions-inside-productions)): A syntax-directed translation scheme (SDT) says when: it puts program fragments, called semantic actions, in braces at exact positions inside production bodies.
 - **embedded action** ([§5.4](chapters/05-syntax-directed-translation.md#54-translation-schemes-actions-inside-productions)): (no definition found)
 - **type checking** ([§5.5](chapters/05-syntax-directed-translation.md#55-type-checking-and-type-expressions)): Type checking is the semantic analyzer's main job: make sure every operator gets operands of acceptable types (Dragon Book 6.5).
 - **type expression** ([§5.5](chapters/05-syntax-directed-translation.md#55-type-checking-and-type-expressions)): Name equivalence treats each type *name* as distinct: with `typedef int A; typedef int B;`, A and B are equivalent structurally but not by name.
@@ -79,30 +79,30 @@
 ## Chapter 6: Intermediate code
 
 - **syntax tree** ([§6.1](chapters/06-intermediate-code.md#61-syntax-trees-and-dags)): A syntax tree (abstract syntax tree, AST) keeps only what matters for meaning: each interior node is an operator and its children are its operands.
-- **directed acyclic graph** ([§6.1](chapters/06-intermediate-code.md#61-syntax-trees-and-dags)): A directed acyclic graph (DAG) builds each distinct subexpression once and lets every user point to it.
-- **three-address code** ([§6.2](chapters/06-intermediate-code.md#62-three-address-code)): Three-address code (TAC) is a list of instructions, each with at most one operator on the right side and at most three addresses (two operands, ...
+- **directed acyclic graph** ([§6.1](chapters/06-intermediate-code.md#61-syntax-trees-and-dags)): A directed acyclic graph (DAG) for an expression builds each distinct subexpression once and lets every user point to it.
+- **three-address code** ([§6.2](chapters/06-intermediate-code.md#62-three-address-code)): Three-address code (TAC) is such a list.
 - **quadruple** ([§6.3](chapters/06-intermediate-code.md#63-quadruples-triples-and-indirect-triples)): Quadruples: four fields, `op, arg1, arg2, result`.
 - **triple** ([§6.3](chapters/06-intermediate-code.md#63-quadruples-triples-and-indirect-triples)): No result field: an instruction's result is referred to by its position in parentheses. | | op | arg1 | arg2 | |---|---|---|---| | 0 ...
 - **indirect triple** ([§6.3](chapters/06-intermediate-code.md#63-quadruples-triples-and-indirect-triples)): Indirect triples: the triples as above, plus a separate list of pointers giving the execution order: | instruction | points to | |---|---| | 35 ...
 - **static single-assignment form** ([§6.4](chapters/06-intermediate-code.md#64-static-single-assignment)): In static single-assignment form (SSA), every variable is assigned exactly once in the program text.
-- **row-major order** ([§6.5](chapters/06-intermediate-code.md#65-translating-array-references)): For a 2-D array stored row-major (row after row, as in C), with n₂ columns, element width w, and indexes starting at 0:
+- **row-major order** ([§6.5](chapters/06-intermediate-code.md#65-translating-array-references)): Stored row-major (row after row, as C does), memory holds a[0][0], a[0][1], a[0][2], then a[1][0], a[1][1], a[1][2].
 - **short-circuit evaluation** ([§6.6](chapters/06-intermediate-code.md#66-boolean-expressions-jumps-and-backpatching)): This is short-circuit evaluation (jumping code): `B₁ || B₂` jumps to "true" as soon as B₁ is true, without evaluating B₂; `B₁ && B₂` jumps ...
-- **backpatching** ([§6.6](chapters/06-intermediate-code.md#66-boolean-expressions-jumps-and-backpatching)): Backpatching leaves the target blank, remembers the instruction in a list, and fills in all the blanks of a list at once when the target ...
+- **backpatching** ([§6.6](chapters/06-intermediate-code.md#66-boolean-expressions-jumps-and-backpatching)): Backpatching is exactly that (Dragon Book 6.7).
 
 ## Chapter 7: Run-time environments
 
 - **code area** ([§7.1](chapters/07-run-time-environments.md#71-where-a-running-program-keeps-things)): (no definition found)
 - **static allocation** ([§7.1](chapters/07-run-time-environments.md#71-where-a-running-program-keeps-things)): If every name's address is fixed at compile time, that is static allocation.
 - **activation record** ([§7.2](chapters/07-run-time-environments.md#72-activation-records-and-the-call-stack)): That room is the activation record (or frame), and the rooms are stacked: the newest call's room is on top, and returning removes it.
-- **activation tree** ([§7.2](chapters/07-run-time-environments.md#72-activation-records-and-the-call-stack)): Every run of a program has an activation tree: one node per call, children in the order they are called.
+- **activation tree** ([§7.2](chapters/07-run-time-environments.md#72-activation-records-and-the-call-stack)): To see the whole run at once, draw the activation tree: one node per call, children in the order they are called.
 - **static scope** ([§7.3](chapters/07-run-time-environments.md#73-static-scope-and-dynamic-scope)): Static scope (lexical scope): look in the source text.
 - **dynamic scope** ([§7.3](chapters/07-run-time-environments.md#73-static-scope-and-dynamic-scope)): Dynamic scope: look at the call history.
 - **nesting depth** ([§7.4](chapters/07-run-time-environments.md#74-reaching-non-local-names-access-links-and-displays)): In languages with nested functions (Pascal, ML, JavaScript, Python), a function may use variables of the function it is written inside.
 - **display** ([§7.4](chapters/07-run-time-environments.md#74-reaching-non-local-names-access-links-and-displays)): A display is an array d[1], d[2], ... where d[i] points to the most recent active frame at nesting depth i.
-- **call by value** ([§7.5](chapters/07-run-time-environments.md#75-parameter-passing)): (no definition found)
+- **call by value** ([§7.5](chapters/07-run-time-environments.md#75-parameter-passing)): Call by value is the safe default: the callee cannot damage the caller's variables.
 - **call by reference** ([§7.5](chapters/07-run-time-environments.md#75-parameter-passing)): Two names for one location is called aliasing, and it causes the surprises.
 - **call by value-result** ([§7.5](chapters/07-run-time-environments.md#75-parameter-passing)): (no definition found)
-- **call by name** ([§7.5](chapters/07-run-time-environments.md#75-parameter-passing)): Implemented with a small hidden function called a thunk.
+- **call by name** ([§7.5](chapters/07-run-time-environments.md#75-parameter-passing)): It is implemented with a small hidden function called a thunk, which computes the actual's address when called; the slot holds a pointer to the ...
 - **first fit** ([§7.6](chapters/07-run-time-environments.md#76-the-heap-and-garbage-collection)): It lives on the heap, managed by a memory manager with two operations: allocate a block of a given size, and free it (Dragon Book ...
 - **garbage collection** ([§7.6](chapters/07-run-time-environments.md#76-the-heap-and-garbage-collection)): Garbage collection frees automatically any object the program can no longer reach from its root set (globals, stack variables, registers): - Reference counting: each object ...
 
@@ -111,8 +111,8 @@
 - **leader** ([§8.1](chapters/08-basic-blocks-and-code-generation.md#81-basic-blocks-and-flow-graphs)): A leader is the first instruction of a block.
 - **basic block** ([§8.1](chapters/08-basic-blocks-and-code-generation.md#81-basic-blocks-and-flow-graphs)): A basic block is a maximal sequence of consecutive instructions such that control can enter only at the first instruction and leave only at the ...
 - **flow graph** ([§8.1](chapters/08-basic-blocks-and-code-generation.md#81-basic-blocks-and-flow-graphs)): A flow graph has the blocks as nodes and an edge B → C when C can run immediately after B: either B ends in ...
-- **DAG of a basic block** ([§8.2](chapters/08-basic-blocks-and-code-generation.md#82-optimizing-a-block-with-a-dag)): The DAG of a basic block has (Dragon Book 8.5):
-- **next-use information** ([§8.3](chapters/08-basic-blocks-and-code-generation.md#83-a-simple-code-generator)): (no definition found)
+- **DAG of a basic block** ([§8.2](chapters/08-basic-blocks-and-code-generation.md#82-optimizing-a-block-with-a-dag)): The DAG of a basic block has (Dragon Book 8.5): - a leaf for the initial value of each variable used before it is assigned ...
+- **next-use information** ([§8.3](chapters/08-basic-blocks-and-code-generation.md#83-a-simple-code-generator)): With next-use information the generator sees this and emits nothing for line 4: no `LD R2, d`, and no `ST a, R2` at the end.
 - **register descriptor** ([§8.3](chapters/08-basic-blocks-and-code-generation.md#83-a-simple-code-generator)): Two tables, updated after every instruction: - Register descriptor: for each register, which variables' values it currently holds. - Address descriptor: for each variable, where ...
 - **Sethi-Ullman numbering** ([§8.4](chapters/08-basic-blocks-and-code-generation.md#84-how-many-registers-sethi-ullman-numbering)): For an expression tree with no shared subexpressions, there is a neat way to find the minimum number of registers needed to evaluate it without ...
 - **interference graph** ([§8.5](chapters/08-basic-blocks-and-code-generation.md#85-register-allocation-by-graph-coloring)): Across a whole function, the standard method turns register allocation into coloring a graph (Dragon Book 8.8.4): 1.
@@ -120,18 +120,18 @@
 
 ## Chapter 9: Code optimization and data-flow analysis
 
-- **common subexpression elimination** ([§9.1](chapters/09-code-optimization-and-data-flow.md#91-the-optimizers-toolbox)): (no definition found)
-- **constant folding** ([§9.1](chapters/09-code-optimization-and-data-flow.md#91-the-optimizers-toolbox)): (no definition found)
+- **common subexpression elimination** ([§9.1](chapters/09-code-optimization-and-data-flow.md#91-the-optimizers-toolbox)): Name the tool by its condition: reused a value (common subexpression elimination), replaced a variable by another variable (copy propagation), replaced a variable by a ...
+- **constant folding** ([§9.1](chapters/09-code-optimization-and-data-flow.md#91-the-optimizers-toolbox)): Name the tool by its condition: reused a value (common subexpression elimination), replaced a variable by another variable (copy propagation), replaced a variable by a ...
 - **copy propagation** ([§9.1](chapters/09-code-optimization-and-data-flow.md#91-the-optimizers-toolbox)): After the copy propagation above, if x is dead, `x = t3` goes.
-- **dead code elimination** ([§9.1](chapters/09-code-optimization-and-data-flow.md#91-the-optimizers-toolbox)): (no definition found)
+- **dead code elimination** ([§9.1](chapters/09-code-optimization-and-data-flow.md#91-the-optimizers-toolbox)): Name the tool by its condition: reused a value (common subexpression elimination), replaced a variable by another variable (copy propagation), replaced a variable by a ...
 - **loop-invariant code motion** ([§9.2](chapters/09-code-optimization-and-data-flow.md#92-loop-optimizations)): (no definition found)
 - **induction variable** ([§9.2](chapters/09-code-optimization-and-data-flow.md#92-loop-optimizations)): A variable that changes by a fixed amount each iteration is an induction variable: the loop counter i (i = i + 1), and anything ...
-- **strength reduction** ([§9.2](chapters/09-code-optimization-and-data-flow.md#92-loop-optimizations)): (no definition found)
+- **strength reduction** ([§9.2](chapters/09-code-optimization-and-data-flow.md#92-loop-optimizations)): Multiplication has traditionally cost more than addition, and array indexing produces a multiplication by the element size in nearly every loop that walks an array, ...
 - **data-flow framework** ([§9.3](chapters/09-code-optimization-and-data-flow.md#93-data-flow-analysis-one-recipe-for-many-questions)): Transfer function of a block: how the block changes the facts. 4.
 - **gen set** ([§9.3](chapters/09-code-optimization-and-data-flow.md#93-data-flow-analysis-one-recipe-for-many-questions)): (no definition found)
-- **reaching definitions** ([§9.4](chapters/09-code-optimization-and-data-flow.md#94-reaching-definitions)): A definition of x is an instruction that assigns x.
+- **reaching definitions** ([§9.4](chapters/09-code-optimization-and-data-flow.md#94-reaching-definitions)): Notice the shape of the symptom: in reaching definitions, an error in kill makes sets too big, and too big is safe but wasteful.
 - **live variable analysis** ([§9.5](chapters/09-code-optimization-and-data-flow.md#95-live-variables)): A variable x is live at point p if its value at p may be used along some path starting at p, before x is ...
-- **available expressions** ([§9.6](chapters/09-code-optimization-and-data-flow.md#96-available-expressions-and-constant-propagation)): (no definition found)
+- **available expressions** ([§9.6](chapters/09-code-optimization-and-data-flow.md#96-available-expressions-and-constant-propagation)): UNDEF plays the role that "everything" played for available expressions: the optimistic start for paths not yet seen.
 - **constant propagation** ([§9.6](chapters/09-code-optimization-and-data-flow.md#96-available-expressions-and-constant-propagation)): Constant propagation replaces a variable with a constant when every path gives it that same constant (Dragon Book 9.4).
 - **dominator** ([§9.7](chapters/09-code-optimization-and-data-flow.md#97-dominators-and-natural-loops)): Node d dominates node n (d dom n) if every path from ENTRY to n goes through d.
 - **natural loop** ([§9.7](chapters/09-code-optimization-and-data-flow.md#97-dominators-and-natural-loops)): The natural loop of a back edge n → h is h (the header) plus every node that can reach n without going through h.
@@ -142,9 +142,9 @@
 - **LL(1) cheat sheet** ([§10.2](chapters/10-cheat-sheets.md#102-cheat-sheet-grammars-first-follow-and-ll1)): Grammars (§3.1, §3.2) - One parse tree ↔ one leftmost derivation ↔ one rightmost derivation. - Ambiguous = some string has two parse trees (two ...
 - **LR cheat sheet** ([§10.3](chapters/10-cheat-sheets.md#103-cheat-sheet-the-lr-family)): - Bottom-up = rightmost derivation in reverse.
 - **SDT cheat sheet** ([§10.4](chapters/10-cheat-sheets.md#104-cheat-sheet-syntax-directed-translation)): SDT = actions placed at positions inside bodies (§5.1, §5.4). - Synthesized: computed at the head from children (flows up).
-- **intermediate code cheat sheet** ([§10.5](chapters/10-cheat-sheets.md#105-cheat-sheet-intermediate-code)): `((a+a)+(a+a))+((a+a)+(a+a))`: DAG 4. - TAC: at most one operator on the right; forms `x = y op z`, `x = op y`, `x = y`, ...
-- **run-time cheat sheet** ([§10.6](chapters/10-cheat-sheets.md#106-cheat-sheet-run-time-environments)): Static allocation forbids recursion and dynamic sizes. - Activation record: actual parameters, return value, control link (caller's frame), access link (enclosing scope's frame), saved status ...
-- **back-end cheat sheet** ([§10.7](chapters/10-cheat-sheets.md#107-cheat-sheet-code-generation-and-optimization)): Blocks (§8.1): leaders = first instruction, every jump target, every instruction after a jump.
+- **intermediate code cheat sheet** ([§10.5](chapters/10-cheat-sheets.md#105-cheat-sheet-intermediate-code)): DAG: one node per distinct value; found by value numbers, signature (op, left, right) looked up before every `new` (§6.1). - `a + a*(b-c) + ...
+- **run-time cheat sheet** ([§10.6](chapters/10-cheat-sheets.md#106-cheat-sheet-run-time-environments)): Static allocation forbids recursion and dynamic sizes. - Activation record: actual parameters, returned value, control link (caller's frame), access link (enclosing function's frame), saved machine ...
+- **back-end cheat sheet** ([§10.7](chapters/10-cheat-sheets.md#107-cheat-sheet-code-generation-and-optimization)): Blocks (§8.1): leaders = first instruction, every jump target (conditional or not), every instruction right after a jump.
 
 ## Chapter 11: Flashcards
 
@@ -156,18 +156,18 @@
 
 ## Chapter 12: GATE-pattern solved problems
 
-- **GATE lexing pattern** ([§12.1](chapters/12-gate-pattern-solved-problems.md#121-solved-lexical-analysis)): Every problem in this chapter follows a GATE lexing pattern or its cousins: a pattern that has appeared in GATE CS papers again and again, ...
-- **GATE LL pattern** ([§12.2](chapters/12-gate-pattern-solved-problems.md#122-solved-grammars-first-follow-and-ll1)): The GATE LL pattern: compute one FIRST or FOLLOW set, fill one table cell, or decide LL(1).
-- **GATE LR pattern** ([§12.3](chapters/12-gate-pattern-solved-problems.md#123-solved-the-lr-family)): The GATE LR pattern: count states or items, place a grammar in the hierarchy, find a conflict, or say what YACC does.
-- **GATE SDT pattern** ([§12.4](chapters/12-gate-pattern-solved-problems.md#124-solved-syntax-directed-translation)): The GATE SDT pattern: "what does this print / evaluate to?" or "which SDD is L-attributed?".
-- **GATE intermediate-code pattern** ([§12.5](chapters/12-gate-pattern-solved-problems.md#125-solved-intermediate-code-and-basic-blocks)): The GATE intermediate-code pattern: count DAG nodes, temporaries, quadruples or triples, SSA versions, basic blocks; compute an array address.
-- **GATE run-time pattern** ([§12.6](chapters/12-gate-pattern-solved-problems.md#126-solved-run-time-and-parameter-passing)): The GATE run-time pattern: predict output under static vs dynamic scope or under four parameter-passing methods, or count activations and stack depth.
-- **GATE data-flow pattern** ([§12.7](chapters/12-gate-pattern-solved-problems.md#127-solved-optimization-and-data-flow)): The GATE data-flow pattern: live variables at a point, reaching definitions, available expressions, minimum registers, or naming an optimization.
+- **GATE lexing pattern** ([§12.1](chapters/12-gate-pattern-solved-problems.md#121-solved-lexical-analysis)): This section's shape is the GATE lexing pattern: count the tokens in a piece of C, name the phase that catches an error, predict what ...
+- **GATE LL pattern** ([§12.2](chapters/12-gate-pattern-solved-problems.md#122-solved-grammars-first-follow-and-ll1)): The GATE LL pattern: compute one FIRST or FOLLOW set, fill one cell of the LL(1) table, decide whether a grammar is LL(1), remove left ...
+- **GATE LR pattern** ([§12.3](chapters/12-gate-pattern-solved-problems.md#123-solved-the-lr-family)): The GATE LR pattern: count states or items, place a grammar on the parser hierarchy of §4.6, find a conflict and name its kind, trace ...
+- **GATE SDT pattern** ([§12.4](chapters/12-gate-pattern-solved-problems.md#124-solved-syntax-directed-translation)): The GATE SDT pattern has two faces.
+- **GATE intermediate-code pattern** ([§12.5](chapters/12-gate-pattern-solved-problems.md#125-solved-intermediate-code-and-basic-blocks)): The GATE intermediate-code pattern is a counting pattern: count the nodes of a DAG, the temporaries in three-address code, the quadruples or triples, the versions ...
+- **GATE run-time pattern** ([§12.6](chapters/12-gate-pattern-solved-problems.md#126-solved-run-time-and-parameter-passing)): The GATE run-time pattern: run a small program under static scope and under dynamic scope, or under call by value, reference, value-result and name, and ...
+- **GATE data-flow pattern** ([§12.7](chapters/12-gate-pattern-solved-problems.md#127-solved-optimization-and-data-flow)): The GATE data-flow pattern: give the live variables at a point, the definitions that reach a block, the expressions available at a block, the minimum ...
 
 ## Chapter 13: Semester exam survival
 
 - **long-answer structure** ([§13.1](chapters/13-semester-exam-survival.md#131-how-to-write-a-long-answer-that-scores)): The same knowledge scores very differently depending on the long-answer structure you use.
-- **front-end model answer** ([§13.2](chapters/13-semester-exam-survival.md#132-model-answers-front-end)): Each front-end model answer below is written the way to write it in the exam: skeleton first, then the content you should put in each ...
-- **parsing model answer** ([§13.3](chapters/13-semester-exam-survival.md#133-model-answers-parsing)): Every parsing model answer has the same backbone: transform the grammar if needed, compute sets, build the table, decide, then parse a string.
-- **translation model answer** ([§13.4](chapters/13-semester-exam-survival.md#134-model-answers-translation-and-intermediate-code)): (no definition found)
-- **back-end model answer** ([§13.5](chapters/13-semester-exam-survival.md#135-model-answers-run-time-code-generation-and-optimization)): (no definition found)
+- **front-end model answer** ([§13.2](chapters/13-semester-exam-survival.md#132-model-answers-front-end)): Each front-end model answer below gives that shape first (the skeleton, one line you can memorise), then the content that fills it, written the way ...
+- **parsing model answer** ([§13.3](chapters/13-semester-exam-survival.md#133-model-answers-parsing)): Every parsing model answer has the same backbone: transform the grammar if needed, compute the sets, build the table, decide (is it LL(1)?
+- **translation model answer** ([§13.4](chapters/13-semester-exam-survival.md#134-model-answers-translation-and-intermediate-code)): Each translation model answer below has a fixed worked example, and the scheme gives most of its marks for that example, worked visibly: every attribute ...
+- **back-end model answer** ([§13.5](chapters/13-semester-exam-survival.md#135-model-answers-run-time-code-generation-and-optimization)): These questions look like essays, and that is the trap: a back-end model answer written as an essay scores badly, because the scheme wants a ...

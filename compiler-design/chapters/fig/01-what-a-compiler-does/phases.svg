@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 408 1056" width="408" height="1056" role="img" aria-labelledby="phases-t phases-d" data-kind="flow" data-count="9">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 1072" width="440" height="1072" role="img" aria-labelledby="phases-t phases-d" data-kind="flow" data-count="9">
 <title id="phases-t">The six phases, one desk each</title>
-<desc id="phases-d">Flow chart, top to bottom. source text leads to lexical analyzer (characters). lexical analyzer leads to syntax analyzer (tokens). syntax analyzer leads to semantic analyzer (syntax tree). semantic analyzer leads to intermediate code generator (checked tree). intermediate code generator leads to code optimizer (three-address code). code optimizer leads to code generator (better code). code generator leads to target code. symbol table stands alone. lexical analyzer and syntax analyzer are highlighted.</desc>
+<desc id="phases-d">Flow chart, top to bottom. source text leads to lexical analyzer (characters). lexical analyzer leads to syntax analyzer (tokens). syntax analyzer leads to semantic analyzer (tree). semantic analyzer leads to intermediate code generator (checked tree). intermediate code generator leads to code optimizer (simple instructions). code optimizer leads to code generator (better instructions). code generator leads to target code. shared notebook stands alone. lexical analyzer and syntax analyzer are highlighted.</desc>
 <style>.bg{fill:#E6ECF0}.sh{fill:#000000}.box{fill:#FFFFFF;stroke:#000000;stroke-width:2.5}.hot{fill:#FFE600;stroke:#000000;stroke-width:4.5}.mut{fill:#CDD5DC;stroke:#000000;stroke-width:2.5;stroke-dasharray:6 4}.band{fill:#F6F8FA;stroke:#000000;stroke-width:2.5}.note{fill:#FFFFFF;stroke:#000000;stroke-width:1.5}.deco{stroke:#000000;fill:none;stroke-width:2}.ek{stroke:#000000;fill:none;stroke-width:2}.er{stroke:#D92B2B;fill:none;stroke-width:3}.eb{stroke:#1F4BFF;fill:none;stroke-dasharray:7 5;stroke-width:2}.ep{stroke:#1F4BFF;fill:none;stroke-dasharray:7 5;stroke-width:2}.hk{fill:#000000}.hr{fill:#D92B2B}.hb{fill:#1F4BFF}.hp{stroke:#1F4BFF;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:2.5}.dot{fill:#1F4BFF}.tick{fill:#000000}.life{stroke:#3B4651;fill:none;stroke-dasharray:4 5;stroke-width:1.5}.plate{fill:#E6ECF0}.plateb{fill:#F6F8FA}.ink{fill:#000000}.soft{fill:#3B4651}.hink{fill:#000000}.t{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:15px;font-weight:600}.s{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:13px;font-weight:600}.tt{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:17px;font-weight:700}.m{font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace}@media (prefers-color-scheme:dark){svg:not([data-theme="light"]) .bg{fill:#08090B}svg:not([data-theme="light"]) .sh{fill:#000000}svg:not([data-theme="light"]) .box{fill:#121417;stroke:#E8E5DE}svg:not([data-theme="light"]) .hot{fill:#F2D13A;stroke:#E8E5DE}svg:not([data-theme="light"]) .mut{fill:#0E1013;stroke:#E8E5DE}svg:not([data-theme="light"]) .band{fill:#1D2025;stroke:#E8E5DE}svg:not([data-theme="light"]) .note{fill:#121417;stroke:#E8E5DE}svg:not([data-theme="light"]) .deco{stroke:#E8E5DE}svg:not([data-theme="light"]) .ek{stroke:#E8E5DE}svg:not([data-theme="light"]) .er{stroke:#FF7B72}svg:not([data-theme="light"]) .eb{stroke:#8EA6FF}svg:not([data-theme="light"]) .ep{stroke:#8EA6FF}svg:not([data-theme="light"]) .hk{fill:#E8E5DE}svg:not([data-theme="light"]) .hr{fill:#FF7B72}svg:not([data-theme="light"]) .hb{fill:#8EA6FF}svg:not([data-theme="light"]) .hp{stroke:#8EA6FF}svg:not([data-theme="light"]) .dot{fill:#8EA6FF}svg:not([data-theme="light"]) .tick{fill:#E8E5DE}svg:not([data-theme="light"]) .life{stroke:#A7AEB7}svg:not([data-theme="light"]) .plate{fill:#08090B}svg:not([data-theme="light"]) .plateb{fill:#1D2025}svg:not([data-theme="light"]) .ink{fill:#E8E5DE}svg:not([data-theme="light"]) .soft{fill:#A7AEB7}svg:not([data-theme="light"]) .hink{fill:#000000}}svg[data-theme="dark"] .bg{fill:#08090B}svg[data-theme="dark"] .sh{fill:#000000}svg[data-theme="dark"] .box{fill:#121417;stroke:#E8E5DE}svg[data-theme="dark"] .hot{fill:#F2D13A;stroke:#E8E5DE}svg[data-theme="dark"] .mut{fill:#0E1013;stroke:#E8E5DE}svg[data-theme="dark"] .band{fill:#1D2025;stroke:#E8E5DE}svg[data-theme="dark"] .note{fill:#121417;stroke:#E8E5DE}svg[data-theme="dark"] .deco{stroke:#E8E5DE}svg[data-theme="dark"] .ek{stroke:#E8E5DE}svg[data-theme="dark"] .er{stroke:#FF7B72}svg[data-theme="dark"] .eb{stroke:#8EA6FF}svg[data-theme="dark"] .ep{stroke:#8EA6FF}svg[data-theme="dark"] .hk{fill:#E8E5DE}svg[data-theme="dark"] .hr{fill:#FF7B72}svg[data-theme="dark"] .hb{fill:#8EA6FF}svg[data-theme="dark"] .hp{stroke:#8EA6FF}svg[data-theme="dark"] .dot{fill:#8EA6FF}svg[data-theme="dark"] .tick{fill:#E8E5DE}svg[data-theme="dark"] .life{stroke:#A7AEB7}svg[data-theme="dark"] .plate{fill:#08090B}svg[data-theme="dark"] .plateb{fill:#1D2025}svg[data-theme="dark"] .ink{fill:#E8E5DE}svg[data-theme="dark"] .soft{fill:#A7AEB7}svg[data-theme="dark"] .hink{fill:#000000}</style>
-<rect class="bg" data-role="bg" x="0" y="0" width="408" height="1056"/>
+<rect class="bg" data-role="bg" x="0" y="0" width="440" height="1072"/>
 <rect class="sh" data-role="shadow" data-for="src" x="44" y="68" width="160" height="64" rx="32"/>
 <rect class="box" data-role="node" data-id="src" data-shape="pill" x="40" y="64" width="160" height="64" rx="32"/>
 <rect class="sh" data-role="shadow" data-for="lex" x="36" y="212" width="176" height="48"/>
@@ -15,13 +15,13 @@
 <rect class="box" data-role="node" data-id="icg" data-shape="box" x="24" y="592" width="192" height="64"/>
 <rect class="sh" data-role="shadow" data-for="opt" x="44" y="756" width="160" height="48"/>
 <rect class="box" data-role="node" data-id="opt" data-shape="box" x="40" y="752" width="160" height="48"/>
-<rect class="sh" data-role="shadow" data-for="gen" x="36" y="884" width="176" height="48"/>
-<rect class="box" data-role="node" data-id="gen" data-shape="box" x="32" y="880" width="176" height="48"/>
-<rect class="sh" data-role="shadow" data-for="tgt" x="44" y="980" width="160" height="48" rx="24"/>
-<rect class="box" data-role="node" data-id="tgt" data-shape="pill" x="40" y="976" width="160" height="48" rx="24"/>
-<rect class="sh" data-role="shadow" data-for="sym" x="236" y="68" width="144" height="64"/>
-<rect class="box" data-role="node" data-id="sym" data-shape="store" x="232" y="64" width="144" height="64"/>
-<path class="deco" data-role="deco" d="M232 72H376"/>
+<rect class="sh" data-role="shadow" data-for="gen" x="36" y="900" width="176" height="48"/>
+<rect class="box" data-role="node" data-id="gen" data-shape="box" x="32" y="896" width="176" height="48"/>
+<rect class="sh" data-role="shadow" data-for="tgt" x="44" y="996" width="160" height="48" rx="24"/>
+<rect class="box" data-role="node" data-id="tgt" data-shape="pill" x="40" y="992" width="160" height="48" rx="24"/>
+<rect class="sh" data-role="shadow" data-for="sym" x="236" y="68" width="176" height="64"/>
+<rect class="box" data-role="node" data-id="sym" data-shape="store" x="232" y="64" width="176" height="64"/>
+<path class="deco" data-role="deco" d="M232 72H408"/>
 <path class="ek" data-role="edge" data-id="e1" data-from="src" data-to="lex" d="M120 132L120 199"/>
 <path class="hk" data-role="head" data-for="e1" d="M120 208L115 198L125 198Z"/>
 <path class="ek" data-role="edge" data-id="e2" data-from="lex" data-to="syn" d="M120 260L120 327"/>
@@ -32,10 +32,10 @@
 <path class="hk" data-role="head" data-for="e4" d="M120 592L115 582L125 582Z"/>
 <path class="ek" data-role="edge" data-id="e5" data-from="icg" data-to="opt" d="M120 660L120 743"/>
 <path class="hk" data-role="head" data-for="e5" d="M120 752L115 742L125 742Z"/>
-<path class="ek" data-role="edge" data-id="e6" data-from="opt" data-to="gen" d="M120 804L120 871"/>
-<path class="hk" data-role="head" data-for="e6" d="M120 880L115 870L125 870Z"/>
-<path class="ek" data-role="edge" data-id="e7" data-from="gen" data-to="tgt" d="M120 932L120 967"/>
-<path class="hk" data-role="head" data-for="e7" d="M120 976L115 966L125 966Z"/>
+<path class="ek" data-role="edge" data-id="e6" data-from="opt" data-to="gen" d="M120 804L120 887"/>
+<path class="hk" data-role="head" data-for="e6" d="M120 896L115 886L125 886Z"/>
+<path class="ek" data-role="edge" data-id="e7" data-from="gen" data-to="tgt" d="M120 948L120 983"/>
+<path class="hk" data-role="head" data-for="e7" d="M120 992L115 982L125 982Z"/>
 <text class="tt ink" data-role="title" data-id="title"><tspan x="24" y="41">The six phases, one desk each</tspan></text>
 <text class="t ink" data-role="label" data-id="src" data-in="src" text-anchor="middle"><tspan x="120" y="101.2">source text</tspan></text>
 <text class="t hink" data-role="label" data-id="lex" data-in="lex" text-anchor="middle"><tspan x="120" y="237.2">lexical analyzer</tspan></text>
@@ -43,19 +43,19 @@
 <text class="t ink" data-role="label" data-id="sem" data-in="sem" text-anchor="middle"><tspan x="120" y="493.2">semantic analyzer</tspan></text>
 <text class="t ink" data-role="label" data-id="icg" data-in="icg" text-anchor="middle"><tspan x="120" y="619.5">intermediate code</tspan><tspan x="120" y="639">generator</tspan></text>
 <text class="t ink" data-role="label" data-id="opt" data-in="opt" text-anchor="middle"><tspan x="120" y="781.2">code optimizer</tspan></text>
-<text class="t ink" data-role="label" data-id="gen" data-in="gen" text-anchor="middle"><tspan x="120" y="909.2">code generator</tspan></text>
-<text class="t ink" data-role="label" data-id="tgt" data-in="tgt" text-anchor="middle"><tspan x="120" y="1005.2">target code</tspan></text>
-<text class="t ink" data-role="label" data-id="sym" data-in="sym" text-anchor="middle"><tspan x="304" y="105.2">symbol table</tspan></text>
+<text class="t ink" data-role="label" data-id="gen" data-in="gen" text-anchor="middle"><tspan x="120" y="925.2">code generator</tspan></text>
+<text class="t ink" data-role="label" data-id="tgt" data-in="tgt" text-anchor="middle"><tspan x="120" y="1021.2">target code</tspan></text>
+<text class="t ink" data-role="label" data-id="sym" data-in="sym" text-anchor="middle"><tspan x="320" y="105.2">shared notebook</tspan></text>
 <rect class="plate" data-role="plate" data-for="e1" x="76.3" y="157.6" width="87.4" height="20.9"/>
 <text class="s ink" data-role="label" data-id="e1" text-anchor="middle"><tspan x="120" y="172.6">characters</tspan></text>
 <rect class="plate" data-role="plate" data-for="e2" x="91" y="285.6" width="57.9" height="20.9"/>
 <text class="s ink" data-role="label" data-id="e2" text-anchor="middle"><tspan x="120" y="300.6">tokens</tspan></text>
-<rect class="plate" data-role="plate" data-for="e3" x="74.4" y="413.6" width="91.3" height="20.9"/>
-<text class="s ink" data-role="label" data-id="e3" text-anchor="middle"><tspan x="120" y="428.6">syntax tree</tspan></text>
+<rect class="plate" data-role="plate" data-for="e3" x="101.2" y="413.6" width="37.6" height="20.9"/>
+<text class="s ink" data-role="label" data-id="e3" text-anchor="middle"><tspan x="120" y="428.6">tree</tspan></text>
 <rect class="plate" data-role="plate" data-for="e4" x="67.6" y="541.5" width="104.7" height="20.9"/>
 <text class="s ink" data-role="label" data-id="e4" text-anchor="middle"><tspan x="120" y="556.5">checked tree</tspan></text>
-<rect class="plate" data-role="plate" data-for="e5" x="63.4" y="685.1" width="113.2" height="37.8"/>
-<text class="s ink" data-role="label" data-id="e5" text-anchor="middle"><tspan x="120" y="700.1">three-address</tspan><tspan x="120" y="717">code</tspan></text>
-<rect class="plate" data-role="plate" data-for="e6" x="73.5" y="829.5" width="93.1" height="20.9"/>
-<text class="s ink" data-role="label" data-id="e6" text-anchor="middle"><tspan x="120" y="844.5">better code</tspan></text>
+<rect class="plate" data-role="plate" data-for="e5" x="72" y="685.1" width="96.1" height="37.8"/>
+<text class="s ink" data-role="label" data-id="e5" text-anchor="middle"><tspan x="120" y="700.1">simple</tspan><tspan x="120" y="717">instructions</tspan></text>
+<rect class="plate" data-role="plate" data-for="e6" x="72" y="829.1" width="96.1" height="37.8"/>
+<text class="s ink" data-role="label" data-id="e6" text-anchor="middle"><tspan x="120" y="844.1">better</tspan><tspan x="120" y="861">instructions</tspan></text>
 </svg>

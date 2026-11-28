@@ -1,0 +1,254 @@
+{
+  "book_pass": 13,
+  "chapters": {
+    "1": {
+      "facts": {},
+      "hash": "04c4fa838241cb34",
+      "planned": 6,
+      "sections": [
+        "1.1",
+        "1.2",
+        "1.3",
+        "1.4",
+        "1.5",
+        "1.6"
+      ],
+      "state": "reviewed",
+      "unrun": 0,
+      "words": 5293
+    },
+    "10": {
+      "facts": {},
+      "hash": "f00a680b04b7893c",
+      "planned": 8,
+      "sections": [
+        "10.1",
+        "10.2",
+        "10.3",
+        "10.4",
+        "10.5",
+        "10.6",
+        "10.7",
+        "10.8"
+      ],
+      "state": "reviewed",
+      "unrun": 0,
+      "words": 3642
+    },
+    "11": {
+      "facts": {
+        "run": 6
+      },
+      "hash": "a830e08776d9b376",
+      "planned": 6,
+      "sections": [
+        "11.1",
+        "11.2",
+        "11.3",
+        "11.4",
+        "11.5",
+        "11.6"
+      ],
+      "state": "reviewed",
+      "unrun": 0,
+      "words": 2899
+    },
+    "12": {
+      "facts": {
+        "run": 4,
+        "source": 3
+      },
+      "hash": "1682b0942a6584a9",
+      "planned": 8,
+      "sections": [
+        "12.1",
+        "12.2",
+        "12.3",
+        "12.4",
+        "12.5",
+        "12.6",
+        "12.7",
+        "12.8"
+      ],
+      "state": "reviewed",
+      "unrun": 0,
+      "words": 14679
+    },
+    "13": {
+      "facts": {
+        "run": 1
+      },
+      "hash": "9b083ef528322b5c",
+      "planned": 6,
+      "sections": [
+        "13.1",
+        "13.2",
+        "13.3",
+        "13.4",
+        "13.5",
+        "13.6"
+      ],
+      "state": "reviewed",
+      "unrun": 0,
+      "words": 12600
+    },
+    "2": {
+      "facts": {
+        "run": 3
+      },
+      "hash": "445e3fd4b246af50",
+      "planned": 8,
+      "sections": [
+        "2.1",
+        "2.2",
+        "2.3",
+        "2.4",
+        "2.5",
+        "2.6",
+        "2.7",
+        "2.8"
+      ],
+      "state": "reviewed",
+      "unrun": 0,
+      "words": 8122
+    },
+    "3": {
+      "facts": {
+        "run": 3
+      },
+      "hash": "1325f902d7070f9a",
+      "planned": 7,
+      "sections": [
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4",
+        "3.5",
+        "3.6",
+        "3.7"
+      ],
+      "state": "reviewed",
+      "unrun": 0,
+      "words": 7519
+    },
+    "4": {
+      "facts": {
+        "run": 10,
+        "source": 1
+      },
+      "hash": "33970b05c27e34d7",
+      "planned": 8,
+      "sections": [
+        "4.1",
+        "4.2",
+        "4.3",
+        "4.4",
+        "4.5",
+        "4.6",
+        "4.7",
+        "4.8"
+      ],
+      "state": "reviewed",
+      "unrun": 0,
+      "words": 13449
+    },
+    "5": {
+      "facts": {
+        "run": 12
+      },
+      "hash": "bb5e51c834f54357",
+      "planned": 6,
+      "sections": [
+        "5.1",
+        "5.2",
+        "5.3",
+        "5.4",
+        "5.5",
+        "5.6"
+      ],
+      "state": "reviewed",
+      "unrun": 0,
+      "words": 7335
+    },
+    "6": {
+      "facts": {
+        "run": 1
+      },
+      "hash": "737d4601a9d07b7c",
+      "planned": 7,
+      "sections": [
+        "6.1",
+        "6.2",
+        "6.3",
+        "6.4",
+        "6.5",
+        "6.6",
+        "6.7"
+      ],
+      "state": "reviewed",
+      "unrun": 0,
+      "words": 7886
+    },
+    "7": {
+      "facts": {
+        "run": 1,
+        "source": 1
+      },
+      "hash": "165ee71e2c773bec",
+      "planned": 7,
+      "sections": [
+        "7.1",
+        "7.2",
+        "7.3",
+        "7.4",
+        "7.5",
+        "7.6",
+        "7.7"
+      ],
+      "state": "reviewed",
+      "unrun": 0,
+      "words": 7071
+    },
+    "8": {
+      "facts": {
+        "reworded": 1,
+        "run": 4
+      },
+      "hash": "500b076a4248ad8a",
+      "planned": 7,
+      "sections": [
+        "8.1",
+        "8.2",
+        "8.3",
+        "8.4",
+        "8.5",
+        "8.6",
+        "8.7"
+      ],
+      "state": "reviewed",
+      "unrun": 0,
+      "words": 8227
+    },
+    "9": {
+      "facts": {
+        "reworded": 1,
+        "run": 4
+      },
+      "hash": "337c58710484e486",
+      "planned": 8,
+      "sections": [
+        "9.1",
+        "9.2",
+        "9.3",
+        "9.4",
+        "9.5",
+        "9.6",
+        "9.7",
+        "9.8"
+      ],
+      "state": "reviewed",
+      "unrun": 0,
+      "words": 9987
+    }
+  }
+}

@@ -5,27 +5,27 @@ For a CS undergraduate preparing for semester exams and GATE, who knows basic C 
 
 ## Part I · See the whole machine
 
-- [1 What a compiler does, phase by phase](chapters/01-what-a-compiler-does.md) · written · 6 of 6 sections
+- [1 What a compiler does, phase by phase](chapters/01-what-a-compiler-does.md) · reviewed · 6 of 6 sections
 
 ## Part II · The front end
 
-- [2 Lexical analysis: chopping text into tokens](chapters/02-lexical-analysis.md) · written · 8 of 8 sections
-- [3 Grammars and top-down parsing](chapters/03-grammars-and-top-down-parsing.md) · written · 7 of 7 sections
-- [4 Bottom-up parsing: the LR family](chapters/04-bottom-up-parsing.md) · written · 8 of 8 sections
-- [5 Syntax-directed translation](chapters/05-syntax-directed-translation.md) · written · 6 of 6 sections
-- [6 Intermediate code](chapters/06-intermediate-code.md) · written · 7 of 7 sections
+- [2 Lexical analysis: chopping text into tokens](chapters/02-lexical-analysis.md) · reviewed · 8 of 8 sections
+- [3 Grammars and top-down parsing](chapters/03-grammars-and-top-down-parsing.md) · reviewed · 7 of 7 sections
+- [4 Bottom-up parsing: the LR family](chapters/04-bottom-up-parsing.md) · reviewed · 8 of 8 sections
+- [5 Syntax-directed translation](chapters/05-syntax-directed-translation.md) · reviewed · 6 of 6 sections
+- [6 Intermediate code](chapters/06-intermediate-code.md) · reviewed · 7 of 7 sections
 
 ## Part III · The back end
 
-- [7 Run-time environments](chapters/07-run-time-environments.md) · written · 7 of 7 sections
-- [8 Basic blocks and code generation](chapters/08-basic-blocks-and-code-generation.md) · written · 7 of 7 sections
-- [9 Code optimization and data-flow analysis](chapters/09-code-optimization-and-data-flow.md) · written · 8 of 8 sections
+- [7 Run-time environments](chapters/07-run-time-environments.md) · reviewed · 7 of 7 sections
+- [8 Basic blocks and code generation](chapters/08-basic-blocks-and-code-generation.md) · reviewed · 7 of 7 sections
+- [9 Code optimization and data-flow analysis](chapters/09-code-optimization-and-data-flow.md) · reviewed · 8 of 8 sections
 
 ## Part IV · Exam kit
 
-- [10 Cheat sheets](chapters/10-cheat-sheets.md) · written · 8 of 8 sections
-- [11 Flashcards](chapters/11-flashcards.md) · written · 6 of 6 sections
-- [12 GATE-pattern solved problems](chapters/12-gate-pattern-solved-problems.md) · written · 8 of 8 sections
-- [13 Semester exam survival](chapters/13-semester-exam-survival.md) · written · 6 of 6 sections
+- [10 Cheat sheets](chapters/10-cheat-sheets.md) · reviewed · 8 of 8 sections
+- [11 Flashcards](chapters/11-flashcards.md) · reviewed · 6 of 6 sections
+- [12 GATE-pattern solved problems](chapters/12-gate-pattern-solved-problems.md) · reviewed · 8 of 8 sections
+- [13 Semester exam survival](chapters/13-semester-exam-survival.md) · reviewed · 6 of 6 sections
 
-[Key terms](KEYTERMS.md) · [Index](INDEX.md)
+[Key terms](KEYTERMS.md) · [Index](INDEX.md) · [Checked facts](FACTS.md)
