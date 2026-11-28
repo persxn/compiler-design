@@ -1,0 +1,1282 @@
+{
+ "schema": 3,
+ "books": [
+  {
+   "name": "compiler-design",
+   "title": "Compiler Design, Explained Like a Story",
+   "for": "a CS undergraduate preparing for semester exams and GATE, who knows basic C and a little automata theory, and has never looked inside a compiler",
+   "parts": [
+    {
+     "title": "Part I · See the whole machine",
+     "chapters": [
+      {
+       "n": 1,
+       "title": "What a compiler does, phase by phase",
+       "file": "compiler-design/chapters/01-what-a-compiler-does.md",
+       "state": "written",
+       "words": 3138,
+       "sections": [
+        {
+         "id": "1.1",
+         "title": "One line's journey through a compiler",
+         "kind": "lesson",
+         "level": 1,
+         "state": "written",
+         "words": 987,
+         "teaches": [
+          "compiler",
+          "phase"
+         ],
+         "anchor": "11-one-lines-journey-through-a-compiler"
+        },
+        {
+         "id": "1.2",
+         "title": "Compilers, interpreters and their helpers",
+         "kind": "short",
+         "level": 1,
+         "state": "written",
+         "words": 347,
+         "teaches": [
+          "interpreter",
+          "language-processing-system"
+         ],
+         "anchor": "12-compilers-interpreters-and-their-helpers"
+        },
+        {
+         "id": "1.3",
+         "title": "Front end, back end and passes",
+         "kind": "short",
+         "level": 1,
+         "state": "written",
+         "words": 336,
+         "teaches": [
+          "front-end",
+          "pass"
+         ],
+         "anchor": "13-front-end-back-end-and-passes"
+        },
+        {
+         "id": "1.4",
+         "title": "The symbol table and errors in every phase",
+         "kind": "short",
+         "level": 1,
+         "state": "written",
+         "words": 356,
+         "teaches": [
+          "symbol-table",
+          "error-phase"
+         ],
+         "anchor": "14-the-symbol-table-and-errors-in-every-phase"
+        },
+        {
+         "id": "1.5",
+         "title": "Bootstrapping and cross compilers",
+         "kind": "short",
+         "level": 1,
+         "state": "written",
+         "words": 370,
+         "teaches": [
+          "bootstrapping",
+          "cross-compiler"
+         ],
+         "anchor": "15-bootstrapping-and-cross-compilers"
+        },
+        {
+         "id": "1.6",
+         "title": "Practice: name the phase",
+         "kind": "practice",
+         "level": 2,
+         "state": "written",
+         "words": 742,
+         "teaches": [],
+         "anchor": "16-practice-name-the-phase"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Part II · The front end",
+     "chapters": [
+      {
+       "n": 2,
+       "title": "Lexical analysis: chopping text into tokens",
+       "file": null,
+       "state": "planned",
+       "words": 0,
+       "sections": [
+        {
+         "id": "2.1",
+         "title": "Tokens, lexemes and patterns",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "token",
+          "lexeme",
+          "pattern"
+         ],
+         "anchor": "21-tokens-lexemes-and-patterns"
+        },
+        {
+         "id": "2.2",
+         "title": "Counting tokens like a GATE examiner",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "token-counting"
+         ],
+         "anchor": "22-counting-tokens-like-a-gate-examiner"
+        },
+        {
+         "id": "2.3",
+         "title": "Regular expressions and regular definitions",
+         "kind": "short",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "regular-definition"
+         ],
+         "anchor": "23-regular-expressions-and-regular-definitions"
+        },
+        {
+         "id": "2.4",
+         "title": "From a regular expression to an NFA",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "thompson-construction"
+         ],
+         "anchor": "24-from-a-regular-expression-to-an-nfa"
+        },
+        {
+         "id": "2.5",
+         "title": "From an NFA to a DFA",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "epsilon-closure",
+          "subset-construction"
+         ],
+         "anchor": "25-from-an-nfa-to-a-dfa"
+        },
+        {
+         "id": "2.6",
+         "title": "Making the DFA as small as possible",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "dfa-minimization"
+         ],
+         "anchor": "26-making-the-dfa-as-small-as-possible"
+        },
+        {
+         "id": "2.7",
+         "title": "Lex, input buffering and lexical errors",
+         "kind": "short",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "lex-tool",
+          "input-buffering",
+          "lexical-error"
+         ],
+         "anchor": "27-lex-input-buffering-and-lexical-errors"
+        },
+        {
+         "id": "2.8",
+         "title": "Practice: build a scanner by hand",
+         "kind": "practice",
+         "level": 3,
+         "state": "planned",
+         "words": 0,
+         "teaches": [],
+         "anchor": "28-practice-build-a-scanner-by-hand"
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "title": "Grammars and top-down parsing",
+       "file": null,
+       "state": "planned",
+       "words": 0,
+       "sections": [
+        {
+         "id": "3.1",
+         "title": "Grammars, derivations and parse trees",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "cfg",
+          "derivation",
+          "parse-tree"
+         ],
+         "anchor": "31-grammars-derivations-and-parse-trees"
+        },
+        {
+         "id": "3.2",
+         "title": "Ambiguity, and how to get rid of it",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "ambiguity",
+          "precedence-grammar"
+         ],
+         "anchor": "32-ambiguity-and-how-to-get-rid-of-it"
+        },
+        {
+         "id": "3.3",
+         "title": "Left recursion and left factoring",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "left-recursion",
+          "left-factoring"
+         ],
+         "anchor": "33-left-recursion-and-left-factoring"
+        },
+        {
+         "id": "3.4",
+         "title": "FIRST and FOLLOW",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "first-set",
+          "follow-set"
+         ],
+         "anchor": "34-first-and-follow"
+        },
+        {
+         "id": "3.5",
+         "title": "Building the LL(1) table",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "ll1-table",
+          "ll1-test"
+         ],
+         "anchor": "35-building-the-ll1-table"
+        },
+        {
+         "id": "3.6",
+         "title": "Recursive descent and the predictive parsing loop",
+         "kind": "short",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "recursive-descent",
+          "predictive-trace"
+         ],
+         "anchor": "36-recursive-descent-and-the-predictive-parsing-loop"
+        },
+        {
+         "id": "3.7",
+         "title": "Practice: an LL(1) parser on paper",
+         "kind": "practice",
+         "level": 3,
+         "state": "planned",
+         "words": 0,
+         "teaches": [],
+         "anchor": "37-practice-an-ll1-parser-on-paper"
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "title": "Bottom-up parsing: the LR family",
+       "file": null,
+       "state": "planned",
+       "words": 0,
+       "sections": [
+        {
+         "id": "4.1",
+         "title": "Shift, reduce and handles",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "shift-reduce",
+          "handle"
+         ],
+         "anchor": "41-shift-reduce-and-handles"
+        },
+        {
+         "id": "4.2",
+         "title": "LR(0) items and the canonical automaton",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "lr0-item",
+          "closure-goto"
+         ],
+         "anchor": "42-lr0-items-and-the-canonical-automaton"
+        },
+        {
+         "id": "4.3",
+         "title": "LR(0) and SLR(1) tables",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "lr0-table",
+          "slr-table",
+          "sr-conflict"
+         ],
+         "anchor": "43-lr0-and-slr1-tables"
+        },
+        {
+         "id": "4.4",
+         "title": "Canonical LR(1)",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "lr1-item",
+          "clr-table"
+         ],
+         "anchor": "44-canonical-lr1"
+        },
+        {
+         "id": "4.5",
+         "title": "LALR(1): merging look-alike states",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "lalr",
+          "merge-conflict"
+         ],
+         "anchor": "45-lalr1-merging-look-alike-states"
+        },
+        {
+         "id": "4.6",
+         "title": "The power ladder",
+         "kind": "short",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "parser-hierarchy"
+         ],
+         "anchor": "46-the-power-ladder"
+        },
+        {
+         "id": "4.7",
+         "title": "Operator precedence and YACC's tie-breaking",
+         "kind": "short",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "operator-precedence",
+          "yacc-resolution"
+         ],
+         "anchor": "47-operator-precedence-and-yaccs-tie-breaking"
+        },
+        {
+         "id": "4.8",
+         "title": "Practice: the full LR workout",
+         "kind": "practice",
+         "level": 3,
+         "state": "planned",
+         "words": 0,
+         "teaches": [],
+         "anchor": "48-practice-the-full-lr-workout"
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "title": "Syntax-directed translation",
+       "file": null,
+       "state": "planned",
+       "words": 0,
+       "sections": [
+        {
+         "id": "5.1",
+         "title": "Attributes: a backpack for every grammar symbol",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "sdd",
+          "synthesized-attribute",
+          "inherited-attribute"
+         ],
+         "anchor": "51-attributes-a-backpack-for-every-grammar-symbol"
+        },
+        {
+         "id": "5.2",
+         "title": "Annotated parse trees and dependency graphs",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "annotated-tree",
+          "dependency-graph"
+         ],
+         "anchor": "52-annotated-parse-trees-and-dependency-graphs"
+        },
+        {
+         "id": "5.3",
+         "title": "S-attributed and L-attributed definitions",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "s-attributed",
+          "l-attributed"
+         ],
+         "anchor": "53-s-attributed-and-l-attributed-definitions"
+        },
+        {
+         "id": "5.4",
+         "title": "Translation schemes: actions inside productions",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "sdt-scheme",
+          "embedded-action"
+         ],
+         "anchor": "54-translation-schemes-actions-inside-productions"
+        },
+        {
+         "id": "5.5",
+         "title": "Type checking and type expressions",
+         "kind": "short",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "type-checking",
+          "type-expression"
+         ],
+         "anchor": "55-type-checking-and-type-expressions"
+        },
+        {
+         "id": "5.6",
+         "title": "Practice: run the translator by hand",
+         "kind": "practice",
+         "level": 3,
+         "state": "planned",
+         "words": 0,
+         "teaches": [],
+         "anchor": "56-practice-run-the-translator-by-hand"
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "title": "Intermediate code",
+       "file": null,
+       "state": "planned",
+       "words": 0,
+       "sections": [
+        {
+         "id": "6.1",
+         "title": "Syntax trees and DAGs",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "syntax-tree",
+          "expression-dag"
+         ],
+         "anchor": "61-syntax-trees-and-dags"
+        },
+        {
+         "id": "6.2",
+         "title": "Three-address code",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "three-address-code"
+         ],
+         "anchor": "62-three-address-code"
+        },
+        {
+         "id": "6.3",
+         "title": "Quadruples, triples and indirect triples",
+         "kind": "short",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "quadruple",
+          "triple",
+          "indirect-triple"
+         ],
+         "anchor": "63-quadruples-triples-and-indirect-triples"
+        },
+        {
+         "id": "6.4",
+         "title": "Static single assignment",
+         "kind": "short",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "ssa"
+         ],
+         "anchor": "64-static-single-assignment"
+        },
+        {
+         "id": "6.5",
+         "title": "Translating array references",
+         "kind": "short",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "array-addressing"
+         ],
+         "anchor": "65-translating-array-references"
+        },
+        {
+         "id": "6.6",
+         "title": "Boolean expressions, jumps and backpatching",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "short-circuit",
+          "backpatching"
+         ],
+         "anchor": "66-boolean-expressions-jumps-and-backpatching"
+        },
+        {
+         "id": "6.7",
+         "title": "Practice: from source to three-address code",
+         "kind": "practice",
+         "level": 3,
+         "state": "planned",
+         "words": 0,
+         "teaches": [],
+         "anchor": "67-practice-from-source-to-three-address-code"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Part III · The back end",
+     "chapters": [
+      {
+       "n": 7,
+       "title": "Run-time environments",
+       "file": null,
+       "state": "planned",
+       "words": 0,
+       "sections": [
+        {
+         "id": "7.1",
+         "title": "Where a running program keeps things",
+         "kind": "short",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "storage-layout",
+          "static-allocation"
+         ],
+         "anchor": "71-where-a-running-program-keeps-things"
+        },
+        {
+         "id": "7.2",
+         "title": "Activation records and the call stack",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "activation-record",
+          "activation-tree"
+         ],
+         "anchor": "72-activation-records-and-the-call-stack"
+        },
+        {
+         "id": "7.3",
+         "title": "Static scope and dynamic scope",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "static-scope",
+          "dynamic-scope"
+         ],
+         "anchor": "73-static-scope-and-dynamic-scope"
+        },
+        {
+         "id": "7.4",
+         "title": "Reaching non-local names: access links and displays",
+         "kind": "short",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "access-link",
+          "display"
+         ],
+         "anchor": "74-reaching-non-local-names-access-links-and-displays"
+        },
+        {
+         "id": "7.5",
+         "title": "Parameter passing",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "call-by-value",
+          "call-by-reference",
+          "call-by-value-result",
+          "call-by-name"
+         ],
+         "anchor": "75-parameter-passing"
+        },
+        {
+         "id": "7.6",
+         "title": "The heap and garbage collection",
+         "kind": "short",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "heap-allocation",
+          "garbage-collection"
+         ],
+         "anchor": "76-the-heap-and-garbage-collection"
+        },
+        {
+         "id": "7.7",
+         "title": "Practice: trace the stack",
+         "kind": "practice",
+         "level": 3,
+         "state": "planned",
+         "words": 0,
+         "teaches": [],
+         "anchor": "77-practice-trace-the-stack"
+        }
+       ]
+      },
+      {
+       "n": 8,
+       "title": "Basic blocks and code generation",
+       "file": null,
+       "state": "planned",
+       "words": 0,
+       "sections": [
+        {
+         "id": "8.1",
+         "title": "Basic blocks and flow graphs",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "leader",
+          "basic-block",
+          "flow-graph"
+         ],
+         "anchor": "81-basic-blocks-and-flow-graphs"
+        },
+        {
+         "id": "8.2",
+         "title": "Optimizing a block with a DAG",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "block-dag"
+         ],
+         "anchor": "82-optimizing-a-block-with-a-dag"
+        },
+        {
+         "id": "8.3",
+         "title": "A simple code generator",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "next-use",
+          "register-descriptor"
+         ],
+         "anchor": "83-a-simple-code-generator"
+        },
+        {
+         "id": "8.4",
+         "title": "How many registers? Sethi-Ullman numbering",
+         "kind": "short",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "sethi-ullman"
+         ],
+         "anchor": "84-how-many-registers-sethi-ullman-numbering"
+        },
+        {
+         "id": "8.5",
+         "title": "Register allocation by graph coloring",
+         "kind": "short",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "interference-graph"
+         ],
+         "anchor": "85-register-allocation-by-graph-coloring"
+        },
+        {
+         "id": "8.6",
+         "title": "Peephole optimization",
+         "kind": "short",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "peephole"
+         ],
+         "anchor": "86-peephole-optimization"
+        },
+        {
+         "id": "8.7",
+         "title": "Practice: from blocks to machine code",
+         "kind": "practice",
+         "level": 3,
+         "state": "planned",
+         "words": 0,
+         "teaches": [],
+         "anchor": "87-practice-from-blocks-to-machine-code"
+        }
+       ]
+      },
+      {
+       "n": 9,
+       "title": "Code optimization and data-flow analysis",
+       "file": null,
+       "state": "planned",
+       "words": 0,
+       "sections": [
+        {
+         "id": "9.1",
+         "title": "The optimizer's toolbox",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "cse",
+          "constant-folding",
+          "copy-propagation",
+          "dead-code"
+         ],
+         "anchor": "91-the-optimizers-toolbox"
+        },
+        {
+         "id": "9.2",
+         "title": "Loop optimizations",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "code-motion",
+          "induction-variable",
+          "strength-reduction"
+         ],
+         "anchor": "92-loop-optimizations"
+        },
+        {
+         "id": "9.3",
+         "title": "Data-flow analysis: one recipe for many questions",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "dataflow-framework",
+          "gen-kill"
+         ],
+         "anchor": "93-data-flow-analysis-one-recipe-for-many-questions"
+        },
+        {
+         "id": "9.4",
+         "title": "Reaching definitions",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "reaching-definitions"
+         ],
+         "anchor": "94-reaching-definitions"
+        },
+        {
+         "id": "9.5",
+         "title": "Live variables",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "live-variables"
+         ],
+         "anchor": "95-live-variables"
+        },
+        {
+         "id": "9.6",
+         "title": "Available expressions and constant propagation",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "available-expressions",
+          "constant-propagation"
+         ],
+         "anchor": "96-available-expressions-and-constant-propagation"
+        },
+        {
+         "id": "9.7",
+         "title": "Dominators and natural loops",
+         "kind": "short",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "dominator",
+          "natural-loop"
+         ],
+         "anchor": "97-dominators-and-natural-loops"
+        },
+        {
+         "id": "9.8",
+         "title": "Practice: the data-flow workout",
+         "kind": "practice",
+         "level": 3,
+         "state": "planned",
+         "words": 0,
+         "teaches": [],
+         "anchor": "98-practice-the-data-flow-workout"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Part IV · Exam kit",
+     "chapters": [
+      {
+       "n": 10,
+       "title": "Cheat sheets",
+       "file": null,
+       "state": "planned",
+       "words": 0,
+       "sections": [
+        {
+         "id": "10.1",
+         "title": "Cheat sheet: phases and lexical analysis",
+         "kind": "short",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "cheat-front"
+         ],
+         "anchor": "101-cheat-sheet-phases-and-lexical-analysis"
+        },
+        {
+         "id": "10.2",
+         "title": "Cheat sheet: grammars, FIRST, FOLLOW and LL(1)",
+         "kind": "short",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "cheat-ll"
+         ],
+         "anchor": "102-cheat-sheet-grammars-first-follow-and-ll1"
+        },
+        {
+         "id": "10.3",
+         "title": "Cheat sheet: the LR family",
+         "kind": "short",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "cheat-lr"
+         ],
+         "anchor": "103-cheat-sheet-the-lr-family"
+        },
+        {
+         "id": "10.4",
+         "title": "Cheat sheet: syntax-directed translation",
+         "kind": "short",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "cheat-sdt"
+         ],
+         "anchor": "104-cheat-sheet-syntax-directed-translation"
+        },
+        {
+         "id": "10.5",
+         "title": "Cheat sheet: intermediate code",
+         "kind": "short",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "cheat-icg"
+         ],
+         "anchor": "105-cheat-sheet-intermediate-code"
+        },
+        {
+         "id": "10.6",
+         "title": "Cheat sheet: run-time environments",
+         "kind": "short",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "cheat-runtime"
+         ],
+         "anchor": "106-cheat-sheet-run-time-environments"
+        },
+        {
+         "id": "10.7",
+         "title": "Cheat sheet: code generation and optimization",
+         "kind": "short",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "cheat-backend"
+         ],
+         "anchor": "107-cheat-sheet-code-generation-and-optimization"
+        },
+        {
+         "id": "10.8",
+         "title": "Practice: the one-page recall test",
+         "kind": "practice",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [],
+         "anchor": "108-practice-the-one-page-recall-test"
+        }
+       ]
+      },
+      {
+       "n": 11,
+       "title": "Flashcards",
+       "file": null,
+       "state": "planned",
+       "words": 0,
+       "sections": [
+        {
+         "id": "11.1",
+         "title": "Flashcards: phases and lexing",
+         "kind": "short",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "cards-front"
+         ],
+         "anchor": "111-flashcards-phases-and-lexing"
+        },
+        {
+         "id": "11.2",
+         "title": "Flashcards: parsing",
+         "kind": "short",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "cards-parsing"
+         ],
+         "anchor": "112-flashcards-parsing"
+        },
+        {
+         "id": "11.3",
+         "title": "Flashcards: translation and intermediate code",
+         "kind": "short",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "cards-middle"
+         ],
+         "anchor": "113-flashcards-translation-and-intermediate-code"
+        },
+        {
+         "id": "11.4",
+         "title": "Flashcards: run time",
+         "kind": "short",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "cards-runtime"
+         ],
+         "anchor": "114-flashcards-run-time"
+        },
+        {
+         "id": "11.5",
+         "title": "Flashcards: back end and optimization",
+         "kind": "short",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "cards-backend"
+         ],
+         "anchor": "115-flashcards-back-end-and-optimization"
+        },
+        {
+         "id": "11.6",
+         "title": "Practice: shuffle and go",
+         "kind": "practice",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [],
+         "anchor": "116-practice-shuffle-and-go"
+        }
+       ]
+      },
+      {
+       "n": 12,
+       "title": "GATE-pattern solved problems",
+       "file": null,
+       "state": "planned",
+       "words": 0,
+       "sections": [
+        {
+         "id": "12.1",
+         "title": "Solved: lexical analysis",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "gate-lexing"
+         ],
+         "anchor": "121-solved-lexical-analysis"
+        },
+        {
+         "id": "12.2",
+         "title": "Solved: grammars, FIRST, FOLLOW and LL(1)",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "gate-ll"
+         ],
+         "anchor": "122-solved-grammars-first-follow-and-ll1"
+        },
+        {
+         "id": "12.3",
+         "title": "Solved: the LR family",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "gate-lr"
+         ],
+         "anchor": "123-solved-the-lr-family"
+        },
+        {
+         "id": "12.4",
+         "title": "Solved: syntax-directed translation",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "gate-sdt"
+         ],
+         "anchor": "124-solved-syntax-directed-translation"
+        },
+        {
+         "id": "12.5",
+         "title": "Solved: intermediate code and basic blocks",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "gate-icg"
+         ],
+         "anchor": "125-solved-intermediate-code-and-basic-blocks"
+        },
+        {
+         "id": "12.6",
+         "title": "Solved: run time and parameter passing",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "gate-runtime"
+         ],
+         "anchor": "126-solved-run-time-and-parameter-passing"
+        },
+        {
+         "id": "12.7",
+         "title": "Solved: optimization and data flow",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "gate-dataflow"
+         ],
+         "anchor": "127-solved-optimization-and-data-flow"
+        },
+        {
+         "id": "12.8",
+         "title": "Practice: a timed GATE mock",
+         "kind": "practice",
+         "level": 3,
+         "state": "planned",
+         "words": 0,
+         "teaches": [],
+         "anchor": "128-practice-a-timed-gate-mock"
+        }
+       ]
+      },
+      {
+       "n": 13,
+       "title": "Semester exam survival",
+       "file": null,
+       "state": "planned",
+       "words": 0,
+       "sections": [
+        {
+         "id": "13.1",
+         "title": "How to write a long answer that scores",
+         "kind": "short",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "long-answer-shape"
+         ],
+         "anchor": "131-how-to-write-a-long-answer-that-scores"
+        },
+        {
+         "id": "13.2",
+         "title": "Model answers: front end",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "sem-front"
+         ],
+         "anchor": "132-model-answers-front-end"
+        },
+        {
+         "id": "13.3",
+         "title": "Model answers: parsing",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "sem-parsing"
+         ],
+         "anchor": "133-model-answers-parsing"
+        },
+        {
+         "id": "13.4",
+         "title": "Model answers: translation and intermediate code",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "sem-middle"
+         ],
+         "anchor": "134-model-answers-translation-and-intermediate-code"
+        },
+        {
+         "id": "13.5",
+         "title": "Model answers: run time, code generation and optimization",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "sem-backend"
+         ],
+         "anchor": "135-model-answers-run-time-code-generation-and-optimization"
+        },
+        {
+         "id": "13.6",
+         "title": "Practice: a full mock semester paper",
+         "kind": "practice",
+         "level": 3,
+         "state": "planned",
+         "words": 0,
+         "teaches": [],
+         "anchor": "136-practice-a-full-mock-semester-paper"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "edges": [],
+ "chapter_edges": []
+}
