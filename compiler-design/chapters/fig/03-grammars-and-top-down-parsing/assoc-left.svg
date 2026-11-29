@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 664 432" width="664" height="432" role="img" aria-labelledby="assoc-left-t assoc-left-d" data-kind="tree" data-count="8">
+<title id="assoc-left-t">E → E - T: (9 - 5) - 2 = 2</title>
+<desc id="assoc-left-d">Tree, top to bottom. E leads to E. E leads to -. E leads to T: 2. E leads to E. E leads to -. E leads to T: 5. E leads to T: 9. - is highlighted.</desc>
+<style>.bg{fill:#E6ECF0}.sh{fill:#000000}.box{fill:#FFFFFF;stroke:#000000;stroke-width:2.5}.hot{fill:#FFE600;stroke:#000000;stroke-width:4.5}.mut{fill:#CDD5DC;stroke:#000000;stroke-width:2.5;stroke-dasharray:6 4}.band{fill:#F6F8FA;stroke:#000000;stroke-width:2.5}.note{fill:#FFFFFF;stroke:#000000;stroke-width:1.5}.deco{stroke:#000000;fill:none;stroke-width:2}.ek{stroke:#000000;fill:none;stroke-width:2}.er{stroke:#D92B2B;fill:none;stroke-width:3}.eb{stroke:#1F4BFF;fill:none;stroke-dasharray:7 5;stroke-width:2}.ep{stroke:#1F4BFF;fill:none;stroke-dasharray:7 5;stroke-width:2}.hk{fill:#000000}.hr{fill:#D92B2B}.hb{fill:#1F4BFF}.hp{stroke:#1F4BFF;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:2.5}.dot{fill:#1F4BFF}.tick{fill:#000000}.life{stroke:#3B4651;fill:none;stroke-dasharray:4 5;stroke-width:1.5}.plate{fill:#E6ECF0}.plateb{fill:#F6F8FA}.ink{fill:#000000}.soft{fill:#3B4651}.hink{fill:#000000}.t{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:15px;font-weight:600}.s{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:13px;font-weight:600}.tt{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:17px;font-weight:700}.m{font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace}@media (prefers-color-scheme:dark){svg:not([data-theme="light"]) .bg{fill:#08090B}svg:not([data-theme="light"]) .sh{fill:#000000}svg:not([data-theme="light"]) .box{fill:#121417;stroke:#E8E5DE}svg:not([data-theme="light"]) .hot{fill:#F2D13A;stroke:#E8E5DE}svg:not([data-theme="light"]) .mut{fill:#0E1013;stroke:#E8E5DE}svg:not([data-theme="light"]) .band{fill:#1D2025;stroke:#E8E5DE}svg:not([data-theme="light"]) .note{fill:#121417;stroke:#E8E5DE}svg:not([data-theme="light"]) .deco{stroke:#E8E5DE}svg:not([data-theme="light"]) .ek{stroke:#E8E5DE}svg:not([data-theme="light"]) .er{stroke:#FF7B72}svg:not([data-theme="light"]) .eb{stroke:#8EA6FF}svg:not([data-theme="light"]) .ep{stroke:#8EA6FF}svg:not([data-theme="light"]) .hk{fill:#E8E5DE}svg:not([data-theme="light"]) .hr{fill:#FF7B72}svg:not([data-theme="light"]) .hb{fill:#8EA6FF}svg:not([data-theme="light"]) .hp{stroke:#8EA6FF}svg:not([data-theme="light"]) .dot{fill:#8EA6FF}svg:not([data-theme="light"]) .tick{fill:#E8E5DE}svg:not([data-theme="light"]) .life{stroke:#A7AEB7}svg:not([data-theme="light"]) .plate{fill:#08090B}svg:not([data-theme="light"]) .plateb{fill:#1D2025}svg:not([data-theme="light"]) .ink{fill:#E8E5DE}svg:not([data-theme="light"]) .soft{fill:#A7AEB7}svg:not([data-theme="light"]) .hink{fill:#000000}}svg[data-theme="dark"] .bg{fill:#08090B}svg[data-theme="dark"] .sh{fill:#000000}svg[data-theme="dark"] .box{fill:#121417;stroke:#E8E5DE}svg[data-theme="dark"] .hot{fill:#F2D13A;stroke:#E8E5DE}svg[data-theme="dark"] .mut{fill:#0E1013;stroke:#E8E5DE}svg[data-theme="dark"] .band{fill:#1D2025;stroke:#E8E5DE}svg[data-theme="dark"] .note{fill:#121417;stroke:#E8E5DE}svg[data-theme="dark"] .deco{stroke:#E8E5DE}svg[data-theme="dark"] .ek{stroke:#E8E5DE}svg[data-theme="dark"] .er{stroke:#FF7B72}svg[data-theme="dark"] .eb{stroke:#8EA6FF}svg[data-theme="dark"] .ep{stroke:#8EA6FF}svg[data-theme="dark"] .hk{fill:#E8E5DE}svg[data-theme="dark"] .hr{fill:#FF7B72}svg[data-theme="dark"] .hb{fill:#8EA6FF}svg[data-theme="dark"] .hp{stroke:#8EA6FF}svg[data-theme="dark"] .dot{fill:#8EA6FF}svg[data-theme="dark"] .tick{fill:#E8E5DE}svg[data-theme="dark"] .life{stroke:#A7AEB7}svg[data-theme="dark"] .plate{fill:#08090B}svg[data-theme="dark"] .plateb{fill:#1D2025}svg[data-theme="dark"] .ink{fill:#E8E5DE}svg[data-theme="dark"] .soft{fill:#A7AEB7}svg[data-theme="dark"] .hink{fill:#000000}</style>
+<rect class="bg" data-role="bg" x="0" y="0" width="664" height="432"/>
+<rect class="sh" data-role="shadow" data-for="e1" x="348" y="68" width="96" height="48"/>
+<rect class="box" data-role="node" data-id="e1" data-shape="box" x="344" y="64" width="96" height="48"/>
+<rect class="sh" data-role="shadow" data-for="e2" x="156" y="164" width="96" height="48"/>
+<rect class="box" data-role="node" data-id="e2" data-shape="box" x="152" y="160" width="96" height="48"/>
+<rect class="sh" data-role="shadow" data-for="p1" x="412" y="164" width="96" height="48"/>
+<rect class="box" data-role="node" data-id="p1" data-shape="box" x="408" y="160" width="96" height="48"/>
+<rect class="sh" data-role="shadow" data-for="tc" x="540" y="164" width="96" height="48"/>
+<rect class="box" data-role="node" data-id="tc" data-shape="box" x="536" y="160" width="96" height="48"/>
+<rect class="sh" data-role="shadow" data-for="e3" x="28" y="260" width="96" height="48"/>
+<rect class="box" data-role="node" data-id="e3" data-shape="box" x="24" y="256" width="96" height="48"/>
+<rect class="sh" data-role="shadow" data-for="p2" x="156" y="260" width="96" height="48"/>
+<rect class="hot" data-role="node" data-id="p2" data-shape="box" x="152" y="256" width="96" height="48"/>
+<rect class="sh" data-role="shadow" data-for="tb" x="284" y="260" width="96" height="48"/>
+<rect class="box" data-role="node" data-id="tb" data-shape="box" x="280" y="256" width="96" height="48"/>
+<rect class="sh" data-role="shadow" data-for="ta" x="28" y="356" width="96" height="48"/>
+<rect class="box" data-role="node" data-id="ta" data-shape="box" x="24" y="352" width="96" height="48"/>
+<path class="ek" data-role="edge" data-id="e1" data-from="e1" data-to="e2" d="M392 116L392 136L200 136L200 151"/>
+<path class="hk" data-role="head" data-for="e1" d="M200 160L195 150L205 150Z"/>
+<path class="ek" data-role="edge" data-id="e2" data-from="e1" data-to="p1" d="M392 116L392 136L456 136L456 151"/>
+<path class="hk" data-role="head" data-for="e2" d="M456 160L451 150L461 150Z"/>
+<path class="ek" data-role="edge" data-id="e3" data-from="e1" data-to="tc" d="M392 116L392 136L584 136L584 151"/>
+<path class="hk" data-role="head" data-for="e3" d="M584 160L579 150L589 150Z"/>
+<path class="ek" data-role="edge" data-id="e4" data-from="e2" data-to="e3" d="M200 212L200 232L72 232L72 247"/>
+<path class="hk" data-role="head" data-for="e4" d="M72 256L67 246L77 246Z"/>
+<path class="ek" data-role="edge" data-id="e5" data-from="e2" data-to="p2" d="M200 212L200 247"/>
+<path class="hk" data-role="head" data-for="e5" d="M200 256L195 246L205 246Z"/>
+<path class="ek" data-role="edge" data-id="e6" data-from="e2" data-to="tb" d="M200 212L200 232L328 232L328 247"/>
+<path class="hk" data-role="head" data-for="e6" d="M328 256L323 246L333 246Z"/>
+<path class="ek" data-role="edge" data-id="e7" data-from="e3" data-to="ta" d="M72 308L72 343"/>
+<path class="hk" data-role="head" data-for="e7" d="M72 352L67 342L77 342Z"/>
+<text class="tt ink" data-role="title" data-id="title"><tspan x="24" y="41">E → E - T: (9 - 5) - 2 = 2</tspan></text>
+<text class="t ink" data-role="label" data-id="e1" data-in="e1" text-anchor="middle"><tspan x="392" y="93.2">E</tspan></text>
+<text class="t ink" data-role="label" data-id="e2" data-in="e2" text-anchor="middle"><tspan x="200" y="189.2">E</tspan></text>
+<text class="t ink" data-role="label" data-id="p1" data-in="p1" text-anchor="middle"><tspan x="456" y="189.2">-</tspan></text>
+<text class="t ink" data-role="label" data-id="tc" data-in="tc" text-anchor="middle"><tspan x="584" y="189.2">T: 2</tspan></text>
+<text class="t ink" data-role="label" data-id="e3" data-in="e3" text-anchor="middle"><tspan x="72" y="285.2">E</tspan></text>
+<text class="t hink" data-role="label" data-id="p2" data-in="p2" text-anchor="middle"><tspan x="200" y="285.2">-</tspan></text>
+<text class="t ink" data-role="label" data-id="tb" data-in="tb" text-anchor="middle"><tspan x="328" y="285.2">T: 5</tspan></text>
+<text class="t ink" data-role="label" data-id="ta" data-in="ta" text-anchor="middle"><tspan x="72" y="381.2">T: 9</tspan></text>
+</svg>

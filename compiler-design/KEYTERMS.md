@@ -41,17 +41,24 @@
 
 - **context-free grammar** ([§3.1](chapters/03-grammars-and-top-down-parsing.md#31-grammars-derivations-and-parse-trees)): A context-free grammar (CFG) has four parts.
 - **derivation** ([§3.1](chapters/03-grammars-and-top-down-parsing.md#31-grammars-derivations-and-parse-trees)): A derivation starts from the start symbol and applies one production at a time until only terminals remain.
+- **sentential form** ([§3.1](chapters/03-grammars-and-top-down-parsing.md#31-grammars-derivations-and-parse-trees)): A sentential form that appears in some leftmost derivation is a left-sentential form; one that appears in some rightmost derivation is a right-sentential form.
 - **parse tree** ([§3.1](chapters/03-grammars-and-top-down-parsing.md#31-grammars-derivations-and-parse-trees)): A parse tree shows which production was applied to which nonterminal, but forgets the order.
-- **ambiguous grammar** ([§3.2](chapters/03-grammars-and-top-down-parsing.md#32-ambiguity-and-how-to-get-rid-of-it)): One sentence with two trees proves ambiguity; no number of sentences with one tree proves the opposite. - An ambiguous grammar is never LL(1) (§3.5) ...
-- **precedence** ([§3.2](chapters/03-grammars-and-top-down-parsing.md#32-ambiguity-and-how-to-get-rid-of-it)): That is the price of having the grammar itself say which tree is meant, and it is one reason tools like YACC let you keep ...
+- **parse tree versus syntax tree** ([§3.1](chapters/03-grammars-and-top-down-parsing.md#31-grammars-derivations-and-parse-trees)): (no definition found)
+- **ambiguous grammar** ([§3.2](chapters/03-grammars-and-top-down-parsing.md#32-ambiguity-and-how-to-get-rid-of-it)): For expressions the recipe always works, so it is tempting to believe that every ambiguous grammar has an unambiguous twin for the same language.
+- **precedence** ([§3.2](chapters/03-grammars-and-top-down-parsing.md#32-ambiguity-and-how-to-get-rid-of-it)): A lower level can only contain a higher level as a whole, so `*` always ends up deeper in the tree than `+`. title: One ...
+- **inherently ambiguous language** ([§3.2](chapters/03-grammars-and-top-down-parsing.md#32-ambiguity-and-how-to-get-rid-of-it)): Some languages have no unambiguous grammar at all; they are called inherently ambiguous.
 - **left recursion** ([§3.3](chapters/03-grammars-and-top-down-parsing.md#33-left-recursion-and-left-factoring)): `E → E + T` is left recursive: E appears as the first symbol of its own body.
-- **left factoring** ([§3.3](chapters/03-grammars-and-top-down-parsing.md#33-left-recursion-and-left-factoring)): Left factoring pulls out the common prefix and defers the choice until the parser has seen enough: The dangling-else grammar, abbreviated (`i` = if, `t` ...
+- **indirect left recursion** ([§3.3](chapters/03-grammars-and-top-down-parsing.md#33-left-recursion-and-left-factoring)): (no definition found)
+- **left factoring** ([§3.3](chapters/03-grammars-and-top-down-parsing.md#33-left-recursion-and-left-factoring)): Left factoring pulls out the common prefix and defers the choice until the parser has seen enough: As an algorithm (Dragon Book Algorithm 4.21): 1.
 - **FIRST set** ([§3.4](chapters/03-grammars-and-top-down-parsing.md#34-first-and-follow)): FIRST(α) is the set of terminals that begin strings derived from α, plus ε if α can derive the empty string.
 - **FOLLOW set** ([§3.4](chapters/03-grammars-and-top-down-parsing.md#34-first-and-follow)): FOLLOW(A) is the set of terminals that can appear immediately to the right of A in some sentential form.
 - **LL(1) parsing table** ([§3.5](chapters/03-grammars-and-top-down-parsing.md#35-building-the-ll1-table)): With FIRST and FOLLOW in hand, building the LL(1) parsing table is a mechanical fill-in.
 - **LL(1) condition** ([§3.5](chapters/03-grammars-and-top-down-parsing.md#35-building-the-ll1-table)): (no definition found)
-- **recursive descent** ([§3.6](chapters/03-grammars-and-top-down-parsing.md#36-recursive-descent-and-the-predictive-parsing-loop)): Recursive descent: one function per nonterminal.
-- **predictive parsing trace** ([§3.6](chapters/03-grammars-and-top-down-parsing.md#36-recursive-descent-and-the-predictive-parsing-loop)): The table-driven loop replaces the recursion with an explicit stack.
+- **LL(k)** ([§3.5](chapters/03-grammars-and-top-down-parsing.md#35-building-the-ll1-table)): An LL(k) parser looks at the next k tokens before it picks a production, and its table is indexed by a nonterminal and a string ...
+- **recursive descent** ([§3.6](chapters/03-grammars-and-top-down-parsing.md#36-recursive-descent-and-the-predictive-parsing-loop)): In recursive descent each nonterminal becomes a function, and the table becomes the `if`s inside it.
+- **table-driven predictive parser** ([§3.6](chapters/03-grammars-and-top-down-parsing.md#36-recursive-descent-and-the-predictive-parsing-loop)): The table-driven predictive parser has four parts and a driver program (Dragon Book 4.4.4):
+- **predictive parsing trace** ([§3.6](chapters/03-grammars-and-top-down-parsing.md#36-recursive-descent-and-the-predictive-parsing-loop)): (no definition found)
+- **panic-mode recovery** ([§3.6](chapters/03-grammars-and-top-down-parsing.md#36-recursive-descent-and-the-predictive-parsing-loop)): The simplest recovery skips input tokens until one appears that belongs to a chosen synchronizing set, then carries on.
 
 ## Chapter 4: Bottom-up parsing: the LR family
 

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 488 640" width="488" height="640" role="img" aria-labelledby="parser-place-t parser-place-d" data-kind="flow" data-count="6">
+<title id="parser-place-t">Where the parser sits (Dragon Book Fig. 4.1)</title>
+<desc id="parser-place-d">Flow chart, top to bottom. source program leads to lexical analyzer. lexical analyzer leads to parser (token). lexical analyzer is joined to symbol table. parser leads back to lexical analyzer by a dashed arrow (getNextToken()). parser leads to rest of front end (parse tree). parser is joined to symbol table. rest of front end leads to intermediate code (chapter 6). rest of front end is joined to symbol table. parser is highlighted.</desc>
+<style>.bg{fill:#E6ECF0}.sh{fill:#000000}.box{fill:#FFFFFF;stroke:#000000;stroke-width:2.5}.hot{fill:#FFE600;stroke:#000000;stroke-width:4.5}.mut{fill:#CDD5DC;stroke:#000000;stroke-width:2.5;stroke-dasharray:6 4}.band{fill:#F6F8FA;stroke:#000000;stroke-width:2.5}.note{fill:#FFFFFF;stroke:#000000;stroke-width:1.5}.deco{stroke:#000000;fill:none;stroke-width:2}.ek{stroke:#000000;fill:none;stroke-width:2}.er{stroke:#D92B2B;fill:none;stroke-width:3}.eb{stroke:#1F4BFF;fill:none;stroke-dasharray:7 5;stroke-width:2}.ep{stroke:#1F4BFF;fill:none;stroke-dasharray:7 5;stroke-width:2}.hk{fill:#000000}.hr{fill:#D92B2B}.hb{fill:#1F4BFF}.hp{stroke:#1F4BFF;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:2.5}.dot{fill:#1F4BFF}.tick{fill:#000000}.life{stroke:#3B4651;fill:none;stroke-dasharray:4 5;stroke-width:1.5}.plate{fill:#E6ECF0}.plateb{fill:#F6F8FA}.ink{fill:#000000}.soft{fill:#3B4651}.hink{fill:#000000}.t{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:15px;font-weight:600}.s{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:13px;font-weight:600}.tt{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:17px;font-weight:700}.m{font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace}@media (prefers-color-scheme:dark){svg:not([data-theme="light"]) .bg{fill:#08090B}svg:not([data-theme="light"]) .sh{fill:#000000}svg:not([data-theme="light"]) .box{fill:#121417;stroke:#E8E5DE}svg:not([data-theme="light"]) .hot{fill:#F2D13A;stroke:#E8E5DE}svg:not([data-theme="light"]) .mut{fill:#0E1013;stroke:#E8E5DE}svg:not([data-theme="light"]) .band{fill:#1D2025;stroke:#E8E5DE}svg:not([data-theme="light"]) .note{fill:#121417;stroke:#E8E5DE}svg:not([data-theme="light"]) .deco{stroke:#E8E5DE}svg:not([data-theme="light"]) .ek{stroke:#E8E5DE}svg:not([data-theme="light"]) .er{stroke:#FF7B72}svg:not([data-theme="light"]) .eb{stroke:#8EA6FF}svg:not([data-theme="light"]) .ep{stroke:#8EA6FF}svg:not([data-theme="light"]) .hk{fill:#E8E5DE}svg:not([data-theme="light"]) .hr{fill:#FF7B72}svg:not([data-theme="light"]) .hb{fill:#8EA6FF}svg:not([data-theme="light"]) .hp{stroke:#8EA6FF}svg:not([data-theme="light"]) .dot{fill:#8EA6FF}svg:not([data-theme="light"]) .tick{fill:#E8E5DE}svg:not([data-theme="light"]) .life{stroke:#A7AEB7}svg:not([data-theme="light"]) .plate{fill:#08090B}svg:not([data-theme="light"]) .plateb{fill:#1D2025}svg:not([data-theme="light"]) .ink{fill:#E8E5DE}svg:not([data-theme="light"]) .soft{fill:#A7AEB7}svg:not([data-theme="light"]) .hink{fill:#000000}}svg[data-theme="dark"] .bg{fill:#08090B}svg[data-theme="dark"] .sh{fill:#000000}svg[data-theme="dark"] .box{fill:#121417;stroke:#E8E5DE}svg[data-theme="dark"] .hot{fill:#F2D13A;stroke:#E8E5DE}svg[data-theme="dark"] .mut{fill:#0E1013;stroke:#E8E5DE}svg[data-theme="dark"] .band{fill:#1D2025;stroke:#E8E5DE}svg[data-theme="dark"] .note{fill:#121417;stroke:#E8E5DE}svg[data-theme="dark"] .deco{stroke:#E8E5DE}svg[data-theme="dark"] .ek{stroke:#E8E5DE}svg[data-theme="dark"] .er{stroke:#FF7B72}svg[data-theme="dark"] .eb{stroke:#8EA6FF}svg[data-theme="dark"] .ep{stroke:#8EA6FF}svg[data-theme="dark"] .hk{fill:#E8E5DE}svg[data-theme="dark"] .hr{fill:#FF7B72}svg[data-theme="dark"] .hb{fill:#8EA6FF}svg[data-theme="dark"] .hp{stroke:#8EA6FF}svg[data-theme="dark"] .dot{fill:#8EA6FF}svg[data-theme="dark"] .tick{fill:#E8E5DE}svg[data-theme="dark"] .life{stroke:#A7AEB7}svg[data-theme="dark"] .plate{fill:#08090B}svg[data-theme="dark"] .plateb{fill:#1D2025}svg[data-theme="dark"] .ink{fill:#E8E5DE}svg[data-theme="dark"] .soft{fill:#A7AEB7}svg[data-theme="dark"] .hink{fill:#000000}</style>
+<rect class="bg" data-role="bg" x="0" y="0" width="488" height="640"/>
+<rect class="sh" data-role="shadow" data-for="src" x="124" y="68" width="176" height="48"/>
+<rect class="box" data-role="node" data-id="src" data-shape="box" x="120" y="64" width="176" height="48"/>
+<rect class="sh" data-role="shadow" data-for="lex" x="124" y="164" width="176" height="48"/>
+<rect class="box" data-role="node" data-id="lex" data-shape="box" x="120" y="160" width="176" height="48"/>
+<rect class="sh" data-role="shadow" data-for="par" x="164" y="308" width="96" height="48"/>
+<rect class="hot" data-role="node" data-id="par" data-shape="box" x="160" y="304" width="96" height="48"/>
+<rect class="sh" data-role="shadow" data-for="rest" x="124" y="452" width="176" height="48"/>
+<rect class="box" data-role="node" data-id="rest" data-shape="box" x="120" y="448" width="176" height="48"/>
+<rect class="sh" data-role="shadow" data-for="ir" x="28" y="548" width="176" height="64"/>
+<rect class="box" data-role="node" data-id="ir" data-shape="box" x="24" y="544" width="176" height="64"/>
+<rect class="sh" data-role="shadow" data-for="sym" x="236" y="548" width="144" height="64"/>
+<rect class="box" data-role="node" data-id="sym" data-shape="store" x="232" y="544" width="144" height="64"/>
+<path class="deco" data-role="deco" d="M232 552H376"/>
+<path class="ek" data-role="edge" data-id="e1" data-from="src" data-to="lex" d="M208 116L208 151"/>
+<path class="hk" data-role="head" data-for="e1" d="M208 160L203 150L213 150Z"/>
+<path class="ek" data-role="edge" data-id="e2" data-from="lex" data-to="par" d="M200 212L200 228L208 228L208 295"/>
+<path class="hk" data-role="head" data-for="e2" d="M208 304L203 294L213 294Z"/>
+<path class="eb" data-role="edge" data-id="e3" data-from="par" data-to="lex" d="M260 328L392 328L392 184L309 184"/>
+<path class="hb" data-role="head" data-for="e3" d="M300 184L310 179L310 189Z"/>
+<path class="ek" data-role="edge" data-id="e4" data-from="par" data-to="rest" d="M200 356L200 372L208 372L208 439"/>
+<path class="hk" data-role="head" data-for="e4" d="M208 448L203 438L213 438Z"/>
+<path class="ek" data-role="edge" data-id="e5" data-from="rest" data-to="ir" d="M200 500L200 520L112 520L112 535"/>
+<path class="hk" data-role="head" data-for="e5" d="M112 544L107 534L117 534Z"/>
+<path class="ek" data-role="edge" data-id="e6" data-from="lex" data-to="sym" d="M216 212L216 240L328 240L328 520L304 520L304 544"/>
+<path class="ek" data-role="edge" data-id="e7" data-from="par" data-to="sym" d="M216 356L216 384L328 384L328 520L304 520L304 544"/>
+<path class="ek" data-role="edge" data-id="e8" data-from="rest" data-to="sym" d="M216 500L216 520L304 520L304 544"/>
+<text class="tt ink" data-role="title" data-id="title"><tspan x="24" y="41">Where the parser sits (Dragon Book Fig. 4.1)</tspan></text>
+<text class="t ink" data-role="label" data-id="src" data-in="src" text-anchor="middle"><tspan x="208" y="93.2">source program</tspan></text>
+<text class="t ink" data-role="label" data-id="lex" data-in="lex" text-anchor="middle"><tspan x="208" y="189.2">lexical analyzer</tspan></text>
+<text class="t hink" data-role="label" data-id="par" data-in="par" text-anchor="middle"><tspan x="208" y="333.2">parser</tspan></text>
+<text class="t ink" data-role="label" data-id="rest" data-in="rest" text-anchor="middle"><tspan x="208" y="477.2">rest of front end</tspan></text>
+<text class="t ink" data-role="label" data-id="ir" data-in="ir" text-anchor="middle"><tspan x="112" y="571.5">intermediate</tspan><tspan x="112" y="591">code (chapter 6)</tspan></text>
+<text class="t ink" data-role="label" data-id="sym" data-in="sym" text-anchor="middle"><tspan x="304" y="585.2">symbol table</tspan></text>
+<rect class="plate" data-role="plate" data-for="e2" x="183.2" y="259.6" width="49.6" height="20.9"/>
+<text class="s ink" data-role="label" data-id="e2" text-anchor="middle"><tspan x="208" y="274.6">token</tspan></text>
+<rect class="plate" data-role="plate" data-for="e3" x="325.2" y="245.6" width="133.6" height="20.9"/>
+<text class="s ink" data-role="label" data-id="e3" text-anchor="middle"><tspan x="392" y="260.6"><tspan class="m">getNextToken()</tspan></tspan></text>
+<rect class="plate" data-role="plate" data-for="e4" x="166.3" y="403.6" width="83.3" height="20.9"/>
+<text class="s ink" data-role="label" data-id="e4" text-anchor="middle"><tspan x="208" y="418.6">parse tree</tspan></text>
+</svg>

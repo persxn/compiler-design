@@ -114,7 +114,9 @@
     },
     "3": {
       "facts": {
-        "run": 3
+        "known": 8,
+        "run": 55,
+        "source": 3
       },
       "hash": "1325f902d7070f9a",
       "planned": 7,

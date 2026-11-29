@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 688 432" width="688" height="432" role="img" aria-labelledby="follow-deps-t follow-deps-d" data-kind="flow" data-count="9">
+<title id="follow-deps-t">Where each FOLLOW member comes from</title>
+<desc id="follow-deps-d">Flow chart, top to bottom. $ (rule 1) leads to FOLLOW(E). ) from F → ( E ) leads to FOLLOW(E). + from E → T E' leads to FOLLOW(T). * from T → F T' leads to FOLLOW(F). FOLLOW(E) leads to FOLLOW(E') by the highlighted path. FOLLOW(E) leads to FOLLOW(T) by the highlighted path. FOLLOW(T) leads to FOLLOW(T') by the highlighted path. FOLLOW(T) leads to FOLLOW(F) by the highlighted path.</desc>
+<style>.bg{fill:#E6ECF0}.sh{fill:#000000}.box{fill:#FFFFFF;stroke:#000000;stroke-width:2.5}.hot{fill:#FFE600;stroke:#000000;stroke-width:4.5}.mut{fill:#CDD5DC;stroke:#000000;stroke-width:2.5;stroke-dasharray:6 4}.band{fill:#F6F8FA;stroke:#000000;stroke-width:2.5}.note{fill:#FFFFFF;stroke:#000000;stroke-width:1.5}.deco{stroke:#000000;fill:none;stroke-width:2}.ek{stroke:#000000;fill:none;stroke-width:2}.er{stroke:#D92B2B;fill:none;stroke-width:3}.eb{stroke:#1F4BFF;fill:none;stroke-dasharray:7 5;stroke-width:2}.ep{stroke:#1F4BFF;fill:none;stroke-dasharray:7 5;stroke-width:2}.hk{fill:#000000}.hr{fill:#D92B2B}.hb{fill:#1F4BFF}.hp{stroke:#1F4BFF;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:2.5}.dot{fill:#1F4BFF}.tick{fill:#000000}.life{stroke:#3B4651;fill:none;stroke-dasharray:4 5;stroke-width:1.5}.plate{fill:#E6ECF0}.plateb{fill:#F6F8FA}.ink{fill:#000000}.soft{fill:#3B4651}.hink{fill:#000000}.t{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:15px;font-weight:600}.s{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:13px;font-weight:600}.tt{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:17px;font-weight:700}.m{font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace}@media (prefers-color-scheme:dark){svg:not([data-theme="light"]) .bg{fill:#08090B}svg:not([data-theme="light"]) .sh{fill:#000000}svg:not([data-theme="light"]) .box{fill:#121417;stroke:#E8E5DE}svg:not([data-theme="light"]) .hot{fill:#F2D13A;stroke:#E8E5DE}svg:not([data-theme="light"]) .mut{fill:#0E1013;stroke:#E8E5DE}svg:not([data-theme="light"]) .band{fill:#1D2025;stroke:#E8E5DE}svg:not([data-theme="light"]) .note{fill:#121417;stroke:#E8E5DE}svg:not([data-theme="light"]) .deco{stroke:#E8E5DE}svg:not([data-theme="light"]) .ek{stroke:#E8E5DE}svg:not([data-theme="light"]) .er{stroke:#FF7B72}svg:not([data-theme="light"]) .eb{stroke:#8EA6FF}svg:not([data-theme="light"]) .ep{stroke:#8EA6FF}svg:not([data-theme="light"]) .hk{fill:#E8E5DE}svg:not([data-theme="light"]) .hr{fill:#FF7B72}svg:not([data-theme="light"]) .hb{fill:#8EA6FF}svg:not([data-theme="light"]) .hp{stroke:#8EA6FF}svg:not([data-theme="light"]) .dot{fill:#8EA6FF}svg:not([data-theme="light"]) .tick{fill:#E8E5DE}svg:not([data-theme="light"]) .life{stroke:#A7AEB7}svg:not([data-theme="light"]) .plate{fill:#08090B}svg:not([data-theme="light"]) .plateb{fill:#1D2025}svg:not([data-theme="light"]) .ink{fill:#E8E5DE}svg:not([data-theme="light"]) .soft{fill:#A7AEB7}svg:not([data-theme="light"]) .hink{fill:#000000}}svg[data-theme="dark"] .bg{fill:#08090B}svg[data-theme="dark"] .sh{fill:#000000}svg[data-theme="dark"] .box{fill:#121417;stroke:#E8E5DE}svg[data-theme="dark"] .hot{fill:#F2D13A;stroke:#E8E5DE}svg[data-theme="dark"] .mut{fill:#0E1013;stroke:#E8E5DE}svg[data-theme="dark"] .band{fill:#1D2025;stroke:#E8E5DE}svg[data-theme="dark"] .note{fill:#121417;stroke:#E8E5DE}svg[data-theme="dark"] .deco{stroke:#E8E5DE}svg[data-theme="dark"] .ek{stroke:#E8E5DE}svg[data-theme="dark"] .er{stroke:#FF7B72}svg[data-theme="dark"] .eb{stroke:#8EA6FF}svg[data-theme="dark"] .ep{stroke:#8EA6FF}svg[data-theme="dark"] .hk{fill:#E8E5DE}svg[data-theme="dark"] .hr{fill:#FF7B72}svg[data-theme="dark"] .hb{fill:#8EA6FF}svg[data-theme="dark"] .hp{stroke:#8EA6FF}svg[data-theme="dark"] .dot{fill:#8EA6FF}svg[data-theme="dark"] .tick{fill:#E8E5DE}svg[data-theme="dark"] .life{stroke:#A7AEB7}svg[data-theme="dark"] .plate{fill:#08090B}svg[data-theme="dark"] .plateb{fill:#1D2025}svg[data-theme="dark"] .ink{fill:#E8E5DE}svg[data-theme="dark"] .soft{fill:#A7AEB7}svg[data-theme="dark"] .hink{fill:#000000}</style>
+<rect class="bg" data-role="bg" x="0" y="0" width="688" height="432"/>
+<rect class="note" data-role="node" data-id="dol" data-shape="note" x="24" y="64" width="112" height="48"/>
+<rect class="note" data-role="node" data-id="rp" data-shape="note" x="168" y="64" width="144" height="48"/>
+<rect class="note" data-role="node" data-id="plus" data-shape="note" x="344" y="64" width="144" height="48"/>
+<rect class="note" data-role="node" data-id="star" data-shape="note" x="520" y="64" width="144" height="48"/>
+<rect class="sh" data-role="shadow" data-for="fe" x="92" y="164" width="144" height="48"/>
+<rect class="box" data-role="node" data-id="fe" data-shape="box" x="88" y="160" width="144" height="48"/>
+<rect class="sh" data-role="shadow" data-for="fep" x="68" y="260" width="144" height="48"/>
+<rect class="box" data-role="node" data-id="fep" data-shape="box" x="64" y="256" width="144" height="48"/>
+<rect class="sh" data-role="shadow" data-for="ft" x="244" y="260" width="144" height="48"/>
+<rect class="box" data-role="node" data-id="ft" data-shape="box" x="240" y="256" width="144" height="48"/>
+<rect class="sh" data-role="shadow" data-for="ftp" x="228" y="356" width="144" height="48"/>
+<rect class="box" data-role="node" data-id="ftp" data-shape="box" x="224" y="352" width="144" height="48"/>
+<rect class="sh" data-role="shadow" data-for="ff" x="404" y="356" width="144" height="48"/>
+<rect class="box" data-role="node" data-id="ff" data-shape="box" x="400" y="352" width="144" height="48"/>
+<path class="ek" data-role="edge" data-id="e1" data-from="dol" data-to="fe" d="M80 116L80 136L160 136L160 151"/>
+<path class="hk" data-role="head" data-for="e1" d="M160 160L155 150L165 150Z"/>
+<path class="ek" data-role="edge" data-id="e2" data-from="rp" data-to="fe" d="M240 116L240 136L160 136L160 151"/>
+<path class="hk" data-role="head" data-for="e2" d="M160 160L155 150L165 150Z"/>
+<path class="er" data-role="edge" data-id="e3" data-from="fe" data-to="fep" d="M160 212L160 232L136 232L136 245"/>
+<path class="hr" data-role="head" data-for="e3" d="M136 256L130 244L142 244Z"/>
+<path class="er" data-role="edge" data-id="e4" data-from="fe" data-to="ft" d="M160 212L160 232L304 232L304 245"/>
+<path class="hr" data-role="head" data-for="e4" d="M304 256L298 244L310 244Z"/>
+<path class="ek" data-role="edge" data-id="e5" data-from="plus" data-to="ft" d="M416 116L416 136L320 136L320 247"/>
+<path class="hk" data-role="head" data-for="e5" d="M320 256L315 246L325 246Z"/>
+<path class="er" data-role="edge" data-id="e6" data-from="ft" data-to="ftp" d="M312 308L312 328L296 328L296 341"/>
+<path class="hr" data-role="head" data-for="e6" d="M296 352L290 340L302 340Z"/>
+<path class="er" data-role="edge" data-id="e7" data-from="ft" data-to="ff" d="M312 308L312 328L464 328L464 341"/>
+<path class="hr" data-role="head" data-for="e7" d="M464 352L458 340L470 340Z"/>
+<path class="ek" data-role="edge" data-id="e8" data-from="star" data-to="ff" d="M592 116L592 136L480 136L480 343"/>
+<path class="hk" data-role="head" data-for="e8" d="M480 352L475 342L485 342Z"/>
+<text class="tt ink" data-role="title" data-id="title"><tspan x="24" y="41">Where each FOLLOW member comes from</tspan></text>
+<text class="s ink" data-role="label" data-id="dol" data-in="dol" text-anchor="middle"><tspan x="80" y="92.5"><tspan class="m">$</tspan> (rule 1)</tspan></text>
+<text class="s ink" data-role="label" data-id="rp" data-in="rp" text-anchor="middle"><tspan x="240" y="92.5"><tspan class="m">)</tspan> from F → ( E )</tspan></text>
+<text class="s ink" data-role="label" data-id="plus" data-in="plus" text-anchor="middle"><tspan x="416" y="92.5"><tspan class="m">+</tspan> from E → T E'</tspan></text>
+<text class="s ink" data-role="label" data-id="star" data-in="star" text-anchor="middle"><tspan x="592" y="92.5"><tspan class="m">*</tspan> from T → F T'</tspan></text>
+<text class="t ink" data-role="label" data-id="fe" data-in="fe" text-anchor="middle"><tspan x="160" y="189.2">FOLLOW(E)</tspan></text>
+<text class="t ink" data-role="label" data-id="fep" data-in="fep" text-anchor="middle"><tspan x="136" y="285.2">FOLLOW(E')</tspan></text>
+<text class="t ink" data-role="label" data-id="ft" data-in="ft" text-anchor="middle"><tspan x="312" y="285.2">FOLLOW(T)</tspan></text>
+<text class="t ink" data-role="label" data-id="ftp" data-in="ftp" text-anchor="middle"><tspan x="296" y="381.2">FOLLOW(T')</tspan></text>
+<text class="t ink" data-role="label" data-id="ff" data-in="ff" text-anchor="middle"><tspan x="472" y="381.2">FOLLOW(F)</tspan></text>
+</svg>

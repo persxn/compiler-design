@@ -229,7 +229,7 @@
        "title": "Grammars and top-down parsing",
        "file": "compiler-design/chapters/03-grammars-and-top-down-parsing.md",
        "state": "reviewed",
-       "words": 7519,
+       "words": 23148,
        "sections": [
         {
          "id": "3.1",
@@ -237,11 +237,13 @@
          "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 1368,
+         "words": 3785,
          "teaches": [
           "cfg",
           "derivation",
-          "parse-tree"
+          "sentential-form",
+          "parse-tree",
+          "syntax-tree-vs-parse-tree"
          ],
          "anchor": "31-grammars-derivations-and-parse-trees"
         },
@@ -251,10 +253,11 @@
          "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 1223,
+         "words": 2618,
          "teaches": [
           "ambiguity",
-          "precedence-grammar"
+          "precedence-grammar",
+          "inherent-ambiguity"
          ],
          "anchor": "32-ambiguity-and-how-to-get-rid-of-it"
         },
@@ -264,9 +267,10 @@
          "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 1210,
+         "words": 2081,
          "teaches": [
           "left-recursion",
+          "general-left-recursion",
           "left-factoring"
          ],
          "anchor": "33-left-recursion-and-left-factoring"
@@ -277,7 +281,7 @@
          "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 1212,
+         "words": 1454,
          "teaches": [
           "first-set",
           "follow-set"
@@ -290,23 +294,26 @@
          "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 1288,
+         "words": 1958,
          "teaches": [
           "ll1-table",
-          "ll1-test"
+          "ll1-test",
+          "ll-k"
          ],
          "anchor": "35-building-the-ll1-table"
         },
         {
          "id": "3.6",
          "title": "Recursive descent and the predictive parsing loop",
-         "kind": "short",
+         "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 605,
+         "words": 4066,
          "teaches": [
           "recursive-descent",
-          "predictive-trace"
+          "predictive-model",
+          "predictive-trace",
+          "ll-error-recovery"
          ],
          "anchor": "36-recursive-descent-and-the-predictive-parsing-loop"
         },
@@ -316,9 +323,19 @@
          "kind": "practice",
          "level": 3,
          "state": "written",
-         "words": 613,
+         "words": 826,
          "teaches": [],
          "anchor": "37-practice-an-ll1-parser-on-paper"
+        },
+        {
+         "id": "3.8",
+         "title": "Question bank",
+         "kind": "practice",
+         "level": 3,
+         "state": "written",
+         "words": 6360,
+         "teaches": [],
+         "anchor": "38-question-bank"
         }
        ]
       },
@@ -1217,7 +1234,7 @@
        "title": "Semester exam survival",
        "file": "compiler-design/chapters/13-semester-exam-survival.md",
        "state": "reviewed",
-       "words": 12607,
+       "words": 12616,
        "sections": [
         {
          "id": "13.1",
@@ -1249,7 +1266,7 @@
          "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 2961,
+         "words": 2970,
          "teaches": [
           "sem-parsing"
          ],
@@ -1306,6 +1323,11 @@
    "from": "compiler-design:3.1",
    "to": "compiler-design:2.1",
    "idea": "token"
+  },
+  {
+   "from": "compiler-design:3.1",
+   "to": "compiler-design:2.1",
+   "idea": "get-next-token"
   },
   {
    "from": "compiler-design:4.1",
@@ -1652,7 +1674,7 @@
   {
    "from": "compiler-design:3",
    "to": "compiler-design:2",
-   "ideas": 1
+   "ideas": 2
   },
   {
    "from": "compiler-design:4",
