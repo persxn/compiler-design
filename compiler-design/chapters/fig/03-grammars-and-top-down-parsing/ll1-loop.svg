@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 664 672" width="664" height="672" role="img" aria-labelledby="ll1-loop-t ll1-loop-d" data-kind="flow" data-count="10">
+<title id="ll1-loop-t">One move of the predictive parser</title>
+<desc id="ll1-loop-d">Flow chart, top to bottom. X = a = $? yes: accept. X = a = $? no: X terminal? X terminal? yes: X = a? X terminal? no: M[X, a]. X = a? yes: match. X = a? no: error, pop X. M[X, a] rule: expand. M[X, a] blank: error, skip a. M[X, a] synch: error, pop X.</desc>
+<style>.bg{fill:#E6ECF0}.sh{fill:#000000}.box{fill:#FFFFFF;stroke:#000000;stroke-width:2.5}.hot{fill:#FFE600;stroke:#000000;stroke-width:4.5}.mut{fill:#CDD5DC;stroke:#000000;stroke-width:2.5;stroke-dasharray:6 4}.band{fill:#F6F8FA;stroke:#000000;stroke-width:2.5}.note{fill:#FFFFFF;stroke:#000000;stroke-width:1.5}.deco{stroke:#000000;fill:none;stroke-width:2}.ek{stroke:#000000;fill:none;stroke-width:2}.er{stroke:#D92B2B;fill:none;stroke-width:3}.eb{stroke:#1F4BFF;fill:none;stroke-dasharray:7 5;stroke-width:2}.ep{stroke:#1F4BFF;fill:none;stroke-dasharray:7 5;stroke-width:2}.hk{fill:#000000}.hr{fill:#D92B2B}.hb{fill:#1F4BFF}.hp{stroke:#1F4BFF;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:2.5}.dot{fill:#1F4BFF}.tick{fill:#000000}.life{stroke:#3B4651;fill:none;stroke-dasharray:4 5;stroke-width:1.5}.plate{fill:#E6ECF0}.plateb{fill:#F6F8FA}.ink{fill:#000000}.soft{fill:#3B4651}.hink{fill:#000000}.t{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:15px;font-weight:600}.s{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:13px;font-weight:600}.tt{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:17px;font-weight:700}.m{font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace}@media (prefers-color-scheme:dark){svg:not([data-theme="light"]) .bg{fill:#08090B}svg:not([data-theme="light"]) .sh{fill:#000000}svg:not([data-theme="light"]) .box{fill:#121417;stroke:#E8E5DE}svg:not([data-theme="light"]) .hot{fill:#F2D13A;stroke:#E8E5DE}svg:not([data-theme="light"]) .mut{fill:#0E1013;stroke:#E8E5DE}svg:not([data-theme="light"]) .band{fill:#1D2025;stroke:#E8E5DE}svg:not([data-theme="light"]) .note{fill:#121417;stroke:#E8E5DE}svg:not([data-theme="light"]) .deco{stroke:#E8E5DE}svg:not([data-theme="light"]) .ek{stroke:#E8E5DE}svg:not([data-theme="light"]) .er{stroke:#FF7B72}svg:not([data-theme="light"]) .eb{stroke:#8EA6FF}svg:not([data-theme="light"]) .ep{stroke:#8EA6FF}svg:not([data-theme="light"]) .hk{fill:#E8E5DE}svg:not([data-theme="light"]) .hr{fill:#FF7B72}svg:not([data-theme="light"]) .hb{fill:#8EA6FF}svg:not([data-theme="light"]) .hp{stroke:#8EA6FF}svg:not([data-theme="light"]) .dot{fill:#8EA6FF}svg:not([data-theme="light"]) .tick{fill:#E8E5DE}svg:not([data-theme="light"]) .life{stroke:#A7AEB7}svg:not([data-theme="light"]) .plate{fill:#08090B}svg:not([data-theme="light"]) .plateb{fill:#1D2025}svg:not([data-theme="light"]) .ink{fill:#E8E5DE}svg:not([data-theme="light"]) .soft{fill:#A7AEB7}svg:not([data-theme="light"]) .hink{fill:#000000}}svg[data-theme="dark"] .bg{fill:#08090B}svg[data-theme="dark"] .sh{fill:#000000}svg[data-theme="dark"] .box{fill:#121417;stroke:#E8E5DE}svg[data-theme="dark"] .hot{fill:#F2D13A;stroke:#E8E5DE}svg[data-theme="dark"] .mut{fill:#0E1013;stroke:#E8E5DE}svg[data-theme="dark"] .band{fill:#1D2025;stroke:#E8E5DE}svg[data-theme="dark"] .note{fill:#121417;stroke:#E8E5DE}svg[data-theme="dark"] .deco{stroke:#E8E5DE}svg[data-theme="dark"] .ek{stroke:#E8E5DE}svg[data-theme="dark"] .er{stroke:#FF7B72}svg[data-theme="dark"] .eb{stroke:#8EA6FF}svg[data-theme="dark"] .ep{stroke:#8EA6FF}svg[data-theme="dark"] .hk{fill:#E8E5DE}svg[data-theme="dark"] .hr{fill:#FF7B72}svg[data-theme="dark"] .hb{fill:#8EA6FF}svg[data-theme="dark"] .hp{stroke:#8EA6FF}svg[data-theme="dark"] .dot{fill:#8EA6FF}svg[data-theme="dark"] .tick{fill:#E8E5DE}svg[data-theme="dark"] .life{stroke:#A7AEB7}svg[data-theme="dark"] .plate{fill:#08090B}svg[data-theme="dark"] .plateb{fill:#1D2025}svg[data-theme="dark"] .ink{fill:#E8E5DE}svg[data-theme="dark"] .soft{fill:#A7AEB7}svg[data-theme="dark"] .hink{fill:#000000}</style>
+<rect class="bg" data-role="bg" x="0" y="0" width="664" height="672"/>
+<polygon class="sh" data-role="shadow" data-for="acc" points="236,68 324,116 236,164 148,116"/>
+<polygon class="box" data-role="node" data-id="acc" data-shape="diamond" points="232,64 320,112 232,160 144,112"/>
+<rect class="sh" data-role="shadow" data-for="ok" x="76" y="268" width="128" height="48" rx="24"/>
+<rect class="box" data-role="node" data-id="ok" data-shape="pill" x="72" y="264" width="128" height="48" rx="24"/>
+<polygon class="sh" data-role="shadow" data-for="term" points="332,244 428,292 332,340 236,292"/>
+<polygon class="box" data-role="node" data-id="term" data-shape="diamond" points="328,240 424,288 328,336 232,288"/>
+<polygon class="sh" data-role="shadow" data-for="same" points="236,420 308,460 236,500 164,460"/>
+<polygon class="box" data-role="node" data-id="same" data-shape="diamond" points="232,416 304,456 232,496 160,456"/>
+<rect class="sh" data-role="shadow" data-for="mat" x="28" y="580" width="96" height="64"/>
+<rect class="box" data-role="node" data-id="mat" data-shape="box" x="24" y="576" width="96" height="64"/>
+<rect class="sh" data-role="shadow" data-for="pop1" x="156" y="580" width="96" height="64"/>
+<rect class="box" data-role="node" data-id="pop1" data-shape="box" x="152" y="576" width="96" height="64"/>
+<polygon class="sh" data-role="shadow" data-for="cell" points="428,420 508,460 428,500 348,460"/>
+<polygon class="box" data-role="node" data-id="cell" data-shape="diamond" points="424,416 504,456 424,496 344,456"/>
+<rect class="sh" data-role="shadow" data-for="exp" x="284" y="580" width="96" height="64"/>
+<rect class="box" data-role="node" data-id="exp" data-shape="box" x="280" y="576" width="96" height="64"/>
+<rect class="sh" data-role="shadow" data-for="skip" x="412" y="580" width="96" height="64"/>
+<rect class="box" data-role="node" data-id="skip" data-shape="box" x="408" y="576" width="96" height="64"/>
+<rect class="sh" data-role="shadow" data-for="popn" x="540" y="580" width="96" height="64"/>
+<rect class="box" data-role="node" data-id="popn" data-shape="box" x="536" y="576" width="96" height="64"/>
+<path class="ek" data-role="edge" data-id="e1" data-from="acc" data-to="ok" d="M232 162L232 180L136 180L136 255"/>
+<path class="hk" data-role="head" data-for="e1" d="M136 264L131 254L141 254Z"/>
+<path class="ek" data-role="edge" data-id="e2" data-from="acc" data-to="term" d="M232 162L232 180L328 180L328 231"/>
+<path class="hk" data-role="head" data-for="e2" d="M328 240L323 230L333 230Z"/>
+<path class="ek" data-role="edge" data-id="e3" data-from="term" data-to="same" d="M328 338L328 356L232 356L232 407"/>
+<path class="hk" data-role="head" data-for="e3" d="M232 416L227 406L237 406Z"/>
+<path class="ek" data-role="edge" data-id="e4" data-from="same" data-to="mat" d="M232 498L232 516L72 516L72 567"/>
+<path class="hk" data-role="head" data-for="e4" d="M72 576L67 566L77 566Z"/>
+<path class="ek" data-role="edge" data-id="e5" data-from="same" data-to="pop1" d="M232 498L232 516L200 516L200 567"/>
+<path class="hk" data-role="head" data-for="e5" d="M200 576L195 566L205 566Z"/>
+<path class="ek" data-role="edge" data-id="e6" data-from="term" data-to="cell" d="M328 338L328 356L424 356L424 407"/>
+<path class="hk" data-role="head" data-for="e6" d="M424 416L419 406L429 406Z"/>
+<path class="ek" data-role="edge" data-id="e7" data-from="cell" data-to="exp" d="M424 498L424 516L328 516L328 567"/>
+<path class="hk" data-role="head" data-for="e7" d="M328 576L323 566L333 566Z"/>
+<path class="ek" data-role="edge" data-id="e8" data-from="cell" data-to="skip" d="M424 498L424 516L456 516L456 567"/>
+<path class="hk" data-role="head" data-for="e8" d="M456 576L451 566L461 566Z"/>
+<path class="ek" data-role="edge" data-id="e9" data-from="cell" data-to="popn" d="M424 498L424 516L584 516L584 567"/>
+<path class="hk" data-role="head" data-for="e9" d="M584 576L579 566L589 566Z"/>
+<text class="tt ink" data-role="title" data-id="title"><tspan x="24" y="41">One move of the predictive parser</tspan></text>
+<text class="t ink" data-role="label" data-id="acc" data-in="acc" text-anchor="middle"><tspan x="232" y="117.2">X = a = $?</tspan></text>
+<text class="t ink" data-role="label" data-id="ok" data-in="ok" text-anchor="middle"><tspan x="136" y="293.2">accept</tspan></text>
+<text class="t ink" data-role="label" data-id="term" data-in="term" text-anchor="middle"><tspan x="328" y="293.2">X terminal?</tspan></text>
+<text class="t ink" data-role="label" data-id="same" data-in="same" text-anchor="middle"><tspan x="232" y="461.2">X = a?</tspan></text>
+<text class="t ink" data-role="label" data-id="mat" data-in="mat" text-anchor="middle"><tspan x="72" y="613.2">match</tspan></text>
+<text class="t ink" data-role="label" data-id="pop1" data-in="pop1" text-anchor="middle"><tspan x="200" y="603.5">error,</tspan><tspan x="200" y="623">pop X</tspan></text>
+<text class="t ink" data-role="label" data-id="cell" data-in="cell" text-anchor="middle"><tspan x="424" y="461.2">M[X, a]</tspan></text>
+<text class="t ink" data-role="label" data-id="exp" data-in="exp" text-anchor="middle"><tspan x="328" y="613.2">expand</tspan></text>
+<text class="t ink" data-role="label" data-id="skip" data-in="skip" text-anchor="middle"><tspan x="456" y="603.5">error,</tspan><tspan x="456" y="623">skip a</tspan></text>
+<text class="t ink" data-role="label" data-id="popn" data-in="popn" text-anchor="middle"><tspan x="584" y="603.5">error,</tspan><tspan x="584" y="623">pop X</tspan></text>
+<rect class="plate" data-role="plate" data-for="e1" x="118.8" y="197.6" width="34.3" height="20.9"/>
+<text class="s ink" data-role="label" data-id="e1" text-anchor="middle"><tspan x="136" y="212.6">yes</tspan></text>
+<rect class="plate" data-role="plate" data-for="e2" x="314.8" y="197.6" width="26.4" height="20.9"/>
+<text class="s ink" data-role="label" data-id="e2" text-anchor="middle"><tspan x="328" y="212.6">no</tspan></text>
+<rect class="plate" data-role="plate" data-for="e3" x="214.8" y="373.6" width="34.3" height="20.9"/>
+<text class="s ink" data-role="label" data-id="e3" text-anchor="middle"><tspan x="232" y="388.6">yes</tspan></text>
+<rect class="plate" data-role="plate" data-for="e4" x="54.8" y="533.5" width="34.3" height="20.9"/>
+<text class="s ink" data-role="label" data-id="e4" text-anchor="middle"><tspan x="72" y="548.5">yes</tspan></text>
+<rect class="plate" data-role="plate" data-for="e5" x="186.8" y="533.5" width="26.4" height="20.9"/>
+<text class="s ink" data-role="label" data-id="e5" text-anchor="middle"><tspan x="200" y="548.5">no</tspan></text>
+<rect class="plate" data-role="plate" data-for="e6" x="410.8" y="373.6" width="26.4" height="20.9"/>
+<text class="s ink" data-role="label" data-id="e6" text-anchor="middle"><tspan x="424" y="388.6">no</tspan></text>
+<rect class="plate" data-role="plate" data-for="e7" x="309.7" y="533.5" width="36.6" height="20.9"/>
+<text class="s ink" data-role="label" data-id="e7" text-anchor="middle"><tspan x="328" y="548.5">rule</tspan></text>
+<rect class="plate" data-role="plate" data-for="e8" x="431.9" y="533.5" width="48.2" height="20.9"/>
+<text class="s ink" data-role="label" data-id="e8" text-anchor="middle"><tspan x="456" y="548.5">blank</tspan></text>
+<rect class="plate" data-role="plate" data-for="e9" x="557.6" y="533.5" width="52.7" height="20.9"/>
+<text class="s ink" data-role="label" data-id="e9" text-anchor="middle"><tspan x="584" y="548.5">synch</tspan></text>
+</svg>

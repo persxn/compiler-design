@@ -370,7 +370,7 @@ Show the working for at least FOLLOW(T): from `E → T E'`, FIRST(E') − ε = {
 
 **Step 5: verdict.** No cell has more than one production, so the grammar is **LL(1)**.
 
-**Step 6: parser model.** Draw an input buffer (`id + id * id $`), a stack (`$ E` at the start, top on the right), the parsing table, and the output (productions used). The algorithm: if the top is a terminal equal to the input, pop and advance; if it is a nonterminal A, replace it by the body of M[A, a], pushed in reverse; if both are `$`, accept; otherwise, error.
+**Step 6: parser model** (Figure 3.6b, §3.6). Draw an input buffer (`id + id * id $`), a stack (`$ E` at the start, top on the right), the parsing table, and the output (productions used). The algorithm: if the top is a terminal equal to the input, pop and advance; if it is a nonterminal A, replace it by the body of M[A, a], pushed in reverse; if both are `$`, accept; otherwise, error.
 
 **Step 7: trace** (§3.6):
 
@@ -566,7 +566,7 @@ Explain one lookahead: in I0, `C → ·c C` gets c/d because it comes from `[S �
 
 **Goals.** Report errors clearly and accurately, recover quickly enough to find later errors, and add little cost to correct programs.
 
-**Strategies** (§1.4).
+**Strategies** (§1.4, §3.6).
 
 1. *Panic mode*: on an error, discard input symbols until a **synchronizing token** (such as `;` or `}`) is found. Simple, never loops, but may skip a lot of input. In `x = a + * b; y = 2;` the parser skips to the `;` and parses `y = 2;` normally.
 2. *Phrase level*: make a local correction to the remaining input: insert a missing `;`, replace a `,` by a `;`, delete an extra `)`. Risk: an insertion that loops forever.
@@ -585,7 +585,7 @@ Explain one lookahead: in I0, `C → ·c C` gets c/d because it comes from `[S �
 
 *Immediate left recursion*: replace `A → Aα₁ | ... | Aαₘ | β₁ | ... | βₙ` by `A → β₁A' | ... | βₙA'`, `A' → α₁A' | ... | αₘA' | ε`. Example: `E → E + T | T` becomes `E → T E'`, `E' → + T E' | ε`.
 
-*General algorithm* (for grammars without cycles or ε-productions): order the nonterminals A₁, ..., Aₙ. For i = 1 to n: for j = 1 to i − 1, replace each `Aᵢ → Aⱼγ` by `Aᵢ → δ₁γ | ... | δₖγ`, where `Aⱼ → δ₁ | ... | δₖ` are Aⱼ's current productions; then remove the immediate left recursion of Aᵢ.
+*General algorithm* (§3.3, Dragon Book Algorithm 4.19; for grammars without cycles or ε-productions): order the nonterminals A₁, ..., Aₙ. For i = 1 to n: for j = 1 to i − 1, replace each `Aᵢ → Aⱼγ` by `Aᵢ → δ₁γ | ... | δₖγ`, where `Aⱼ → δ₁ | ... | δₖ` are Aⱼ's current productions; then remove the immediate left recursion of Aᵢ.
 
 Example (Dragon Book Example 4.20): `S → A a | b`, `A → A c | S d | ε`, order S, A (the algorithm assumes no ε-productions, but here `A → ε` turns out to be harmless, as the Dragon Book notes). S has no immediate left recursion. For A, substitute S: `A → A c | A a d | b d | ε`. Remove the immediate recursion:
 

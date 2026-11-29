@@ -86,8 +86,10 @@
 
 ## I
 
+- indirect left recursion: [3.3](chapters/03-grammars-and-top-down-parsing.md#33-left-recursion-and-left-factoring)
 - indirect triple: [6.3](chapters/06-intermediate-code.md#63-quadruples-triples-and-indirect-triples)
 - induction variable: [9.2](chapters/09-code-optimization-and-data-flow.md#92-loop-optimizations)
+- inherently ambiguous language: [3.2](chapters/03-grammars-and-top-down-parsing.md#32-ambiguity-and-how-to-get-rid-of-it)
 - inherited attribute: [5.1](chapters/05-syntax-directed-translation.md#51-attributes-a-backpack-for-every-grammar-symbol)
 - interference graph: [8.5](chapters/08-basic-blocks-and-code-generation.md#85-register-allocation-by-graph-coloring)
 - intermediate code cheat sheet: [10.5](chapters/10-cheat-sheets.md#105-cheat-sheet-intermediate-code)
@@ -108,6 +110,7 @@
 - LL(1) cheat sheet: [10.2](chapters/10-cheat-sheets.md#102-cheat-sheet-grammars-first-follow-and-ll1)
 - LL(1) condition: [3.5](chapters/03-grammars-and-top-down-parsing.md#35-building-the-ll1-table)
 - LL(1) parsing table: [3.5](chapters/03-grammars-and-top-down-parsing.md#35-building-the-ll1-table)
+- LL(k): [3.5](chapters/03-grammars-and-top-down-parsing.md#35-building-the-ll1-table)
 - long-answer structure: [13.1](chapters/13-semester-exam-survival.md#131-how-to-write-a-long-answer-that-scores)
 - loop-invariant code motion: [9.2](chapters/09-code-optimization-and-data-flow.md#92-loop-optimizations)
 - LR cheat sheet: [10.3](chapters/10-cheat-sheets.md#103-cheat-sheet-the-lr-family)
@@ -134,7 +137,9 @@
 
 ## P
 
+- panic-mode recovery: [3.6](chapters/03-grammars-and-top-down-parsing.md#36-recursive-descent-and-the-predictive-parsing-loop)
 - parse tree: [3.1](chapters/03-grammars-and-top-down-parsing.md#31-grammars-derivations-and-parse-trees)
+- parse tree versus syntax tree: [3.1](chapters/03-grammars-and-top-down-parsing.md#31-grammars-derivations-and-parse-trees)
 - parser hierarchy: [4.6](chapters/04-bottom-up-parsing.md#46-the-power-ladder)
 - parsing flashcard: [11.2](chapters/11-flashcards.md#112-flashcards-parsing)
 - parsing model answer: [13.3](chapters/13-semester-exam-survival.md#133-model-answers-parsing)
@@ -166,6 +171,7 @@
 
 - S-attributed definition: [5.3](chapters/05-syntax-directed-translation.md#53-s-attributed-and-l-attributed-definitions)
 - SDT cheat sheet: [10.4](chapters/10-cheat-sheets.md#104-cheat-sheet-syntax-directed-translation)
+- sentential form: [3.1](chapters/03-grammars-and-top-down-parsing.md#31-grammars-derivations-and-parse-trees)
 - Sethi-Ullman numbering: [8.4](chapters/08-basic-blocks-and-code-generation.md#84-how-many-registers-sethi-ullman-numbering)
 - shift-reduce parsing: [4.1](chapters/04-bottom-up-parsing.md#41-shift-reduce-and-handles)
 - short-circuit evaluation: [6.6](chapters/06-intermediate-code.md#66-boolean-expressions-jumps-and-backpatching)
@@ -184,6 +190,7 @@
 
 ## T
 
+- table-driven predictive parser: [3.6](chapters/03-grammars-and-top-down-parsing.md#36-recursive-descent-and-the-predictive-parsing-loop)
 - table-filling method: [2.6](chapters/02-lexical-analysis.md#26-making-the-dfa-as-small-as-possible)
 - Thompson's construction: [2.4](chapters/02-lexical-analysis.md#24-from-a-regular-expression-to-an-nfa)
 - three-address code: [6.2](chapters/06-intermediate-code.md#62-three-address-code)

@@ -10,7 +10,7 @@ For a CS undergraduate preparing for semester exams and GATE, who knows basic C 
 ## Part II · The front end
 
 - [2 Lexical analysis: chopping text into tokens](chapters/02-lexical-analysis.md) · reviewed · 9 of 9 sections
-- [3 Grammars and top-down parsing](chapters/03-grammars-and-top-down-parsing.md) · reviewed · 7 of 7 sections
+- [3 Grammars and top-down parsing](chapters/03-grammars-and-top-down-parsing.md) · reviewed · 8 of 8 sections
 - [4 Bottom-up parsing: the LR family](chapters/04-bottom-up-parsing.md) · reviewed · 8 of 8 sections
 - [5 Syntax-directed translation](chapters/05-syntax-directed-translation.md) · reviewed · 6 of 6 sections
 - [6 Intermediate code](chapters/06-intermediate-code.md) · reviewed · 7 of 7 sections

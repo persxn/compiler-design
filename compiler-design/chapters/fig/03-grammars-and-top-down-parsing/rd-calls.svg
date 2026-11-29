@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 728 640" width="728" height="640" role="img" aria-labelledby="rd-calls-t rd-calls-d" data-kind="tree" data-count="11">
+<title id="rd-calls-t">Recursive-descent calls for id + id * id</title>
+<desc id="rd-calls-d">Tree, left to right. E leads to T. E leads to E' +. T leads to F id. T leads to T' ε. E' + leads to T. E' + leads to E' ε. T leads to F id. T leads to T' *. T' * leads to F id. T' * leads to T' ε.</desc>
+<style>.bg{fill:#E6ECF0}.sh{fill:#000000}.box{fill:#FFFFFF;stroke:#000000;stroke-width:2.5}.hot{fill:#FFE600;stroke:#000000;stroke-width:4.5}.mut{fill:#CDD5DC;stroke:#000000;stroke-width:2.5;stroke-dasharray:6 4}.band{fill:#F6F8FA;stroke:#000000;stroke-width:2.5}.note{fill:#FFFFFF;stroke:#000000;stroke-width:1.5}.deco{stroke:#000000;fill:none;stroke-width:2}.ek{stroke:#000000;fill:none;stroke-width:2}.er{stroke:#D92B2B;fill:none;stroke-width:3}.eb{stroke:#1F4BFF;fill:none;stroke-dasharray:7 5;stroke-width:2}.ep{stroke:#1F4BFF;fill:none;stroke-dasharray:7 5;stroke-width:2}.hk{fill:#000000}.hr{fill:#D92B2B}.hb{fill:#1F4BFF}.hp{stroke:#1F4BFF;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:2.5}.dot{fill:#1F4BFF}.tick{fill:#000000}.life{stroke:#3B4651;fill:none;stroke-dasharray:4 5;stroke-width:1.5}.plate{fill:#E6ECF0}.plateb{fill:#F6F8FA}.ink{fill:#000000}.soft{fill:#3B4651}.hink{fill:#000000}.t{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:15px;font-weight:600}.s{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:13px;font-weight:600}.tt{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:17px;font-weight:700}.m{font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace}@media (prefers-color-scheme:dark){svg:not([data-theme="light"]) .bg{fill:#08090B}svg:not([data-theme="light"]) .sh{fill:#000000}svg:not([data-theme="light"]) .box{fill:#121417;stroke:#E8E5DE}svg:not([data-theme="light"]) .hot{fill:#F2D13A;stroke:#E8E5DE}svg:not([data-theme="light"]) .mut{fill:#0E1013;stroke:#E8E5DE}svg:not([data-theme="light"]) .band{fill:#1D2025;stroke:#E8E5DE}svg:not([data-theme="light"]) .note{fill:#121417;stroke:#E8E5DE}svg:not([data-theme="light"]) .deco{stroke:#E8E5DE}svg:not([data-theme="light"]) .ek{stroke:#E8E5DE}svg:not([data-theme="light"]) .er{stroke:#FF7B72}svg:not([data-theme="light"]) .eb{stroke:#8EA6FF}svg:not([data-theme="light"]) .ep{stroke:#8EA6FF}svg:not([data-theme="light"]) .hk{fill:#E8E5DE}svg:not([data-theme="light"]) .hr{fill:#FF7B72}svg:not([data-theme="light"]) .hb{fill:#8EA6FF}svg:not([data-theme="light"]) .hp{stroke:#8EA6FF}svg:not([data-theme="light"]) .dot{fill:#8EA6FF}svg:not([data-theme="light"]) .tick{fill:#E8E5DE}svg:not([data-theme="light"]) .life{stroke:#A7AEB7}svg:not([data-theme="light"]) .plate{fill:#08090B}svg:not([data-theme="light"]) .plateb{fill:#1D2025}svg:not([data-theme="light"]) .ink{fill:#E8E5DE}svg:not([data-theme="light"]) .soft{fill:#A7AEB7}svg:not([data-theme="light"]) .hink{fill:#000000}}svg[data-theme="dark"] .bg{fill:#08090B}svg[data-theme="dark"] .sh{fill:#000000}svg[data-theme="dark"] .box{fill:#121417;stroke:#E8E5DE}svg[data-theme="dark"] .hot{fill:#F2D13A;stroke:#E8E5DE}svg[data-theme="dark"] .mut{fill:#0E1013;stroke:#E8E5DE}svg[data-theme="dark"] .band{fill:#1D2025;stroke:#E8E5DE}svg[data-theme="dark"] .note{fill:#121417;stroke:#E8E5DE}svg[data-theme="dark"] .deco{stroke:#E8E5DE}svg[data-theme="dark"] .ek{stroke:#E8E5DE}svg[data-theme="dark"] .er{stroke:#FF7B72}svg[data-theme="dark"] .eb{stroke:#8EA6FF}svg[data-theme="dark"] .ep{stroke:#8EA6FF}svg[data-theme="dark"] .hk{fill:#E8E5DE}svg[data-theme="dark"] .hr{fill:#FF7B72}svg[data-theme="dark"] .hb{fill:#8EA6FF}svg[data-theme="dark"] .hp{stroke:#8EA6FF}svg[data-theme="dark"] .dot{fill:#8EA6FF}svg[data-theme="dark"] .tick{fill:#E8E5DE}svg[data-theme="dark"] .life{stroke:#A7AEB7}svg[data-theme="dark"] .plate{fill:#08090B}svg[data-theme="dark"] .plateb{fill:#1D2025}svg[data-theme="dark"] .ink{fill:#E8E5DE}svg[data-theme="dark"] .soft{fill:#A7AEB7}svg[data-theme="dark"] .hink{fill:#000000}</style>
+<rect class="bg" data-role="bg" x="0" y="0" width="728" height="640"/>
+<rect class="sh" data-role="shadow" data-for="e" x="28" y="286" width="96" height="48"/>
+<rect class="box" data-role="node" data-id="e" data-shape="box" x="24" y="282" width="96" height="48"/>
+<rect class="sh" data-role="shadow" data-for="t1" x="172" y="124" width="96" height="48"/>
+<rect class="box" data-role="node" data-id="t1" data-shape="box" x="168" y="120" width="96" height="48"/>
+<rect class="sh" data-role="shadow" data-for="f1" x="316" y="68" width="96" height="64"/>
+<rect class="box" data-role="node" data-id="f1" data-shape="box" x="312" y="64" width="96" height="64"/>
+<rect class="sh" data-role="shadow" data-for="tp1" x="316" y="164" width="96" height="64"/>
+<rect class="box" data-role="node" data-id="tp1" data-shape="box" x="312" y="160" width="96" height="64"/>
+<rect class="sh" data-role="shadow" data-for="ep1" x="172" y="440" width="96" height="64"/>
+<rect class="box" data-role="node" data-id="ep1" data-shape="box" x="168" y="436" width="96" height="64"/>
+<rect class="sh" data-role="shadow" data-for="t2" x="316" y="340" width="96" height="48"/>
+<rect class="box" data-role="node" data-id="t2" data-shape="box" x="312" y="336" width="96" height="48"/>
+<rect class="sh" data-role="shadow" data-for="ep2" x="316" y="548" width="96" height="64"/>
+<rect class="box" data-role="node" data-id="ep2" data-shape="box" x="312" y="544" width="96" height="64"/>
+<rect class="sh" data-role="shadow" data-for="f2" x="460" y="260" width="96" height="64"/>
+<rect class="box" data-role="node" data-id="f2" data-shape="box" x="456" y="256" width="96" height="64"/>
+<rect class="sh" data-role="shadow" data-for="tp2" x="460" y="404" width="96" height="64"/>
+<rect class="box" data-role="node" data-id="tp2" data-shape="box" x="456" y="400" width="96" height="64"/>
+<rect class="sh" data-role="shadow" data-for="f3" x="604" y="356" width="96" height="64"/>
+<rect class="box" data-role="node" data-id="f3" data-shape="box" x="600" y="352" width="96" height="64"/>
+<rect class="sh" data-role="shadow" data-for="tp3" x="604" y="452" width="96" height="64"/>
+<rect class="box" data-role="node" data-id="tp3" data-shape="box" x="600" y="448" width="96" height="64"/>
+<path class="ek" data-role="edge" data-id="e1" data-from="e" data-to="t1" d="M124 306L144 306L144 144L159 144"/>
+<path class="hk" data-role="head" data-for="e1" d="M168 144L158 149L158 139Z"/>
+<path class="ek" data-role="edge" data-id="e2" data-from="e" data-to="ep1" d="M124 306L144 306L144 468L159 468"/>
+<path class="hk" data-role="head" data-for="e2" d="M168 468L158 473L158 463Z"/>
+<path class="ek" data-role="edge" data-id="e3" data-from="t1" data-to="f1" d="M268 144L288 144L288 96L303 96"/>
+<path class="hk" data-role="head" data-for="e3" d="M312 96L302 101L302 91Z"/>
+<path class="ek" data-role="edge" data-id="e4" data-from="t1" data-to="tp1" d="M268 144L288 144L288 192L303 192"/>
+<path class="hk" data-role="head" data-for="e4" d="M312 192L302 197L302 187Z"/>
+<path class="ek" data-role="edge" data-id="e5" data-from="ep1" data-to="t2" d="M268 468L288 468L288 360L303 360"/>
+<path class="hk" data-role="head" data-for="e5" d="M312 360L302 365L302 355Z"/>
+<path class="ek" data-role="edge" data-id="e6" data-from="ep1" data-to="ep2" d="M268 468L288 468L288 576L303 576"/>
+<path class="hk" data-role="head" data-for="e6" d="M312 576L302 581L302 571Z"/>
+<path class="ek" data-role="edge" data-id="e7" data-from="t2" data-to="f2" d="M412 360L432 360L432 288L447 288"/>
+<path class="hk" data-role="head" data-for="e7" d="M456 288L446 293L446 283Z"/>
+<path class="ek" data-role="edge" data-id="e8" data-from="t2" data-to="tp2" d="M412 360L432 360L432 432L447 432"/>
+<path class="hk" data-role="head" data-for="e8" d="M456 432L446 437L446 427Z"/>
+<path class="ek" data-role="edge" data-id="e9" data-from="tp2" data-to="f3" d="M556 432L576 432L576 384L591 384"/>
+<path class="hk" data-role="head" data-for="e9" d="M600 384L590 389L590 379Z"/>
+<path class="ek" data-role="edge" data-id="e10" data-from="tp2" data-to="tp3" d="M556 432L576 432L576 480L591 480"/>
+<path class="hk" data-role="head" data-for="e10" d="M600 480L590 485L590 475Z"/>
+<text class="tt ink" data-role="title" data-id="title"><tspan x="24" y="41">Recursive-descent calls for id + id * id</tspan></text>
+<text class="t ink" data-role="label" data-id="e" data-in="e" text-anchor="middle"><tspan x="72" y="311.2">E</tspan></text>
+<text class="t ink" data-role="label" data-id="t1" data-in="t1" text-anchor="middle"><tspan x="216" y="149.2">T</tspan></text>
+<text class="t ink" data-role="label" data-id="f1" data-in="f1" text-anchor="middle"><tspan x="360" y="91.5">F</tspan><tspan x="360" y="111">id</tspan></text>
+<text class="t ink" data-role="label" data-id="tp1" data-in="tp1" text-anchor="middle"><tspan x="360" y="187.5">T'</tspan><tspan x="360" y="207">ε</tspan></text>
+<text class="t ink" data-role="label" data-id="ep1" data-in="ep1" text-anchor="middle"><tspan x="216" y="463.5">E'</tspan><tspan x="216" y="483">+</tspan></text>
+<text class="t ink" data-role="label" data-id="t2" data-in="t2" text-anchor="middle"><tspan x="360" y="365.2">T</tspan></text>
+<text class="t ink" data-role="label" data-id="ep2" data-in="ep2" text-anchor="middle"><tspan x="360" y="571.5">E'</tspan><tspan x="360" y="591">ε</tspan></text>
+<text class="t ink" data-role="label" data-id="f2" data-in="f2" text-anchor="middle"><tspan x="504" y="283.5">F</tspan><tspan x="504" y="303">id</tspan></text>
+<text class="t ink" data-role="label" data-id="tp2" data-in="tp2" text-anchor="middle"><tspan x="504" y="427.5">T'</tspan><tspan x="504" y="447">*</tspan></text>
+<text class="t ink" data-role="label" data-id="f3" data-in="f3" text-anchor="middle"><tspan x="648" y="379.5">F</tspan><tspan x="648" y="399">id</tspan></text>
+<text class="t ink" data-role="label" data-id="tp3" data-in="tp3" text-anchor="middle"><tspan x="648" y="475.5">T'</tspan><tspan x="648" y="495">ε</tspan></text>
+</svg>

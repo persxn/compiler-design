@@ -27,13 +27,14 @@ kind: system
 2.9 Question bank | practice | level: 3
 
 ### 3 Grammars and top-down parsing
-3.1 Grammars, derivations and parse trees | teaches: cfg, derivation, parse-tree | needs: token
-3.2 Ambiguity, and how to get rid of it | teaches: ambiguity, precedence-grammar
-3.3 Left recursion and left factoring | teaches: left-recursion, left-factoring
+3.1 Grammars, derivations and parse trees | teaches: cfg, derivation, sentential-form, parse-tree, syntax-tree-vs-parse-tree | needs: token, get-next-token | fig
+3.2 Ambiguity, and how to get rid of it | teaches: ambiguity, precedence-grammar, inherent-ambiguity | fig
+3.3 Left recursion and left factoring | teaches: left-recursion, general-left-recursion, left-factoring
 3.4 FIRST and FOLLOW | teaches: first-set, follow-set
-3.5 Building the LL(1) table | teaches: ll1-table, ll1-test
-3.6 Recursive descent and the predictive parsing loop | short | teaches: recursive-descent, predictive-trace
+3.5 Building the LL(1) table | teaches: ll1-table, ll1-test, ll-k
+3.6 Recursive descent and the predictive parsing loop | teaches: recursive-descent, predictive-model, predictive-trace, ll-error-recovery | fig
 3.7 Practice: an LL(1) parser on paper | practice | level: 3
+3.8 Question bank | practice | level: 3
 
 ### 4 Bottom-up parsing: the LR family
 4.1 Shift, reduce and handles | teaches: shift-reduce, handle | needs: derivation, parse-tree

@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 226" width="512" height="226" role="img" aria-labelledby="else-inner-t else-inner-d" data-kind="fsm" data-count="11">
+<title id="else-inner-t">(1) else joins the inner if (C&#x27;s choice)</title>
+<desc id="else-inner-d">State diagram, top to bottom. s holds S. i1 holds if. c1 holds E1. t1 holds then. s2 holds S. i2 holds if. c2 holds E2. t2 holds then. a holds S1. el holds else. b holds S2. s goes to i1. s goes to c1. s goes to t1. s goes to s2. s2 goes to i2. s2 goes to c2. s2 goes to t2. s2 goes to a. s2 goes to el. s2 goes to b. el is highlighted.</desc>
+<style>.bg{fill:#E6ECF0}.sh{fill:#000000}.box{fill:#FFFFFF;stroke:#000000;stroke-width:2.5}.hot{fill:#FFE600;stroke:#000000;stroke-width:4.5}.mut{fill:#CDD5DC;stroke:#000000;stroke-width:2.5;stroke-dasharray:6 4}.band{fill:#F6F8FA;stroke:#000000;stroke-width:2.5}.note{fill:#FFFFFF;stroke:#000000;stroke-width:1.5}.deco{stroke:#000000;fill:none;stroke-width:2}.ek{stroke:#000000;fill:none;stroke-width:2}.er{stroke:#D92B2B;fill:none;stroke-width:3}.eb{stroke:#1F4BFF;fill:none;stroke-dasharray:7 5;stroke-width:2}.ep{stroke:#1F4BFF;fill:none;stroke-dasharray:7 5;stroke-width:2}.hk{fill:#000000}.hr{fill:#D92B2B}.hb{fill:#1F4BFF}.hp{stroke:#1F4BFF;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:2.5}.dot{fill:#1F4BFF}.tick{fill:#000000}.life{stroke:#3B4651;fill:none;stroke-dasharray:4 5;stroke-width:1.5}.plate{fill:#E6ECF0}.plateb{fill:#F6F8FA}.ink{fill:#000000}.soft{fill:#3B4651}.hink{fill:#000000}.t{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:15px;font-weight:600}.s{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:13px;font-weight:600}.tt{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:17px;font-weight:700}.m{font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace}@media (prefers-color-scheme:dark){svg:not([data-theme="light"]) .bg{fill:#08090B}svg:not([data-theme="light"]) .sh{fill:#000000}svg:not([data-theme="light"]) .box{fill:#121417;stroke:#E8E5DE}svg:not([data-theme="light"]) .hot{fill:#F2D13A;stroke:#E8E5DE}svg:not([data-theme="light"]) .mut{fill:#0E1013;stroke:#E8E5DE}svg:not([data-theme="light"]) .band{fill:#1D2025;stroke:#E8E5DE}svg:not([data-theme="light"]) .note{fill:#121417;stroke:#E8E5DE}svg:not([data-theme="light"]) .deco{stroke:#E8E5DE}svg:not([data-theme="light"]) .ek{stroke:#E8E5DE}svg:not([data-theme="light"]) .er{stroke:#FF7B72}svg:not([data-theme="light"]) .eb{stroke:#8EA6FF}svg:not([data-theme="light"]) .ep{stroke:#8EA6FF}svg:not([data-theme="light"]) .hk{fill:#E8E5DE}svg:not([data-theme="light"]) .hr{fill:#FF7B72}svg:not([data-theme="light"]) .hb{fill:#8EA6FF}svg:not([data-theme="light"]) .hp{stroke:#8EA6FF}svg:not([data-theme="light"]) .dot{fill:#8EA6FF}svg:not([data-theme="light"]) .tick{fill:#E8E5DE}svg:not([data-theme="light"]) .life{stroke:#A7AEB7}svg:not([data-theme="light"]) .plate{fill:#08090B}svg:not([data-theme="light"]) .plateb{fill:#1D2025}svg:not([data-theme="light"]) .ink{fill:#E8E5DE}svg:not([data-theme="light"]) .soft{fill:#A7AEB7}svg:not([data-theme="light"]) .hink{fill:#000000}}svg[data-theme="dark"] .bg{fill:#08090B}svg[data-theme="dark"] .sh{fill:#000000}svg[data-theme="dark"] .box{fill:#121417;stroke:#E8E5DE}svg[data-theme="dark"] .hot{fill:#F2D13A;stroke:#E8E5DE}svg[data-theme="dark"] .mut{fill:#0E1013;stroke:#E8E5DE}svg[data-theme="dark"] .band{fill:#1D2025;stroke:#E8E5DE}svg[data-theme="dark"] .note{fill:#121417;stroke:#E8E5DE}svg[data-theme="dark"] .deco{stroke:#E8E5DE}svg[data-theme="dark"] .ek{stroke:#E8E5DE}svg[data-theme="dark"] .er{stroke:#FF7B72}svg[data-theme="dark"] .eb{stroke:#8EA6FF}svg[data-theme="dark"] .ep{stroke:#8EA6FF}svg[data-theme="dark"] .hk{fill:#E8E5DE}svg[data-theme="dark"] .hr{fill:#FF7B72}svg[data-theme="dark"] .hb{fill:#8EA6FF}svg[data-theme="dark"] .hp{stroke:#8EA6FF}svg[data-theme="dark"] .dot{fill:#8EA6FF}svg[data-theme="dark"] .tick{fill:#E8E5DE}svg[data-theme="dark"] .life{stroke:#A7AEB7}svg[data-theme="dark"] .plate{fill:#08090B}svg[data-theme="dark"] .plateb{fill:#1D2025}svg[data-theme="dark"] .ink{fill:#E8E5DE}svg[data-theme="dark"] .soft{fill:#A7AEB7}svg[data-theme="dark"] .hink{fill:#000000}</style>
+<rect class="bg" x="0" y="0" width="512" height="226" rx="6"/>
+<text class="ink tt" x="12" y="24">(1) else joins the inner if (C&#x27;s choice)</text>
+<g id="graph0" class="graph" transform="translate(8 38) translate(4 176)">
+<g id="node1" class="node">
+<polygon class="box" points="172,-172 118,-172 118,-136 172,-136 172,-172"/>
+<text class="ink m" text-anchor="start" x="127" y="-150.6">S</text>
+</g>
+<g id="node2" class="node">
+<polygon class="box" points="54,-104 0,-104 0,-68 54,-68 54,-104"/>
+<text class="ink m" text-anchor="start" x="9" y="-82.6">if</text>
+</g>
+<g id="edge1" class="edge">
+<path class="ek" d="M117.93,-137.86C101.26,-128.53 79.72,-116.49 61.79,-106.46"/>
+<polygon class="hk" points="62.7,-103.76 54.35,-102.3 59.97,-108.65 62.7,-103.76"/>
+</g>
+<g id="node3" class="node">
+<polygon class="box" points="133,-104 79,-104 79,-68 133,-68 133,-104"/>
+<text class="ink m" text-anchor="start" x="88" y="-82.6">E1</text>
+</g>
+<g id="edge2" class="edge">
+<path class="ek" d="M134.75,-135.66C130.4,-128.29 125.24,-119.57 120.51,-111.55"/>
+<polygon class="hk" points="122.79,-109.92 116.31,-104.45 117.97,-112.77 122.79,-109.92"/>
+</g>
+<g id="node4" class="node">
+<polygon class="box" points="212,-104 158,-104 158,-68 212,-68 212,-104"/>
+<text class="ink m" text-anchor="start" x="167" y="-82.6">then</text>
+</g>
+<g id="edge3" class="edge">
+<path class="ek" d="M155.51,-135.66C159.98,-128.29 165.26,-119.57 170.12,-111.55"/>
+<polygon class="hk" points="172.67,-112.75 174.42,-104.45 167.88,-109.84 172.67,-112.75"/>
+</g>
+<g id="node5" class="node">
+<polygon class="box" points="291,-104 237,-104 237,-68 291,-68 291,-104"/>
+<text class="ink m" text-anchor="start" x="246" y="-82.6">S</text>
+</g>
+<g id="edge4" class="edge">
+<path class="ek" d="M172,-138.02C189.07,-128.56 211.3,-116.23 229.62,-106.07"/>
+<polygon class="hk" points="231.05,-108.47 236.69,-102.15 228.34,-103.58 231.05,-108.47"/>
+</g>
+<g id="node6" class="node">
+<polygon class="box" points="93,-36 39,-36 39,0 93,0 93,-36"/>
+<text class="ink m" text-anchor="start" x="48" y="-14.6">if</text>
+</g>
+<g id="edge5" class="edge">
+<path class="ek" d="M236.93,-72.59C232.97,-70.95 228.9,-69.37 225,-68 173.31,-49.9 157.77,-53.87 106,-36 104.32,-35.42 102.61,-34.8 100.89,-34.16"/>
+<polygon class="hk" points="101.82,-31.52 93.35,-31.22 99.78,-36.73 101.82,-31.52"/>
+</g>
+<g id="node7" class="node">
+<polygon class="box" points="172,-36 118,-36 118,0 172,0 172,-36"/>
+<text class="ink m" text-anchor="start" x="127" y="-14.6">E2</text>
+</g>
+<g id="edge6" class="edge">
+<path class="ek" d="M237,-70.02C219.93,-60.56 197.7,-48.23 179.38,-38.07"/>
+<polygon class="hk" points="180.66,-35.58 172.31,-34.15 177.95,-40.47 180.66,-35.58"/>
+</g>
+<g id="node8" class="node">
+<polygon class="box" points="251,-36 197,-36 197,0 251,0 251,-36"/>
+<text class="ink m" text-anchor="start" x="206" y="-14.6">then</text>
+</g>
+<g id="edge7" class="edge">
+<path class="ek" d="M253.49,-67.66C249.02,-60.29 243.74,-51.57 238.88,-43.55"/>
+<polygon class="hk" points="241.12,-41.84 234.58,-36.45 236.33,-44.75 241.12,-41.84"/>
+</g>
+<g id="node9" class="node">
+<polygon class="box" points="330,-36 276,-36 276,0 330,0 330,-36"/>
+<text class="ink m" text-anchor="start" x="285" y="-14.6">S1</text>
+</g>
+<g id="edge8" class="edge">
+<path class="ek" d="M274.25,-67.66C278.6,-60.29 283.76,-51.57 288.49,-43.55"/>
+<polygon class="hk" points="291.03,-44.77 292.69,-36.45 286.21,-41.92 291.03,-44.77"/>
+</g>
+<g id="node10" class="node">
+<polygon class="hot" points="409,-36 355,-36 355,0 409,0 409,-36"/>
+<text class="ink m" text-anchor="start" x="364" y="-14.6">else</text>
+</g>
+<g id="edge9" class="edge">
+<path class="ek" d="M291.07,-69.86C307.74,-60.53 329.28,-48.49 347.21,-38.46"/>
+<polygon class="hk" points="349.03,-40.65 354.65,-34.3 346.3,-35.76 349.03,-40.65"/>
+</g>
+<g id="node11" class="node">
+<polygon class="box" points="488,-36 434,-36 434,0 488,0 488,-36"/>
+<text class="ink m" text-anchor="start" x="443" y="-14.6">S2</text>
+</g>
+<g id="edge10" class="edge">
+<path class="ek" d="M291.14,-77.57C322.86,-68.66 376.77,-52.81 422,-36 423.45,-35.46 424.93,-34.89 426.42,-34.31"/>
+<polygon class="hk" points="427.52,-36.88 433.88,-31.28 425.42,-31.7 427.52,-36.88"/>
+</g>
+</g>
+</svg>
