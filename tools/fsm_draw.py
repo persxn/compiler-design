@@ -15,6 +15,8 @@ In a chapter, write the description as a comment; the image line under it is wri
     <!-- fsm: id=dfa-abb
     title: Minimal DFA for (a|b)*abb
     dir: LR                 LR (default) or TB
+    kind: state             state (default) or tree: only changes the alt text's first words
+    ordering: out           keep each node's children in the order its edges are written (trees)
     shape: circle           circle (default) or box (for LR item sets; labels in monospace)
     start: A
     accept: E               space-separated; drawn as double circles (box: double border)
@@ -42,7 +44,7 @@ EDGE = re.compile(r"^(\S+)\s*(->|=>|\.\.>)\s*(\S+)\s*(?::\s*(.*))?$")
 
 def parse(spec):
     d = {"title": "", "dir": "LR", "shape": "circle", "start": None, "accept": [], "hot": [],
-         "shade": [], "labels": {}, "nodes": [], "edges": []}
+         "shade": [], "labels": {}, "nodes": [], "edges": [], "ordering": "", "kind": "state"}
 
     def add(n):
         if n not in d["nodes"]:
@@ -64,7 +66,7 @@ def parse(spec):
             n = key[5:].strip()
             add(n)
             d["labels"][n] = val
-        elif key in ("title", "dir", "shape"):
+        elif key in ("title", "dir", "shape", "ordering", "kind"):
             d[key] = val
         elif key == "start":
             d["start"] = val; add(val)
@@ -83,7 +85,7 @@ def q(s):
 
 def dot_source(d):
     box = d["shape"] == "box"
-    out = ["digraph G {", f"rankdir={d['dir']}; nodesep=0.35; ranksep=0.45; bgcolor=white;",
+    out = ["digraph G {", f"rankdir={d['dir']}; nodesep=0.35; ranksep=0.45; bgcolor=white;" + (f" ordering={d['ordering']};" if d["ordering"] else ""),
            'node [fontname="DejaVu Sans Mono" fontsize=13 margin="0.12,0.06"];' if box else
            'node [fontname="DejaVu Sans Bold" fontsize=14];',
            'edge [fontname="DejaVu Sans Bold" fontsize=13 arrowsize=0.8];']
@@ -108,7 +110,7 @@ def dot_source(d):
 def describe(d):
     """Alt text: what a screen reader user needs to rebuild the diagram."""
     lab = lambda n: d["labels"].get(n, n).replace("\\n", "; ")
-    parts = ["State diagram, " + ("left to right." if d["dir"] == "LR" else "top to bottom.")]
+    parts = [("Tree, " if d["kind"] == "tree" else "State diagram, ") + ("left to right." if d["dir"] == "LR" else "top to bottom.")]
     if d["start"]:
         parts.append(f"Start state {lab(d['start'])}.")
     if d["accept"]:

@@ -37,14 +37,15 @@ kind: system
 3.8 Question bank | practice | level: 3
 
 ### 4 Bottom-up parsing: the LR family
-4.1 Shift, reduce and handles | teaches: shift-reduce, handle | needs: derivation, parse-tree
-4.2 LR(0) items and the canonical automaton | teaches: lr0-item, closure-goto
-4.3 LR(0) and SLR(1) tables | teaches: lr0-table, slr-table, sr-conflict | needs: follow-set
+4.1 Shift, reduce and handles | teaches: shift-reduce, handle | needs: derivation, parse-tree, sentential-form
+4.2 LR(0) items and the canonical automaton | teaches: lr0-item, closure-goto | needs: subset-construction
+4.3 LR(0) and SLR(1) tables | teaches: lr-driver, lr0-table, slr-table, sr-conflict | needs: follow-set | fig
 4.4 Canonical LR(1) | teaches: lr1-item, clr-table | needs: first-set
-4.5 LALR(1): merging look-alike states | teaches: lalr, merge-conflict
-4.6 The power ladder | short | teaches: parser-hierarchy
-4.7 Operator precedence and YACC's tie-breaking | short | teaches: operator-precedence, yacc-resolution
+4.5 LALR(1): merging look-alike states | teaches: lalr, merge-conflict, lalr-propagation
+4.6 The power ladder | teaches: parser-hierarchy | fig
+4.7 Operator precedence, YACC and error recovery | teaches: operator-precedence, precedence-function, yacc-structure, yacc-resolution, lr-error-recovery | needs: ll-error-recovery | fig
 4.8 Practice: the full LR workout | practice | level: 3
+4.9 Question bank | practice | level: 3
 
 ### 5 Syntax-directed translation
 5.1 Attributes: a backpack for every grammar symbol | teaches: sdd, synthesized-attribute, inherited-attribute | needs: parse-tree

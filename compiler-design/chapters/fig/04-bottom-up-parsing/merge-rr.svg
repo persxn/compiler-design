@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 503 235" width="503" height="235" role="img" aria-labelledby="merge-rr-t merge-rr-d" data-kind="fsm" data-count="5">
+<title id="merge-rr-t">Example 4.58: two clean twins, one merged clash</title>
+<desc id="merge-rr-d">State diagram, left to right. J2 holds after a; [S → a·A d, $]; [S → a·B e, $]; [A → ·c, d]; [B → ·c, e]. J6 holds after a c; [A → c·, d]; [B → c·, e]. J3 holds after b; [S → b·B d, $]; [S → b·A e, $]; [A → ·c, e]; [B → ·c, d]. J9 holds after b c; [A → c·, e]; [B → c·, d]. M holds merged (LALR); [A → c·, d/e]; [B → c·, d/e]. J2 goes to J6 on c. J3 goes to J9 on c. J6 goes to M on merge. J9 goes to M on merge. M is highlighted.</desc>
+<style>.bg{fill:#E6ECF0}.sh{fill:#000000}.box{fill:#FFFFFF;stroke:#000000;stroke-width:2.5}.hot{fill:#FFE600;stroke:#000000;stroke-width:4.5}.mut{fill:#CDD5DC;stroke:#000000;stroke-width:2.5;stroke-dasharray:6 4}.band{fill:#F6F8FA;stroke:#000000;stroke-width:2.5}.note{fill:#FFFFFF;stroke:#000000;stroke-width:1.5}.deco{stroke:#000000;fill:none;stroke-width:2}.ek{stroke:#000000;fill:none;stroke-width:2}.er{stroke:#D92B2B;fill:none;stroke-width:3}.eb{stroke:#1F4BFF;fill:none;stroke-dasharray:7 5;stroke-width:2}.ep{stroke:#1F4BFF;fill:none;stroke-dasharray:7 5;stroke-width:2}.hk{fill:#000000}.hr{fill:#D92B2B}.hb{fill:#1F4BFF}.hp{stroke:#1F4BFF;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:2.5}.dot{fill:#1F4BFF}.tick{fill:#000000}.life{stroke:#3B4651;fill:none;stroke-dasharray:4 5;stroke-width:1.5}.plate{fill:#E6ECF0}.plateb{fill:#F6F8FA}.ink{fill:#000000}.soft{fill:#3B4651}.hink{fill:#000000}.t{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:15px;font-weight:600}.s{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:13px;font-weight:600}.tt{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:17px;font-weight:700}.m{font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace}@media (prefers-color-scheme:dark){svg:not([data-theme="light"]) .bg{fill:#08090B}svg:not([data-theme="light"]) .sh{fill:#000000}svg:not([data-theme="light"]) .box{fill:#121417;stroke:#E8E5DE}svg:not([data-theme="light"]) .hot{fill:#F2D13A;stroke:#E8E5DE}svg:not([data-theme="light"]) .mut{fill:#0E1013;stroke:#E8E5DE}svg:not([data-theme="light"]) .band{fill:#1D2025;stroke:#E8E5DE}svg:not([data-theme="light"]) .note{fill:#121417;stroke:#E8E5DE}svg:not([data-theme="light"]) .deco{stroke:#E8E5DE}svg:not([data-theme="light"]) .ek{stroke:#E8E5DE}svg:not([data-theme="light"]) .er{stroke:#FF7B72}svg:not([data-theme="light"]) .eb{stroke:#8EA6FF}svg:not([data-theme="light"]) .ep{stroke:#8EA6FF}svg:not([data-theme="light"]) .hk{fill:#E8E5DE}svg:not([data-theme="light"]) .hr{fill:#FF7B72}svg:not([data-theme="light"]) .hb{fill:#8EA6FF}svg:not([data-theme="light"]) .hp{stroke:#8EA6FF}svg:not([data-theme="light"]) .dot{fill:#8EA6FF}svg:not([data-theme="light"]) .tick{fill:#E8E5DE}svg:not([data-theme="light"]) .life{stroke:#A7AEB7}svg:not([data-theme="light"]) .plate{fill:#08090B}svg:not([data-theme="light"]) .plateb{fill:#1D2025}svg:not([data-theme="light"]) .ink{fill:#E8E5DE}svg:not([data-theme="light"]) .soft{fill:#A7AEB7}svg:not([data-theme="light"]) .hink{fill:#000000}}svg[data-theme="dark"] .bg{fill:#08090B}svg[data-theme="dark"] .sh{fill:#000000}svg[data-theme="dark"] .box{fill:#121417;stroke:#E8E5DE}svg[data-theme="dark"] .hot{fill:#F2D13A;stroke:#E8E5DE}svg[data-theme="dark"] .mut{fill:#0E1013;stroke:#E8E5DE}svg[data-theme="dark"] .band{fill:#1D2025;stroke:#E8E5DE}svg[data-theme="dark"] .note{fill:#121417;stroke:#E8E5DE}svg[data-theme="dark"] .deco{stroke:#E8E5DE}svg[data-theme="dark"] .ek{stroke:#E8E5DE}svg[data-theme="dark"] .er{stroke:#FF7B72}svg[data-theme="dark"] .eb{stroke:#8EA6FF}svg[data-theme="dark"] .ep{stroke:#8EA6FF}svg[data-theme="dark"] .hk{fill:#E8E5DE}svg[data-theme="dark"] .hr{fill:#FF7B72}svg[data-theme="dark"] .hb{fill:#8EA6FF}svg[data-theme="dark"] .hp{stroke:#8EA6FF}svg[data-theme="dark"] .dot{fill:#8EA6FF}svg[data-theme="dark"] .tick{fill:#E8E5DE}svg[data-theme="dark"] .life{stroke:#A7AEB7}svg[data-theme="dark"] .plate{fill:#08090B}svg[data-theme="dark"] .plateb{fill:#1D2025}svg[data-theme="dark"] .ink{fill:#E8E5DE}svg[data-theme="dark"] .soft{fill:#A7AEB7}svg[data-theme="dark"] .hink{fill:#000000}</style>
+<rect class="bg" x="0" y="0" width="503" height="235" rx="6"/>
+<text class="ink tt" x="12" y="24">Example 4.58: two clean twins, one merged clash</text>
+<g id="graph0" class="graph" transform="translate(8 38) translate(4 185)">
+<g id="node1" class="node">
+<polygon class="box" points="124,-181 0,-181 0,-103 124,-103 124,-181"/>
+<text class="ink m" text-anchor="start" x="9" y="-166.6">after a</text>
+<text class="ink m" text-anchor="start" x="9" y="-152.6">[S → a·A d, $]</text>
+<text class="ink m" text-anchor="start" x="9" y="-138.6">[S → a·B e, $]</text>
+<text class="ink m" text-anchor="start" x="9" y="-124.6">[A → ·c, d]</text>
+<text class="ink m" text-anchor="start" x="9" y="-110.6">[B → ·c, e]</text>
+</g>
+<g id="node2" class="node">
+<polygon class="box" points="274,-160 173,-160 173,-110 274,-110 274,-160"/>
+<text class="ink m" text-anchor="start" x="182" y="-145.6">after a c</text>
+<text class="ink m" text-anchor="start" x="182" y="-131.6">[A → c·, d]</text>
+<text class="ink m" text-anchor="start" x="182" y="-117.6">[B → c·, e]</text>
+</g>
+<g id="edge1" class="edge">
+<path class="ek" d="M124.21,-139.31C137.52,-138.73 151.57,-138.11 164.74,-137.53"/>
+<polygon class="hk" points="164.95,-140.33 172.82,-137.18 164.7,-134.73 164.95,-140.33"/>
+<text class="ink s m" text-anchor="middle" x="148.5" y="-141.6"> c </text>
+</g>
+<g id="node5" class="node">
+<polygon class="hot" points="479,-108 363,-108 363,-58 479,-58 479,-108"/>
+<text class="ink m" text-anchor="start" x="372" y="-93.6">merged (LALR)</text>
+<text class="ink m" text-anchor="start" x="372" y="-79.6">[A → c·, d/e]</text>
+<text class="ink m" text-anchor="start" x="372" y="-65.6">[B → c·, d/e]</text>
+</g>
+<g id="edge3" class="edge">
+<path class="eb" d="M274.09,-121.81C298.59,-115.29 328.47,-107.35 354.8,-100.34"/>
+<polygon class="hb" points="355.83,-102.96 362.85,-98.2 354.4,-97.55 355.83,-102.96"/>
+<text class="ink s m" text-anchor="middle" x="318.5" y="-119.6"> merge </text>
+</g>
+<g id="node3" class="node">
+<polygon class="box" points="124,-78 0,-78 0,0 124,0 124,-78"/>
+<text class="ink m" text-anchor="start" x="9" y="-63.6">after b</text>
+<text class="ink m" text-anchor="start" x="9" y="-49.6">[S → b·B d, $]</text>
+<text class="ink m" text-anchor="start" x="9" y="-35.6">[S → b·A e, $]</text>
+<text class="ink m" text-anchor="start" x="9" y="-21.6">[A → ·c, e]</text>
+<text class="ink m" text-anchor="start" x="9" y="-7.6">[B → ·c, d]</text>
+</g>
+<g id="node4" class="node">
+<polygon class="box" points="274,-71 173,-71 173,-21 274,-21 274,-71"/>
+<text class="ink m" text-anchor="start" x="182" y="-56.6">after b c</text>
+<text class="ink m" text-anchor="start" x="182" y="-42.6">[A → c·, e]</text>
+<text class="ink m" text-anchor="start" x="182" y="-28.6">[B → c·, d]</text>
+</g>
+<g id="edge2" class="edge">
+<path class="ek" d="M124.21,-41.69C137.52,-42.27 151.57,-42.89 164.74,-43.47"/>
+<polygon class="hk" points="164.7,-46.27 172.82,-43.82 164.95,-40.67 164.7,-46.27"/>
+<text class="ink s m" text-anchor="middle" x="148.5" y="-45.6"> c </text>
+</g>
+<g id="edge4" class="edge">
+<path class="eb" d="M274.02,-54.6C296.35,-58.56 323.02,-63.38 347,-68 349.54,-68.49 352.13,-68.99 354.75,-69.51"/>
+<polygon class="hb" points="354.25,-72.26 362.64,-71.07 355.34,-66.77 354.25,-72.26"/>
+<text class="ink s m" text-anchor="middle" x="318.5" y="-71.6"> merge </text>
+</g>
+</g>
+</svg>

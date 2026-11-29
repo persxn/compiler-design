@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 725 410" width="725" height="410" role="img" aria-labelledby="cc-lr1-t cc-lr1-d" data-kind="fsm" data-count="10">
+<title id="cc-lr1-t">Canonical LR(1) automaton of S → C C, C → c C | d</title>
+<desc id="cc-lr1-d">State diagram, left to right. Start state I0; [S&#x27; → ·S, $]; [S → ·C C, $]; [C → ·c C, c/d]; [C → ·d, c/d]. Accepting: I1; [S&#x27; → S·, $]. I0 holds I0; [S&#x27; → ·S, $]; [S → ·C C, $]; [C → ·c C, c/d]; [C → ·d, c/d]. I1 holds I1; [S&#x27; → S·, $]. I2 holds I2; [S → C·C, $]; [C → ·c C, $]; [C → ·d, $]. I3 holds I3; [C → c·C, c/d]; [C → ·c C, c/d]; [C → ·d, c/d]. I4 holds I4; [C → d·, c/d]. I5 holds I5; [S → C C·, $]. I6 holds I6; [C → c·C, $]; [C → ·c C, $]; [C → ·d, $]. I7 holds I7; [C → d·, $]. I8 holds I8; [C → c C·, c/d]. I9 holds I9; [C → c C·, $]. I0 goes to I1 on S. I0 goes to I2 on C. I0 goes to I3 on c. I0 goes to I4 on d. I2 goes to I5 on C. I2 goes to I6 on c. I2 goes to I7 on d. I3 goes to I8 on C. I3 goes to itself on c. I3 goes to I4 on d. I6 goes to I9 on C. I6 goes to itself on c. I6 goes to I7 on d. I3 I6 are highlighted.</desc>
+<style>.bg{fill:#E6ECF0}.sh{fill:#000000}.box{fill:#FFFFFF;stroke:#000000;stroke-width:2.5}.hot{fill:#FFE600;stroke:#000000;stroke-width:4.5}.mut{fill:#CDD5DC;stroke:#000000;stroke-width:2.5;stroke-dasharray:6 4}.band{fill:#F6F8FA;stroke:#000000;stroke-width:2.5}.note{fill:#FFFFFF;stroke:#000000;stroke-width:1.5}.deco{stroke:#000000;fill:none;stroke-width:2}.ek{stroke:#000000;fill:none;stroke-width:2}.er{stroke:#D92B2B;fill:none;stroke-width:3}.eb{stroke:#1F4BFF;fill:none;stroke-dasharray:7 5;stroke-width:2}.ep{stroke:#1F4BFF;fill:none;stroke-dasharray:7 5;stroke-width:2}.hk{fill:#000000}.hr{fill:#D92B2B}.hb{fill:#1F4BFF}.hp{stroke:#1F4BFF;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:2.5}.dot{fill:#1F4BFF}.tick{fill:#000000}.life{stroke:#3B4651;fill:none;stroke-dasharray:4 5;stroke-width:1.5}.plate{fill:#E6ECF0}.plateb{fill:#F6F8FA}.ink{fill:#000000}.soft{fill:#3B4651}.hink{fill:#000000}.t{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:15px;font-weight:600}.s{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:13px;font-weight:600}.tt{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:17px;font-weight:700}.m{font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace}@media (prefers-color-scheme:dark){svg:not([data-theme="light"]) .bg{fill:#08090B}svg:not([data-theme="light"]) .sh{fill:#000000}svg:not([data-theme="light"]) .box{fill:#121417;stroke:#E8E5DE}svg:not([data-theme="light"]) .hot{fill:#F2D13A;stroke:#E8E5DE}svg:not([data-theme="light"]) .mut{fill:#0E1013;stroke:#E8E5DE}svg:not([data-theme="light"]) .band{fill:#1D2025;stroke:#E8E5DE}svg:not([data-theme="light"]) .note{fill:#121417;stroke:#E8E5DE}svg:not([data-theme="light"]) .deco{stroke:#E8E5DE}svg:not([data-theme="light"]) .ek{stroke:#E8E5DE}svg:not([data-theme="light"]) .er{stroke:#FF7B72}svg:not([data-theme="light"]) .eb{stroke:#8EA6FF}svg:not([data-theme="light"]) .ep{stroke:#8EA6FF}svg:not([data-theme="light"]) .hk{fill:#E8E5DE}svg:not([data-theme="light"]) .hr{fill:#FF7B72}svg:not([data-theme="light"]) .hb{fill:#8EA6FF}svg:not([data-theme="light"]) .hp{stroke:#8EA6FF}svg:not([data-theme="light"]) .dot{fill:#8EA6FF}svg:not([data-theme="light"]) .tick{fill:#E8E5DE}svg:not([data-theme="light"]) .life{stroke:#A7AEB7}svg:not([data-theme="light"]) .plate{fill:#08090B}svg:not([data-theme="light"]) .plateb{fill:#1D2025}svg:not([data-theme="light"]) .ink{fill:#E8E5DE}svg:not([data-theme="light"]) .soft{fill:#A7AEB7}svg:not([data-theme="light"]) .hink{fill:#000000}}svg[data-theme="dark"] .bg{fill:#08090B}svg[data-theme="dark"] .sh{fill:#000000}svg[data-theme="dark"] .box{fill:#121417;stroke:#E8E5DE}svg[data-theme="dark"] .hot{fill:#F2D13A;stroke:#E8E5DE}svg[data-theme="dark"] .mut{fill:#0E1013;stroke:#E8E5DE}svg[data-theme="dark"] .band{fill:#1D2025;stroke:#E8E5DE}svg[data-theme="dark"] .note{fill:#121417;stroke:#E8E5DE}svg[data-theme="dark"] .deco{stroke:#E8E5DE}svg[data-theme="dark"] .ek{stroke:#E8E5DE}svg[data-theme="dark"] .er{stroke:#FF7B72}svg[data-theme="dark"] .eb{stroke:#8EA6FF}svg[data-theme="dark"] .ep{stroke:#8EA6FF}svg[data-theme="dark"] .hk{fill:#E8E5DE}svg[data-theme="dark"] .hr{fill:#FF7B72}svg[data-theme="dark"] .hb{fill:#8EA6FF}svg[data-theme="dark"] .hp{stroke:#8EA6FF}svg[data-theme="dark"] .dot{fill:#8EA6FF}svg[data-theme="dark"] .tick{fill:#E8E5DE}svg[data-theme="dark"] .life{stroke:#A7AEB7}svg[data-theme="dark"] .plate{fill:#08090B}svg[data-theme="dark"] .plateb{fill:#1D2025}svg[data-theme="dark"] .ink{fill:#E8E5DE}svg[data-theme="dark"] .soft{fill:#A7AEB7}svg[data-theme="dark"] .hink{fill:#000000}</style>
+<rect class="bg" x="0" y="0" width="725" height="410" rx="6"/>
+<text class="ink tt" x="12" y="24">Canonical LR(1) automaton of S → C C, C → c C | d</text>
+<g id="graph0" class="graph" transform="translate(8 38) translate(4 360)">
+<g id="node1" class="node">
+<polygon class="box" points="169.76,-165 38.76,-165 38.76,-87 169.76,-87 169.76,-165"/>
+<text class="ink m" text-anchor="start" x="47.76" y="-150.6">I0</text>
+<text class="ink m" text-anchor="start" x="47.76" y="-136.6">[S&#39; → ·S, $]</text>
+<text class="ink m" text-anchor="start" x="47.76" y="-122.6">[S → ·C C, $]</text>
+<text class="ink m" text-anchor="start" x="47.76" y="-108.6">[C → ·c C, c/d]</text>
+<text class="ink m" text-anchor="start" x="47.76" y="-94.6">[C → ·d, c/d]</text>
+</g>
+<g id="node2" class="node">
+<polygon class="box" points="340.76,-302 231.76,-302 231.76,-266 340.76,-266 340.76,-302"/>
+<polygon style="fill:none;stroke-width:2" class="box" points="344.76,-306 227.76,-306 227.76,-262 344.76,-262 344.76,-306"/>
+<text class="ink m" text-anchor="start" x="240.76" y="-287.6">I1</text>
+<text class="ink m" text-anchor="start" x="240.76" y="-273.6">[S&#39; → S·, $]</text>
+</g>
+<g id="edge2" class="edge">
+<path class="ek" d="M135.7,-165.03C157.47,-191.23 188.51,-225.33 220.76,-250 224.22,-252.64 227.91,-255.19 231.71,-257.62"/>
+<polygon class="hk" points="230.35,-260.07 238.64,-261.86 233.27,-255.29 230.35,-260.07"/>
+<text class="ink s m" text-anchor="middle" x="195.26" y="-239.6"> S </text>
+</g>
+<g id="node3" class="node">
+<polygon class="box" points="344.26,-237 228.26,-237 228.26,-173 344.26,-173 344.26,-237"/>
+<text class="ink m" text-anchor="start" x="237.26" y="-222.6">I2</text>
+<text class="ink m" text-anchor="start" x="237.26" y="-208.6">[S → C·C, $]</text>
+<text class="ink m" text-anchor="start" x="237.26" y="-194.6">[C → ·c C, $]</text>
+<text class="ink m" text-anchor="start" x="237.26" y="-180.6">[C → ·d, $]</text>
+</g>
+<g id="edge3" class="edge">
+<path class="ek" d="M169.99,-154.41C186.51,-161.66 204.26,-169.45 220.77,-176.7"/>
+<polygon class="hk" points="219.81,-179.33 228.26,-179.98 222.06,-174.2 219.81,-179.33"/>
+<text class="ink s m" text-anchor="middle" x="195.26" y="-171.6"> C </text>
+</g>
+<g id="node4" class="node">
+<polygon class="hot" points="351.76,-116 220.76,-116 220.76,-52 351.76,-52 351.76,-116"/>
+<text class="ink m" text-anchor="start" x="229.76" y="-101.6">I3</text>
+<text class="ink m" text-anchor="start" x="229.76" y="-87.6">[C → c·C, c/d]</text>
+<text class="ink m" text-anchor="start" x="229.76" y="-73.6">[C → ·c C, c/d]</text>
+<text class="ink m" text-anchor="start" x="229.76" y="-59.6">[C → ·d, c/d]</text>
+</g>
+<g id="edge4" class="edge">
+<path class="ek" d="M169.99,-110.9C183.72,-107.69 198.31,-104.29 212.33,-101.02"/>
+<polygon class="hk" points="213.35,-103.66 220.5,-99.11 212.07,-98.2 213.35,-103.66"/>
+<text class="ink s m" text-anchor="middle" x="195.26" y="-110.6"> c </text>
+</g>
+<g id="node5" class="node">
+<polygon class="box" points="526.26,-36 410.26,-36 410.26,0 526.26,0 526.26,-36"/>
+<text class="ink m" text-anchor="start" x="419.26" y="-21.6">I4</text>
+<text class="ink m" text-anchor="start" x="419.26" y="-7.6">[C → d·, c/d]</text>
+</g>
+<g id="edge5" class="edge">
+<path class="ek" d="M137.26,-86.9C158.34,-64.28 188.02,-37.83 220.76,-25 278.93,-2.2 350.89,-3.12 402.01,-8.13"/>
+<polygon class="hk" points="401.78,-10.92 410.03,-8.96 402.36,-5.35 401.78,-10.92"/>
+<text class="ink s m" text-anchor="middle" x="286.26" y="-28.6"> d </text>
+</g>
+<g id="node6" class="node">
+<polygon class="box" points="526.26,-356 410.26,-356 410.26,-320 526.26,-320 526.26,-356"/>
+<text class="ink m" text-anchor="start" x="419.26" y="-341.6">I5</text>
+<text class="ink m" text-anchor="start" x="419.26" y="-327.6">[S → C C·, $]</text>
+</g>
+<g id="edge6" class="edge">
+<path class="ek" d="M336.13,-237.2C341.55,-241.32 346.87,-245.63 351.76,-250 377.35,-272.87 375.28,-287.43 402.76,-308 406.56,-310.84 410.67,-313.51 414.92,-315.99"/>
+<polygon class="hk" points="413.8,-318.57 422.16,-319.98 416.51,-313.67 413.8,-318.57"/>
+<text class="ink s m" text-anchor="middle" x="377.26" y="-295.6"> C </text>
+</g>
+<g id="node7" class="node">
+<polygon class="hot" points="526.26,-263 410.26,-263 410.26,-199 526.26,-199 526.26,-263"/>
+<text class="ink m" text-anchor="start" x="419.26" y="-248.6">I6</text>
+<text class="ink m" text-anchor="start" x="419.26" y="-234.6">[C → c·C, $]</text>
+<text class="ink m" text-anchor="start" x="419.26" y="-220.6">[C → ·c C, $]</text>
+<text class="ink m" text-anchor="start" x="419.26" y="-206.6">[C → ·d, $]</text>
+</g>
+<g id="edge7" class="edge">
+<path class="ek" d="M344.71,-213.3C362.98,-215.94 383.33,-218.88 402.11,-221.59"/>
+<polygon class="hk" points="401.73,-224.36 410.05,-222.74 402.53,-218.82 401.73,-224.36"/>
+<text class="ink s m" text-anchor="middle" x="377.26" y="-222.6"> c </text>
+</g>
+<g id="node8" class="node">
+<polygon class="box" points="693.26,-191 592.26,-191 592.26,-155 693.26,-155 693.26,-191"/>
+<text class="ink m" text-anchor="start" x="601.26" y="-176.6">I7</text>
+<text class="ink m" text-anchor="start" x="601.26" y="-162.6">[C → d·, $]</text>
+</g>
+<g id="edge8" class="edge">
+<path class="ek" d="M344.45,-185.26C362.84,-179.84 383.45,-174.7 402.76,-172 464.14,-163.4 535.25,-165.18 583.84,-168.15"/>
+<polygon class="hk" points="583.88,-170.96 592.05,-168.67 584.24,-165.37 583.88,-170.96"/>
+<text class="ink s m" text-anchor="middle" x="468.26" y="-175.6"> d </text>
+</g>
+<g id="edge10" class="edge">
+<path class="ek" d="M269.53,-116.23C268.38,-129.64 273.96,-141 286.26,-141 295.97,-141 301.49,-133.92 302.82,-124.35"/>
+<polygon class="hk" points="305.62,-124.28 302.99,-116.23 300.02,-124.17 305.62,-124.28"/>
+<text class="ink s m" text-anchor="middle" x="286.26" y="-144.6"> c </text>
+</g>
+<g id="edge11" class="edge">
+<path class="ek" d="M351.99,-60.27C371.04,-53.28 391.73,-45.69 410.26,-38.9"/>
+<polygon class="hk" points="411.51,-41.42 418.06,-36.04 409.58,-36.17 411.51,-41.42"/>
+<text class="ink s m" text-anchor="middle" x="377.26" y="-56.6"> d </text>
+</g>
+<g id="node9" class="node">
+<polygon class="box" points="533.76,-110 402.76,-110 402.76,-74 533.76,-74 533.76,-110"/>
+<text class="ink m" text-anchor="start" x="411.76" y="-95.6">I8</text>
+<text class="ink m" text-anchor="start" x="411.76" y="-81.6">[C → c C·, c/d]</text>
+</g>
+<g id="edge9" class="edge">
+<path class="ek" d="M351.99,-86.88C365.72,-87.49 380.31,-88.14 394.33,-88.76"/>
+<polygon class="hk" points="394.38,-91.56 402.5,-89.12 394.63,-85.97 394.38,-91.56"/>
+<text class="ink s m" text-anchor="middle" x="377.26" y="-92.6"> C </text>
+</g>
+<g id="edge13" class="edge">
+<path class="ek" d="M451.53,-263.23C450.38,-276.64 455.96,-288 468.26,-288 477.97,-288 483.49,-280.92 484.82,-271.35"/>
+<polygon class="hk" points="487.62,-271.28 484.99,-263.23 482.02,-271.17 487.62,-271.28"/>
+<text class="ink s m" text-anchor="middle" x="468.26" y="-291.6"> c </text>
+</g>
+<g id="edge14" class="edge">
+<path class="ek" d="M526.7,-211.69C545.22,-205.46 565.75,-198.56 584.28,-192.33"/>
+<polygon class="hk" points="585.39,-194.91 592.08,-189.7 583.61,-189.6 585.39,-194.91"/>
+<text class="ink s m" text-anchor="middle" x="559.26" y="-207.6"> d </text>
+</g>
+<g id="node10" class="node">
+<polygon class="box" points="700.76,-265 584.76,-265 584.76,-229 700.76,-229 700.76,-265"/>
+<text class="ink m" text-anchor="start" x="593.76" y="-250.6">I9</text>
+<text class="ink m" text-anchor="start" x="593.76" y="-236.6">[C → c C·, $]</text>
+</g>
+<g id="edge12" class="edge">
+<path class="ek" d="M526.7,-236.33C542.56,-237.8 559.88,-239.41 576.16,-240.92"/>
+<polygon class="hk" points="576.35,-243.74 584.57,-241.7 576.86,-238.17 576.35,-243.74"/>
+<text class="ink s m" text-anchor="middle" x="559.26" y="-242.6"> C </text>
+</g>
+<g id="node11" class="node">
+<ellipse class="hk" cx="2.88" cy="-126" rx="2.88" ry="2.88"/>
+</g>
+<g id="edge1" class="edge">
+<path class="ek" d="M5.96,-126C9.92,-126 19.19,-126 30.5,-126"/>
+<polygon class="hk" points="30.63,-128.8 38.63,-126 30.63,-123.2 30.63,-128.8"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 391 362" width="391" height="362" role="img" aria-labelledby="running-tree-t running-tree-d" data-kind="fsm" data-count="13">
+<title id="running-tree-t">Reductions, in the order made</title>
+<desc id="running-tree-d">Tree, top to bottom. e1 holds E  (8th). e2 holds E  (3rd). t1 holds T  (2nd). f1 holds F  (1st). i1 holds id; initial. p holds +. t2 holds T  (7th). t3 holds T  (5th). f2 holds F  (4th). i2 holds id; rate. s holds *. f3 holds F  (6th). i3 holds id; 60. e1 goes to e2. e1 goes to p. e1 goes to t2. e2 goes to t1. t1 goes to f1. f1 goes to i1. t2 goes to t3. t2 goes to s. t2 goes to f3. t3 goes to f2. f2 goes to i2. f3 goes to i3. t2 is highlighted.</desc>
+<style>.bg{fill:#E6ECF0}.sh{fill:#000000}.box{fill:#FFFFFF;stroke:#000000;stroke-width:2.5}.hot{fill:#FFE600;stroke:#000000;stroke-width:4.5}.mut{fill:#CDD5DC;stroke:#000000;stroke-width:2.5;stroke-dasharray:6 4}.band{fill:#F6F8FA;stroke:#000000;stroke-width:2.5}.note{fill:#FFFFFF;stroke:#000000;stroke-width:1.5}.deco{stroke:#000000;fill:none;stroke-width:2}.ek{stroke:#000000;fill:none;stroke-width:2}.er{stroke:#D92B2B;fill:none;stroke-width:3}.eb{stroke:#1F4BFF;fill:none;stroke-dasharray:7 5;stroke-width:2}.ep{stroke:#1F4BFF;fill:none;stroke-dasharray:7 5;stroke-width:2}.hk{fill:#000000}.hr{fill:#D92B2B}.hb{fill:#1F4BFF}.hp{stroke:#1F4BFF;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:2.5}.dot{fill:#1F4BFF}.tick{fill:#000000}.life{stroke:#3B4651;fill:none;stroke-dasharray:4 5;stroke-width:1.5}.plate{fill:#E6ECF0}.plateb{fill:#F6F8FA}.ink{fill:#000000}.soft{fill:#3B4651}.hink{fill:#000000}.t{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:15px;font-weight:600}.s{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:13px;font-weight:600}.tt{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:17px;font-weight:700}.m{font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace}@media (prefers-color-scheme:dark){svg:not([data-theme="light"]) .bg{fill:#08090B}svg:not([data-theme="light"]) .sh{fill:#000000}svg:not([data-theme="light"]) .box{fill:#121417;stroke:#E8E5DE}svg:not([data-theme="light"]) .hot{fill:#F2D13A;stroke:#E8E5DE}svg:not([data-theme="light"]) .mut{fill:#0E1013;stroke:#E8E5DE}svg:not([data-theme="light"]) .band{fill:#1D2025;stroke:#E8E5DE}svg:not([data-theme="light"]) .note{fill:#121417;stroke:#E8E5DE}svg:not([data-theme="light"]) .deco{stroke:#E8E5DE}svg:not([data-theme="light"]) .ek{stroke:#E8E5DE}svg:not([data-theme="light"]) .er{stroke:#FF7B72}svg:not([data-theme="light"]) .eb{stroke:#8EA6FF}svg:not([data-theme="light"]) .ep{stroke:#8EA6FF}svg:not([data-theme="light"]) .hk{fill:#E8E5DE}svg:not([data-theme="light"]) .hr{fill:#FF7B72}svg:not([data-theme="light"]) .hb{fill:#8EA6FF}svg:not([data-theme="light"]) .hp{stroke:#8EA6FF}svg:not([data-theme="light"]) .dot{fill:#8EA6FF}svg:not([data-theme="light"]) .tick{fill:#E8E5DE}svg:not([data-theme="light"]) .life{stroke:#A7AEB7}svg:not([data-theme="light"]) .plate{fill:#08090B}svg:not([data-theme="light"]) .plateb{fill:#1D2025}svg:not([data-theme="light"]) .ink{fill:#E8E5DE}svg:not([data-theme="light"]) .soft{fill:#A7AEB7}svg:not([data-theme="light"]) .hink{fill:#000000}}svg[data-theme="dark"] .bg{fill:#08090B}svg[data-theme="dark"] .sh{fill:#000000}svg[data-theme="dark"] .box{fill:#121417;stroke:#E8E5DE}svg[data-theme="dark"] .hot{fill:#F2D13A;stroke:#E8E5DE}svg[data-theme="dark"] .mut{fill:#0E1013;stroke:#E8E5DE}svg[data-theme="dark"] .band{fill:#1D2025;stroke:#E8E5DE}svg[data-theme="dark"] .note{fill:#121417;stroke:#E8E5DE}svg[data-theme="dark"] .deco{stroke:#E8E5DE}svg[data-theme="dark"] .ek{stroke:#E8E5DE}svg[data-theme="dark"] .er{stroke:#FF7B72}svg[data-theme="dark"] .eb{stroke:#8EA6FF}svg[data-theme="dark"] .ep{stroke:#8EA6FF}svg[data-theme="dark"] .hk{fill:#E8E5DE}svg[data-theme="dark"] .hr{fill:#FF7B72}svg[data-theme="dark"] .hb{fill:#8EA6FF}svg[data-theme="dark"] .hp{stroke:#8EA6FF}svg[data-theme="dark"] .dot{fill:#8EA6FF}svg[data-theme="dark"] .tick{fill:#E8E5DE}svg[data-theme="dark"] .life{stroke:#A7AEB7}svg[data-theme="dark"] .plate{fill:#08090B}svg[data-theme="dark"] .plateb{fill:#1D2025}svg[data-theme="dark"] .ink{fill:#E8E5DE}svg[data-theme="dark"] .soft{fill:#A7AEB7}svg[data-theme="dark"] .hink{fill:#000000}</style>
+<rect class="bg" x="0" y="0" width="391" height="362" rx="6"/>
+<text class="ink tt" x="12" y="24">Reductions, in the order made</text>
+<g id="graph0" class="graph" transform="translate(8 38) translate(4 312)">
+<g id="node1" class="node">
+<polygon class="box" points="180,-308 101,-308 101,-272 180,-272 180,-308"/>
+<text class="ink m" text-anchor="start" x="110" y="-286.6">E &#160;(8th)</text>
+</g>
+<g id="node2" class="node">
+<polygon class="box" points="85,-240 6,-240 6,-204 85,-204 85,-240"/>
+<text class="ink m" text-anchor="start" x="15" y="-218.6">E &#160;(3rd)</text>
+</g>
+<g id="edge1" class="edge">
+<path class="ek" d="M115.54,-271.66C103.76,-263.47 89.57,-253.62 77.05,-244.92"/>
+<polygon class="hk" points="78.46,-242.49 70.29,-240.22 75.27,-247.09 78.46,-242.49"/>
+</g>
+<g id="node6" class="node">
+<polygon class="box" points="167.5,-240 113.5,-240 113.5,-204 167.5,-204 167.5,-240"/>
+<text class="ink m" text-anchor="start" x="122.5" y="-218.6">+</text>
+</g>
+<g id="edge2" class="edge">
+<path class="ek" d="M140.5,-271.66C140.5,-264.59 140.5,-256.28 140.5,-248.54"/>
+<polygon class="hk" points="143.3,-248.45 140.5,-240.45 137.7,-248.45 143.3,-248.45"/>
+</g>
+<g id="node7" class="node">
+<polygon class="hot" points="273,-240 194,-240 194,-204 273,-204 273,-240"/>
+<text class="ink m" text-anchor="start" x="203" y="-218.6">T &#160;(7th)</text>
+</g>
+<g id="edge3" class="edge">
+<path class="ek" d="M164.93,-271.66C176.47,-263.47 190.36,-253.62 202.61,-244.92"/>
+<polygon class="hk" points="204.32,-247.14 209.23,-240.22 201.08,-242.57 204.32,-247.14"/>
+</g>
+<g id="node3" class="node">
+<polygon class="box" points="79,-172 0,-172 0,-136 79,-136 79,-172"/>
+<text class="ink m" text-anchor="start" x="9" y="-150.6">T &#160;(2nd)</text>
+</g>
+<g id="edge4" class="edge">
+<path class="ek" d="M43.92,-203.66C43.28,-196.59 42.53,-188.28 41.82,-180.54"/>
+<polygon class="hk" points="44.6,-180.17 41.09,-172.45 39.02,-180.67 44.6,-180.17"/>
+</g>
+<g id="node4" class="node">
+<polygon class="box" points="79,-104 0,-104 0,-68 79,-68 79,-104"/>
+<text class="ink m" text-anchor="start" x="9" y="-82.6">F &#160;(1st)</text>
+</g>
+<g id="edge5" class="edge">
+<path class="ek" d="M39.5,-135.66C39.5,-128.59 39.5,-120.28 39.5,-112.54"/>
+<polygon class="hk" points="42.3,-112.45 39.5,-104.45 36.7,-112.45 42.3,-112.45"/>
+</g>
+<g id="node5" class="node">
+<polygon class="box" points="75,-36 4,-36 4,0 75,0 75,-36"/>
+<text class="ink m" text-anchor="start" x="13" y="-21.6">id</text>
+<text class="ink m" text-anchor="start" x="13" y="-7.6">initial</text>
+</g>
+<g id="edge6" class="edge">
+<path class="ek" d="M39.5,-67.66C39.5,-60.59 39.5,-52.28 39.5,-44.54"/>
+<polygon class="hk" points="42.3,-44.45 39.5,-36.45 36.7,-44.45 42.3,-44.45"/>
+</g>
+<g id="node8" class="node">
+<polygon class="box" points="183,-172 104,-172 104,-136 183,-136 183,-172"/>
+<text class="ink m" text-anchor="start" x="113" y="-150.6">T &#160;(5th)</text>
+</g>
+<g id="edge7" class="edge">
+<path class="ek" d="M209.85,-203.66C198.8,-195.55 185.5,-185.8 173.72,-177.16"/>
+<polygon class="hk" points="175.1,-174.7 166.99,-172.22 171.78,-179.21 175.1,-174.7"/>
+</g>
+<g id="node11" class="node">
+<polygon class="box" points="262.5,-172 208.5,-172 208.5,-136 262.5,-136 262.5,-172"/>
+<text class="ink m" text-anchor="start" x="217.5" y="-150.6">*</text>
+</g>
+<g id="edge8" class="edge">
+<path class="ek" d="M234.03,-203.66C234.24,-196.59 234.49,-188.28 234.73,-180.54"/>
+<polygon class="hk" points="237.53,-180.54 234.97,-172.45 231.93,-180.37 237.53,-180.54"/>
+</g>
+<g id="node12" class="node">
+<polygon class="box" points="367,-172 288,-172 288,-136 367,-136 367,-172"/>
+<text class="ink m" text-anchor="start" x="297" y="-150.6">F &#160;(6th)</text>
+</g>
+<g id="edge9" class="edge">
+<path class="ek" d="M258.2,-203.66C269.86,-195.47 283.9,-185.62 296.28,-176.92"/>
+<polygon class="hk" points="298.03,-179.11 302.97,-172.22 294.81,-174.53 298.03,-179.11"/>
+</g>
+<g id="node9" class="node">
+<polygon class="box" points="183,-104 104,-104 104,-68 183,-68 183,-104"/>
+<text class="ink m" text-anchor="start" x="113" y="-82.6">F &#160;(4th)</text>
+</g>
+<g id="edge10" class="edge">
+<path class="ek" d="M143.5,-135.66C143.5,-128.59 143.5,-120.28 143.5,-112.54"/>
+<polygon class="hk" points="146.3,-112.45 143.5,-104.45 140.7,-112.45 146.3,-112.45"/>
+</g>
+<g id="node10" class="node">
+<polygon class="box" points="170.5,-36 116.5,-36 116.5,0 170.5,0 170.5,-36"/>
+<text class="ink m" text-anchor="start" x="125.5" y="-21.6">id</text>
+<text class="ink m" text-anchor="start" x="125.5" y="-7.6">rate</text>
+</g>
+<g id="edge11" class="edge">
+<path class="ek" d="M143.5,-67.66C143.5,-60.59 143.5,-52.28 143.5,-44.54"/>
+<polygon class="hk" points="146.3,-44.45 143.5,-36.45 140.7,-44.45 146.3,-44.45"/>
+</g>
+<g id="node13" class="node">
+<polygon class="box" points="354.5,-104 300.5,-104 300.5,-68 354.5,-68 354.5,-104"/>
+<text class="ink m" text-anchor="start" x="309.5" y="-89.6">id</text>
+<text class="ink m" text-anchor="start" x="309.5" y="-75.6">60</text>
+</g>
+<g id="edge12" class="edge">
+<path class="ek" d="M327.5,-135.66C327.5,-128.59 327.5,-120.28 327.5,-112.54"/>
+<polygon class="hk" points="330.3,-112.45 327.5,-104.45 324.7,-112.45 330.3,-112.45"/>
+</g>
+</g>
+</svg>

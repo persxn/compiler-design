@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 648 520" width="648" height="520" role="img" aria-labelledby="reduce-step-t reduce-step-d" data-kind="memory" data-count="13">
+<title id="reduce-step-t">One reduce, r3 = T → T * F, in three pictures</title>
+<desc id="reduce-step-d">Memory. 1. before: ACTION[10, $] = r3. It holds stack. stack holds 0, 1:E, 6:+, 9:T, 7:* and 10:F. stack[3] is highlighted. stack[4] is highlighted. stack[5] is highlighted. 2. pop |T * F| = 3 states. It holds popped. popped holds 0, 1:E and 6:+. popped[2] is highlighted. 3. push T and GOTO[6, T] = 9. It holds pushed. pushed holds 0, 1:E, 6:+ and 9:T. pushed[3] is highlighted.</desc>
+<style>.bg{fill:#E6ECF0}.sh{fill:#000000}.box{fill:#FFFFFF;stroke:#000000;stroke-width:2.5}.hot{fill:#FFE600;stroke:#000000;stroke-width:4.5}.mut{fill:#CDD5DC;stroke:#000000;stroke-width:2.5;stroke-dasharray:6 4}.band{fill:#F6F8FA;stroke:#000000;stroke-width:2.5}.note{fill:#FFFFFF;stroke:#000000;stroke-width:1.5}.deco{stroke:#000000;fill:none;stroke-width:2}.ek{stroke:#000000;fill:none;stroke-width:2}.er{stroke:#D92B2B;fill:none;stroke-width:3}.eb{stroke:#1F4BFF;fill:none;stroke-dasharray:7 5;stroke-width:2}.ep{stroke:#1F4BFF;fill:none;stroke-dasharray:7 5;stroke-width:2}.hk{fill:#000000}.hr{fill:#D92B2B}.hb{fill:#1F4BFF}.hp{stroke:#1F4BFF;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:2.5}.dot{fill:#1F4BFF}.tick{fill:#000000}.life{stroke:#3B4651;fill:none;stroke-dasharray:4 5;stroke-width:1.5}.plate{fill:#E6ECF0}.plateb{fill:#F6F8FA}.ink{fill:#000000}.soft{fill:#3B4651}.hink{fill:#000000}.t{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:15px;font-weight:600}.s{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:13px;font-weight:600}.tt{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:17px;font-weight:700}.m{font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace}@media (prefers-color-scheme:dark){svg:not([data-theme="light"]) .bg{fill:#08090B}svg:not([data-theme="light"]) .sh{fill:#000000}svg:not([data-theme="light"]) .box{fill:#121417;stroke:#E8E5DE}svg:not([data-theme="light"]) .hot{fill:#F2D13A;stroke:#E8E5DE}svg:not([data-theme="light"]) .mut{fill:#0E1013;stroke:#E8E5DE}svg:not([data-theme="light"]) .band{fill:#1D2025;stroke:#E8E5DE}svg:not([data-theme="light"]) .note{fill:#121417;stroke:#E8E5DE}svg:not([data-theme="light"]) .deco{stroke:#E8E5DE}svg:not([data-theme="light"]) .ek{stroke:#E8E5DE}svg:not([data-theme="light"]) .er{stroke:#FF7B72}svg:not([data-theme="light"]) .eb{stroke:#8EA6FF}svg:not([data-theme="light"]) .ep{stroke:#8EA6FF}svg:not([data-theme="light"]) .hk{fill:#E8E5DE}svg:not([data-theme="light"]) .hr{fill:#FF7B72}svg:not([data-theme="light"]) .hb{fill:#8EA6FF}svg:not([data-theme="light"]) .hp{stroke:#8EA6FF}svg:not([data-theme="light"]) .dot{fill:#8EA6FF}svg:not([data-theme="light"]) .tick{fill:#E8E5DE}svg:not([data-theme="light"]) .life{stroke:#A7AEB7}svg:not([data-theme="light"]) .plate{fill:#08090B}svg:not([data-theme="light"]) .plateb{fill:#1D2025}svg:not([data-theme="light"]) .ink{fill:#E8E5DE}svg:not([data-theme="light"]) .soft{fill:#A7AEB7}svg:not([data-theme="light"]) .hink{fill:#000000}}svg[data-theme="dark"] .bg{fill:#08090B}svg[data-theme="dark"] .sh{fill:#000000}svg[data-theme="dark"] .box{fill:#121417;stroke:#E8E5DE}svg[data-theme="dark"] .hot{fill:#F2D13A;stroke:#E8E5DE}svg[data-theme="dark"] .mut{fill:#0E1013;stroke:#E8E5DE}svg[data-theme="dark"] .band{fill:#1D2025;stroke:#E8E5DE}svg[data-theme="dark"] .note{fill:#121417;stroke:#E8E5DE}svg[data-theme="dark"] .deco{stroke:#E8E5DE}svg[data-theme="dark"] .ek{stroke:#E8E5DE}svg[data-theme="dark"] .er{stroke:#FF7B72}svg[data-theme="dark"] .eb{stroke:#8EA6FF}svg[data-theme="dark"] .ep{stroke:#8EA6FF}svg[data-theme="dark"] .hk{fill:#E8E5DE}svg[data-theme="dark"] .hr{fill:#FF7B72}svg[data-theme="dark"] .hb{fill:#8EA6FF}svg[data-theme="dark"] .hp{stroke:#8EA6FF}svg[data-theme="dark"] .dot{fill:#8EA6FF}svg[data-theme="dark"] .tick{fill:#E8E5DE}svg[data-theme="dark"] .life{stroke:#A7AEB7}svg[data-theme="dark"] .plate{fill:#08090B}svg[data-theme="dark"] .plateb{fill:#1D2025}svg[data-theme="dark"] .ink{fill:#E8E5DE}svg[data-theme="dark"] .soft{fill:#A7AEB7}svg[data-theme="dark"] .hink{fill:#000000}</style>
+<rect class="bg" data-role="bg" x="0" y="0" width="648" height="520"/>
+<rect class="sh" data-role="shadow" data-for="after" x="28" y="372" width="592" height="124"/>
+<rect class="band" data-role="band" data-id="after" x="24" y="368" width="592" height="124"/>
+<rect class="sh" data-role="shadow" data-for="popped" x="28" y="220" width="592" height="124"/>
+<rect class="band" data-role="band" data-id="popped" x="24" y="216" width="592" height="124"/>
+<rect class="sh" data-role="shadow" data-for="before" x="28" y="68" width="592" height="124"/>
+<rect class="band" data-role="band" data-id="before" x="24" y="64" width="592" height="124"/>
+<rect class="sh" data-role="shadow" data-for="stack[0]" x="124" y="124" width="80" height="48"/>
+<rect class="box" data-role="cell" data-id="stack[0]" x="120" y="120" width="80" height="48"/>
+<rect class="sh" data-role="shadow" data-for="stack[1]" x="204" y="124" width="80" height="48"/>
+<rect class="box" data-role="cell" data-id="stack[1]" x="200" y="120" width="80" height="48"/>
+<rect class="sh" data-role="shadow" data-for="stack[2]" x="284" y="124" width="80" height="48"/>
+<rect class="box" data-role="cell" data-id="stack[2]" x="280" y="120" width="80" height="48"/>
+<rect class="sh" data-role="shadow" data-for="stack[3]" x="364" y="124" width="80" height="48"/>
+<rect class="hot" data-role="cell" data-id="stack[3]" x="360" y="120" width="80" height="48"/>
+<rect class="sh" data-role="shadow" data-for="stack[4]" x="444" y="124" width="80" height="48"/>
+<rect class="hot" data-role="cell" data-id="stack[4]" x="440" y="120" width="80" height="48"/>
+<rect class="sh" data-role="shadow" data-for="stack[5]" x="524" y="124" width="80" height="48"/>
+<rect class="hot" data-role="cell" data-id="stack[5]" x="520" y="120" width="80" height="48"/>
+<rect class="sh" data-role="shadow" data-for="popped[0]" x="268" y="276" width="64" height="48"/>
+<rect class="box" data-role="cell" data-id="popped[0]" x="264" y="272" width="64" height="48"/>
+<rect class="sh" data-role="shadow" data-for="popped[1]" x="332" y="276" width="64" height="48"/>
+<rect class="box" data-role="cell" data-id="popped[1]" x="328" y="272" width="64" height="48"/>
+<rect class="sh" data-role="shadow" data-for="popped[2]" x="396" y="276" width="64" height="48"/>
+<rect class="hot" data-role="cell" data-id="popped[2]" x="392" y="272" width="64" height="48"/>
+<rect class="sh" data-role="shadow" data-for="pushed[0]" x="236" y="428" width="64" height="48"/>
+<rect class="box" data-role="cell" data-id="pushed[0]" x="232" y="424" width="64" height="48"/>
+<rect class="sh" data-role="shadow" data-for="pushed[1]" x="300" y="428" width="64" height="48"/>
+<rect class="box" data-role="cell" data-id="pushed[1]" x="296" y="424" width="64" height="48"/>
+<rect class="sh" data-role="shadow" data-for="pushed[2]" x="364" y="428" width="64" height="48"/>
+<rect class="box" data-role="cell" data-id="pushed[2]" x="360" y="424" width="64" height="48"/>
+<rect class="sh" data-role="shadow" data-for="pushed[3]" x="428" y="428" width="64" height="48"/>
+<rect class="hot" data-role="cell" data-id="pushed[3]" x="424" y="424" width="64" height="48"/>
+<text class="tt ink" data-role="title" data-id="title"><tspan x="24" y="41">One reduce, r3 = T → T * F, in three pictures</tspan></text>
+<text class="t ink" data-role="label" data-id="stack[0]" data-in="stack[0]" text-anchor="middle"><tspan x="160" y="149.2"><tspan class="m">0</tspan></tspan></text>
+<text class="s soft" data-role="label" data-id="stack[0]:index" text-anchor="middle"><tspan x="160" y="112.5"><tspan class="m">0</tspan></tspan></text>
+<text class="t ink" data-role="label" data-id="stack[1]" data-in="stack[1]" text-anchor="middle"><tspan x="240" y="149.2"><tspan class="m">1:E</tspan></tspan></text>
+<text class="s soft" data-role="label" data-id="stack[1]:index" text-anchor="middle"><tspan x="240" y="112.5"><tspan class="m">1</tspan></tspan></text>
+<text class="t ink" data-role="label" data-id="stack[2]" data-in="stack[2]" text-anchor="middle"><tspan x="320" y="149.2"><tspan class="m">6:+</tspan></tspan></text>
+<text class="s soft" data-role="label" data-id="stack[2]:index" text-anchor="middle"><tspan x="320" y="112.5"><tspan class="m">2</tspan></tspan></text>
+<text class="t hink" data-role="label" data-id="stack[3]" data-in="stack[3]" text-anchor="middle"><tspan x="400" y="149.2"><tspan class="m">9:T</tspan></tspan></text>
+<text class="s soft" data-role="label" data-id="stack[3]:index" text-anchor="middle"><tspan x="400" y="112.5"><tspan class="m">3</tspan></tspan></text>
+<text class="t hink" data-role="label" data-id="stack[4]" data-in="stack[4]" text-anchor="middle"><tspan x="480" y="149.2"><tspan class="m">7:*</tspan></tspan></text>
+<text class="s soft" data-role="label" data-id="stack[4]:index" text-anchor="middle"><tspan x="480" y="112.5"><tspan class="m">4</tspan></tspan></text>
+<text class="t hink" data-role="label" data-id="stack[5]" data-in="stack[5]" text-anchor="middle"><tspan x="560" y="149.2"><tspan class="m">10:F</tspan></tspan></text>
+<text class="s soft" data-role="label" data-id="stack[5]:index" text-anchor="middle"><tspan x="560" y="112.5"><tspan class="m">5</tspan></tspan></text>
+<text class="t ink" data-role="label" data-id="stack:row" text-anchor="end"><tspan x="108" y="149.2"><tspan class="m">stack</tspan></tspan></text>
+<text class="s ink" data-role="label" data-id="before:label"><tspan x="36" y="85">1. before: ACTION[10, $] = r3</tspan></text>
+<text class="t ink" data-role="label" data-id="popped[0]" data-in="popped[0]" text-anchor="middle"><tspan x="296" y="301.2"><tspan class="m">0</tspan></tspan></text>
+<text class="s soft" data-role="label" data-id="popped[0]:index" text-anchor="middle"><tspan x="296" y="264.6"><tspan class="m">0</tspan></tspan></text>
+<text class="t ink" data-role="label" data-id="popped[1]" data-in="popped[1]" text-anchor="middle"><tspan x="360" y="301.2"><tspan class="m">1:E</tspan></tspan></text>
+<text class="s soft" data-role="label" data-id="popped[1]:index" text-anchor="middle"><tspan x="360" y="264.6"><tspan class="m">1</tspan></tspan></text>
+<text class="t hink" data-role="label" data-id="popped[2]" data-in="popped[2]" text-anchor="middle"><tspan x="424" y="301.2"><tspan class="m">6:+</tspan></tspan></text>
+<text class="s soft" data-role="label" data-id="popped[2]:index" text-anchor="middle"><tspan x="424" y="264.6"><tspan class="m">2</tspan></tspan></text>
+<text class="t ink" data-role="label" data-id="popped:row" text-anchor="end"><tspan x="252" y="301.2"><tspan class="m">popped</tspan></tspan></text>
+<text class="s ink" data-role="label" data-id="popped:label"><tspan x="36" y="237">2. pop |T * F| = 3 states</tspan></text>
+<text class="t ink" data-role="label" data-id="pushed[0]" data-in="pushed[0]" text-anchor="middle"><tspan x="264" y="453.2"><tspan class="m">0</tspan></tspan></text>
+<text class="s soft" data-role="label" data-id="pushed[0]:index" text-anchor="middle"><tspan x="264" y="416.6"><tspan class="m">0</tspan></tspan></text>
+<text class="t ink" data-role="label" data-id="pushed[1]" data-in="pushed[1]" text-anchor="middle"><tspan x="328" y="453.2"><tspan class="m">1:E</tspan></tspan></text>
+<text class="s soft" data-role="label" data-id="pushed[1]:index" text-anchor="middle"><tspan x="328" y="416.6"><tspan class="m">1</tspan></tspan></text>
+<text class="t ink" data-role="label" data-id="pushed[2]" data-in="pushed[2]" text-anchor="middle"><tspan x="392" y="453.2"><tspan class="m">6:+</tspan></tspan></text>
+<text class="s soft" data-role="label" data-id="pushed[2]:index" text-anchor="middle"><tspan x="392" y="416.6"><tspan class="m">2</tspan></tspan></text>
+<text class="t hink" data-role="label" data-id="pushed[3]" data-in="pushed[3]" text-anchor="middle"><tspan x="456" y="453.2"><tspan class="m">9:T</tspan></tspan></text>
+<text class="s soft" data-role="label" data-id="pushed[3]:index" text-anchor="middle"><tspan x="456" y="416.6"><tspan class="m">3</tspan></tspan></text>
+<text class="t ink" data-role="label" data-id="pushed:row" text-anchor="end"><tspan x="220" y="453.2"><tspan class="m">pushed</tspan></tspan></text>
+<text class="s ink" data-role="label" data-id="after:label"><tspan x="36" y="389">3. push T and GOTO[6, T] = 9</tspan></text>
+</svg>

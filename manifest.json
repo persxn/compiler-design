@@ -344,7 +344,7 @@
        "title": "Bottom-up parsing: the LR family",
        "file": "compiler-design/chapters/04-bottom-up-parsing.md",
        "state": "reviewed",
-       "words": 13450,
+       "words": 29307,
        "sections": [
         {
          "id": "4.1",
@@ -352,7 +352,7 @@
          "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 2181,
+         "words": 2640,
          "teaches": [
           "shift-reduce",
           "handle"
@@ -365,7 +365,7 @@
          "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 2183,
+         "words": 3177,
          "teaches": [
           "lr0-item",
           "closure-goto"
@@ -378,11 +378,12 @@
          "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 2643,
+         "words": 3466,
          "teaches": [
           "lr0-table",
           "sr-conflict",
-          "slr-table"
+          "slr-table",
+          "lr-driver"
          ],
          "anchor": "43-lr0-and-slr1-tables"
         },
@@ -392,7 +393,7 @@
          "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 2048,
+         "words": 2628,
          "teaches": [
           "lr1-item",
           "clr-table"
@@ -405,20 +406,21 @@
          "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 1809,
+         "words": 3030,
          "teaches": [
           "lalr",
-          "merge-conflict"
+          "merge-conflict",
+          "lalr-propagation"
          ],
          "anchor": "45-lalr1-merging-look-alike-states"
         },
         {
          "id": "4.6",
          "title": "The power ladder",
-         "kind": "short",
+         "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 530,
+         "words": 1434,
          "teaches": [
           "parser-hierarchy"
          ],
@@ -426,16 +428,19 @@
         },
         {
          "id": "4.7",
-         "title": "Operator precedence and YACC's tie-breaking",
-         "kind": "short",
+         "title": "Operator precedence, YACC and error recovery",
+         "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 478,
+         "words": 4115,
          "teaches": [
           "operator-precedence",
-          "yacc-resolution"
+          "precedence-function",
+          "yacc-structure",
+          "yacc-resolution",
+          "lr-error-recovery"
          ],
-         "anchor": "47-operator-precedence-and-yaccs-tie-breaking"
+         "anchor": "47-operator-precedence-yacc-and-error-recovery"
         },
         {
          "id": "4.8",
@@ -443,9 +448,19 @@
          "kind": "practice",
          "level": 3,
          "state": "written",
-         "words": 1578,
+         "words": 2185,
          "teaches": [],
          "anchor": "48-practice-the-full-lr-workout"
+        },
+        {
+         "id": "4.9",
+         "title": "Question bank",
+         "kind": "practice",
+         "level": 3,
+         "state": "written",
+         "words": 6632,
+         "teaches": [],
+         "anchor": "49-question-bank"
         }
        ]
       },
@@ -1234,7 +1249,7 @@
        "title": "Semester exam survival",
        "file": "compiler-design/chapters/13-semester-exam-survival.md",
        "state": "reviewed",
-       "words": 12616,
+       "words": 12637,
        "sections": [
         {
          "id": "13.1",
@@ -1266,7 +1281,7 @@
          "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 2970,
+         "words": 2991,
          "teaches": [
           "sem-parsing"
          ],
@@ -1340,6 +1355,16 @@
    "idea": "parse-tree"
   },
   {
+   "from": "compiler-design:4.1",
+   "to": "compiler-design:3.1",
+   "idea": "sentential-form"
+  },
+  {
+   "from": "compiler-design:4.2",
+   "to": "compiler-design:2.5",
+   "idea": "subset-construction"
+  },
+  {
    "from": "compiler-design:4.3",
    "to": "compiler-design:3.4",
    "idea": "follow-set"
@@ -1348,6 +1373,11 @@
    "from": "compiler-design:4.4",
    "to": "compiler-design:3.4",
    "idea": "first-set"
+  },
+  {
+   "from": "compiler-design:4.7",
+   "to": "compiler-design:3.6",
+   "idea": "ll-error-recovery"
   },
   {
    "from": "compiler-design:5.1",
@@ -1678,8 +1708,13 @@
   },
   {
    "from": "compiler-design:4",
+   "to": "compiler-design:2",
+   "ideas": 1
+  },
+  {
+   "from": "compiler-design:4",
    "to": "compiler-design:3",
-   "ideas": 4
+   "ideas": 6
   },
   {
    "from": "compiler-design:5",
