@@ -90,11 +90,18 @@
 - **annotated parse tree** ([§5.2](chapters/05-syntax-directed-translation.md#52-annotated-parse-trees-and-dependency-graphs)): An annotated parse tree is a parse tree with the attribute values written at each node.
 - **dependency graph** ([§5.2](chapters/05-syntax-directed-translation.md#52-annotated-parse-trees-and-dependency-graphs)): Draw a dependency graph: one node per attribute *instance* in the tree (so each L node's `inh` is its own graph node), and an arrow ...
 - **S-attributed definition** ([§5.3](chapters/05-syntax-directed-translation.md#53-s-attributed-and-l-attributed-definitions)): (no definition found)
+- **value stack** ([§5.3](chapters/05-syntax-directed-translation.md#53-s-attributed-and-l-attributed-definitions)): Here is the desk calculator as a Bison file, with one digit per number and a newline playing the part of n:
 - **L-attributed definition** ([§5.3](chapters/05-syntax-directed-translation.md#53-s-attributed-and-l-attributed-definitions)): (no definition found)
 - **syntax-directed translation scheme** ([§5.4](chapters/05-syntax-directed-translation.md#54-translation-schemes-actions-inside-productions)): A syntax-directed translation scheme (SDT) says when: it puts program fragments, called semantic actions, in braces at exact positions inside production bodies.
 - **embedded action** ([§5.4](chapters/05-syntax-directed-translation.md#54-translation-schemes-actions-inside-productions)): (no definition found)
-- **type checking** ([§5.5](chapters/05-syntax-directed-translation.md#55-type-checking-and-type-expressions)): Type checking is the semantic analyzer's main job: make sure every operator gets operands of acceptable types (Dragon Book 6.5).
-- **type expression** ([§5.5](chapters/05-syntax-directed-translation.md#55-type-checking-and-type-expressions)): Name equivalence treats each type *name* as distinct: with `typedef int A; typedef int B;`, A and B are equivalent structurally but not by name.
+- **placement rule** ([§5.4](chapters/05-syntax-directed-translation.md#54-translation-schemes-actions-inside-productions)): (no definition found)
+- **marker nonterminal** ([§5.4](chapters/05-syntax-directed-translation.md#54-translation-schemes-actions-inside-productions)): The answer is neat: the marker's value is the inherited attribute.
+- **left recursion in a translation scheme** ([§5.4](chapters/05-syntax-directed-translation.md#54-translation-schemes-actions-inside-productions)): (no definition found)
+- **type checking** ([§5.5](chapters/05-syntax-directed-translation.md#55-type-checking-and-type-expressions)): Type checking makes sure that every operator and every statement gets operands of types it accepts (Dragon Book 6.5).
+- **type expression** ([§5.5](chapters/05-syntax-directed-translation.md#55-type-checking-and-type-expressions)): It uses type expressions (Dragon Book 6.3.1), built like arithmetic expressions: - a basic type is a type expression: `boolean`, `char`, `integer`, `float`, `void` (`void` ...
+- **structural equivalence** ([§5.5](chapters/05-syntax-directed-translation.md#55-type-checking-and-type-expressions)): Two type expressions are structurally equivalent if they are the same basic type, or the same constructor applied to structurally equivalent arguments.
+- **coercion** ([§5.5](chapters/05-syntax-directed-translation.md#55-type-checking-and-type-expressions)): The higher of two types is the one further along; char and short have no arrow between them, and both widen to int.* A conversion ...
+- **overloading** ([§5.5](chapters/05-syntax-directed-translation.md#55-type-checking-and-type-expressions)): An overloaded symbol has several meanings, chosen by the types around it.
 
 ## Chapter 6: Intermediate code
 

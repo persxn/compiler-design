@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 504 624" width="504" height="624" role="img" aria-labelledby="widening-t widening-d" data-kind="flow" data-count="7">
+<title id="widening-t">Widening conversions (Java's primitive types)</title>
+<desc id="widening-d">Flow chart, top to bottom. byte leads to short. char leads to int. short leads to int. int leads to long. long leads to float. float leads to double.</desc>
+<style>.bg{fill:#E6ECF0}.sh{fill:#000000}.box{fill:#FFFFFF;stroke:#000000;stroke-width:2.5}.hot{fill:#FFE600;stroke:#000000;stroke-width:4.5}.mut{fill:#CDD5DC;stroke:#000000;stroke-width:2.5;stroke-dasharray:6 4}.band{fill:#F6F8FA;stroke:#000000;stroke-width:2.5}.note{fill:#FFFFFF;stroke:#000000;stroke-width:1.5}.deco{stroke:#000000;fill:none;stroke-width:2}.ek{stroke:#000000;fill:none;stroke-width:2}.er{stroke:#D92B2B;fill:none;stroke-width:3}.eb{stroke:#1F4BFF;fill:none;stroke-dasharray:7 5;stroke-width:2}.ep{stroke:#1F4BFF;fill:none;stroke-dasharray:7 5;stroke-width:2}.hk{fill:#000000}.hr{fill:#D92B2B}.hb{fill:#1F4BFF}.hp{stroke:#1F4BFF;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:2.5}.dot{fill:#1F4BFF}.tick{fill:#000000}.life{stroke:#3B4651;fill:none;stroke-dasharray:4 5;stroke-width:1.5}.plate{fill:#E6ECF0}.plateb{fill:#F6F8FA}.ink{fill:#000000}.soft{fill:#3B4651}.hink{fill:#000000}.t{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:15px;font-weight:600}.s{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:13px;font-weight:600}.tt{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:17px;font-weight:700}.m{font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace}@media (prefers-color-scheme:dark){svg:not([data-theme="light"]) .bg{fill:#08090B}svg:not([data-theme="light"]) .sh{fill:#000000}svg:not([data-theme="light"]) .box{fill:#121417;stroke:#E8E5DE}svg:not([data-theme="light"]) .hot{fill:#F2D13A;stroke:#E8E5DE}svg:not([data-theme="light"]) .mut{fill:#0E1013;stroke:#E8E5DE}svg:not([data-theme="light"]) .band{fill:#1D2025;stroke:#E8E5DE}svg:not([data-theme="light"]) .note{fill:#121417;stroke:#E8E5DE}svg:not([data-theme="light"]) .deco{stroke:#E8E5DE}svg:not([data-theme="light"]) .ek{stroke:#E8E5DE}svg:not([data-theme="light"]) .er{stroke:#FF7B72}svg:not([data-theme="light"]) .eb{stroke:#8EA6FF}svg:not([data-theme="light"]) .ep{stroke:#8EA6FF}svg:not([data-theme="light"]) .hk{fill:#E8E5DE}svg:not([data-theme="light"]) .hr{fill:#FF7B72}svg:not([data-theme="light"]) .hb{fill:#8EA6FF}svg:not([data-theme="light"]) .hp{stroke:#8EA6FF}svg:not([data-theme="light"]) .dot{fill:#8EA6FF}svg:not([data-theme="light"]) .tick{fill:#E8E5DE}svg:not([data-theme="light"]) .life{stroke:#A7AEB7}svg:not([data-theme="light"]) .plate{fill:#08090B}svg:not([data-theme="light"]) .plateb{fill:#1D2025}svg:not([data-theme="light"]) .ink{fill:#E8E5DE}svg:not([data-theme="light"]) .soft{fill:#A7AEB7}svg:not([data-theme="light"]) .hink{fill:#000000}}svg[data-theme="dark"] .bg{fill:#08090B}svg[data-theme="dark"] .sh{fill:#000000}svg[data-theme="dark"] .box{fill:#121417;stroke:#E8E5DE}svg[data-theme="dark"] .hot{fill:#F2D13A;stroke:#E8E5DE}svg[data-theme="dark"] .mut{fill:#0E1013;stroke:#E8E5DE}svg[data-theme="dark"] .band{fill:#1D2025;stroke:#E8E5DE}svg[data-theme="dark"] .note{fill:#121417;stroke:#E8E5DE}svg[data-theme="dark"] .deco{stroke:#E8E5DE}svg[data-theme="dark"] .ek{stroke:#E8E5DE}svg[data-theme="dark"] .er{stroke:#FF7B72}svg[data-theme="dark"] .eb{stroke:#8EA6FF}svg[data-theme="dark"] .ep{stroke:#8EA6FF}svg[data-theme="dark"] .hk{fill:#E8E5DE}svg[data-theme="dark"] .hr{fill:#FF7B72}svg[data-theme="dark"] .hb{fill:#8EA6FF}svg[data-theme="dark"] .hp{stroke:#8EA6FF}svg[data-theme="dark"] .dot{fill:#8EA6FF}svg[data-theme="dark"] .tick{fill:#E8E5DE}svg[data-theme="dark"] .life{stroke:#A7AEB7}svg[data-theme="dark"] .plate{fill:#08090B}svg[data-theme="dark"] .plateb{fill:#1D2025}svg[data-theme="dark"] .ink{fill:#E8E5DE}svg[data-theme="dark"] .soft{fill:#A7AEB7}svg[data-theme="dark"] .hink{fill:#000000}</style>
+<rect class="bg" data-role="bg" x="0" y="0" width="504" height="624"/>
+<rect class="sh" data-role="shadow" data-for="byte" x="148" y="68" width="96" height="48"/>
+<rect class="box" data-role="node" data-id="byte" data-shape="box" x="144" y="64" width="96" height="48"/>
+<rect class="sh" data-role="shadow" data-for="short" x="148" y="164" width="96" height="48"/>
+<rect class="box" data-role="node" data-id="short" data-shape="box" x="144" y="160" width="96" height="48"/>
+<rect class="sh" data-role="shadow" data-for="char" x="276" y="68" width="96" height="48"/>
+<rect class="box" data-role="node" data-id="char" data-shape="box" x="272" y="64" width="96" height="48"/>
+<rect class="sh" data-role="shadow" data-for="int" x="212" y="260" width="96" height="48"/>
+<rect class="box" data-role="node" data-id="int" data-shape="box" x="208" y="256" width="96" height="48"/>
+<rect class="sh" data-role="shadow" data-for="long" x="212" y="356" width="96" height="48"/>
+<rect class="box" data-role="node" data-id="long" data-shape="box" x="208" y="352" width="96" height="48"/>
+<rect class="sh" data-role="shadow" data-for="float" x="212" y="452" width="96" height="48"/>
+<rect class="box" data-role="node" data-id="float" data-shape="box" x="208" y="448" width="96" height="48"/>
+<rect class="sh" data-role="shadow" data-for="double" x="212" y="548" width="96" height="48"/>
+<rect class="box" data-role="node" data-id="double" data-shape="box" x="208" y="544" width="96" height="48"/>
+<path class="ek" data-role="edge" data-id="e1" data-from="byte" data-to="short" d="M192 116L192 151"/>
+<path class="hk" data-role="head" data-for="e1" d="M192 160L187 150L197 150Z"/>
+<path class="ek" data-role="edge" data-id="e2" data-from="short" data-to="int" d="M192 212L192 232L256 232L256 247"/>
+<path class="hk" data-role="head" data-for="e2" d="M256 256L251 246L261 246Z"/>
+<path class="ek" data-role="edge" data-id="e3" data-from="char" data-to="int" d="M320 116L320 136L272 136L272 232L256 232L256 247"/>
+<path class="hk" data-role="head" data-for="e3" d="M256 256L251 246L261 246Z"/>
+<path class="ek" data-role="edge" data-id="e4" data-from="int" data-to="long" d="M256 308L256 343"/>
+<path class="hk" data-role="head" data-for="e4" d="M256 352L251 342L261 342Z"/>
+<path class="ek" data-role="edge" data-id="e5" data-from="long" data-to="float" d="M256 404L256 439"/>
+<path class="hk" data-role="head" data-for="e5" d="M256 448L251 438L261 438Z"/>
+<path class="ek" data-role="edge" data-id="e6" data-from="float" data-to="double" d="M256 500L256 535"/>
+<path class="hk" data-role="head" data-for="e6" d="M256 544L251 534L261 534Z"/>
+<text class="tt ink" data-role="title" data-id="title"><tspan x="24" y="41">Widening conversions (Java's primitive types)</tspan></text>
+<text class="t ink" data-role="label" data-id="byte" data-in="byte" text-anchor="middle"><tspan x="192" y="93.2">byte</tspan></text>
+<text class="t ink" data-role="label" data-id="short" data-in="short" text-anchor="middle"><tspan x="192" y="189.2">short</tspan></text>
+<text class="t ink" data-role="label" data-id="char" data-in="char" text-anchor="middle"><tspan x="320" y="93.2">char</tspan></text>
+<text class="t ink" data-role="label" data-id="int" data-in="int" text-anchor="middle"><tspan x="256" y="285.2">int</tspan></text>
+<text class="t ink" data-role="label" data-id="long" data-in="long" text-anchor="middle"><tspan x="256" y="381.2">long</tspan></text>
+<text class="t ink" data-role="label" data-id="float" data-in="float" text-anchor="middle"><tspan x="256" y="477.2">float</tspan></text>
+<text class="t ink" data-role="label" data-id="double" data-in="double" text-anchor="middle"><tspan x="256" y="573.2">double</tspan></text>
+</svg>

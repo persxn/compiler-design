@@ -469,7 +469,7 @@
        "title": "Syntax-directed translation",
        "file": "compiler-design/chapters/05-syntax-directed-translation.md",
        "state": "reviewed",
-       "words": 7335,
+       "words": 21850,
        "sections": [
         {
          "id": "5.1",
@@ -477,7 +477,7 @@
          "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 1580,
+         "words": 2190,
          "teaches": [
           "sdd",
           "synthesized-attribute",
@@ -491,7 +491,7 @@
          "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 1301,
+         "words": 1952,
          "teaches": [
           "annotated-tree",
           "dependency-graph"
@@ -504,9 +504,10 @@
          "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 1626,
+         "words": 3241,
          "teaches": [
           "s-attributed",
+          "value-stack",
           "l-attributed"
          ],
          "anchor": "53-s-attributed-and-l-attributed-definitions"
@@ -517,23 +518,29 @@
          "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 1722,
+         "words": 4169,
          "teaches": [
           "sdt-scheme",
-          "embedded-action"
+          "embedded-action",
+          "lsdd-to-sdt",
+          "marker-nonterminal",
+          "left-recursion-sdt"
          ],
          "anchor": "54-translation-schemes-actions-inside-productions"
         },
         {
          "id": "5.5",
          "title": "Type checking and type expressions",
-         "kind": "short",
+         "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 394,
+         "words": 3244,
          "teaches": [
           "type-checking",
-          "type-expression"
+          "type-expression",
+          "type-equivalence",
+          "coercion-widening",
+          "polymorphism"
          ],
          "anchor": "55-type-checking-and-type-expressions"
         },
@@ -543,9 +550,19 @@
          "kind": "practice",
          "level": 3,
          "state": "written",
-         "words": 712,
+         "words": 1180,
          "teaches": [],
          "anchor": "56-practice-run-the-translator-by-hand"
+        },
+        {
+         "id": "5.7",
+         "title": "Question bank",
+         "kind": "practice",
+         "level": 3,
+         "state": "written",
+         "words": 5874,
+         "teaches": [],
+         "anchor": "57-question-bank"
         }
        ]
       },
@@ -964,7 +981,7 @@
        "title": "Cheat sheets",
        "file": "compiler-design/chapters/10-cheat-sheets.md",
        "state": "reviewed",
-       "words": 3642,
+       "words": 3668,
        "sections": [
         {
          "id": "10.1",
@@ -1008,7 +1025,7 @@
          "kind": "short",
          "level": 1,
          "state": "written",
-         "words": 394,
+         "words": 420,
          "teaches": [
           "cheat-sdt"
          ],
@@ -1395,6 +1412,11 @@
    "idea": "recursive-descent"
   },
   {
+   "from": "compiler-design:5.4",
+   "to": "compiler-design:3.3",
+   "idea": "left-recursion"
+  },
+  {
    "from": "compiler-design:6.1",
    "to": "compiler-design:5.1",
    "idea": "synthesized-attribute"
@@ -1719,7 +1741,7 @@
   {
    "from": "compiler-design:5",
    "to": "compiler-design:3",
-   "ideas": 2
+   "ideas": 3
   },
   {
    "from": "compiler-design:5",

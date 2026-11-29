@@ -191,7 +191,7 @@ Both **12**: LALR merges LR(1) states by core, which gives back exactly the LR(0
 - Invented operators: `#` at the E level means ×, `&` at the T level means +: `2 # 3 & 5 # 6 & 4` = `2 # 8 # 10` = **160**.
 - Mid-body action in LR parsing → marker `M → ε`; it can cause shift/reduce or reduce/reduce conflicts. End-of-body actions are free.
 
-**Types (§5.5)**: `int a[3][4]` → `array(3, array(4, integer))`; `float *m[5]` → `array(5, pointer(float))`; `int f(char, int)` → `char × int → integer`. Coercion = implicit conversion (`inttofloat`). `typedef int A; typedef int B;`: structurally equivalent, not by name.
+**Types (§5.5)**: `int a[3][4]` → `array(3, array(4, integer))`; `float *m[5]` → `array(5, pointer(float))`; `int f(char, int)` → `char × int → integer`. Coercion = implicit conversion (`inttofloat`). Name vs structural equivalence: Pascal's `type Row = ...` names are compared by name; in C, `typedef` names are only synonyms (`typedef int A; typedef int B;` gives the same type), but `struct` tags are compared by name (§5.5).
 
 **Check yourself**
 
