@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 677 257" width="677" height="257" role="img" aria-labelledby="lex-dfa-t lex-dfa-d" data-kind="fsm" data-count="6">
+<title id="lex-dfa-t">Its DFA: each accepting state names one pattern</title>
+<desc id="lex-dfa-d">State diagram, left to right. Start state 0137. Accepting: 247; a, 8; a*b+, 58; a*b+, 68; abb. 0137 goes to 247 on a. 0137 goes to 8 on b. 247 goes to 7 on a. 247 goes to 58 on b. 7 goes to itself on a. 7 goes to 8 on b. 8 goes to itself on b. 58 goes to 68 on b. 68 goes to 8 on b.</desc>
+<style>.bg{fill:#E6ECF0}.sh{fill:#000000}.box{fill:#FFFFFF;stroke:#000000;stroke-width:2.5}.hot{fill:#FFE600;stroke:#000000;stroke-width:4.5}.mut{fill:#CDD5DC;stroke:#000000;stroke-width:2.5;stroke-dasharray:6 4}.band{fill:#F6F8FA;stroke:#000000;stroke-width:2.5}.note{fill:#FFFFFF;stroke:#000000;stroke-width:1.5}.deco{stroke:#000000;fill:none;stroke-width:2}.ek{stroke:#000000;fill:none;stroke-width:2}.er{stroke:#D92B2B;fill:none;stroke-width:3}.eb{stroke:#1F4BFF;fill:none;stroke-dasharray:7 5;stroke-width:2}.ep{stroke:#1F4BFF;fill:none;stroke-dasharray:7 5;stroke-width:2}.hk{fill:#000000}.hr{fill:#D92B2B}.hb{fill:#1F4BFF}.hp{stroke:#1F4BFF;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:2.5}.dot{fill:#1F4BFF}.tick{fill:#000000}.life{stroke:#3B4651;fill:none;stroke-dasharray:4 5;stroke-width:1.5}.plate{fill:#E6ECF0}.plateb{fill:#F6F8FA}.ink{fill:#000000}.soft{fill:#3B4651}.hink{fill:#000000}.t{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:15px;font-weight:600}.s{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:13px;font-weight:600}.tt{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:17px;font-weight:700}.m{font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace}@media (prefers-color-scheme:dark){svg:not([data-theme="light"]) .bg{fill:#08090B}svg:not([data-theme="light"]) .sh{fill:#000000}svg:not([data-theme="light"]) .box{fill:#121417;stroke:#E8E5DE}svg:not([data-theme="light"]) .hot{fill:#F2D13A;stroke:#E8E5DE}svg:not([data-theme="light"]) .mut{fill:#0E1013;stroke:#E8E5DE}svg:not([data-theme="light"]) .band{fill:#1D2025;stroke:#E8E5DE}svg:not([data-theme="light"]) .note{fill:#121417;stroke:#E8E5DE}svg:not([data-theme="light"]) .deco{stroke:#E8E5DE}svg:not([data-theme="light"]) .ek{stroke:#E8E5DE}svg:not([data-theme="light"]) .er{stroke:#FF7B72}svg:not([data-theme="light"]) .eb{stroke:#8EA6FF}svg:not([data-theme="light"]) .ep{stroke:#8EA6FF}svg:not([data-theme="light"]) .hk{fill:#E8E5DE}svg:not([data-theme="light"]) .hr{fill:#FF7B72}svg:not([data-theme="light"]) .hb{fill:#8EA6FF}svg:not([data-theme="light"]) .hp{stroke:#8EA6FF}svg:not([data-theme="light"]) .dot{fill:#8EA6FF}svg:not([data-theme="light"]) .tick{fill:#E8E5DE}svg:not([data-theme="light"]) .life{stroke:#A7AEB7}svg:not([data-theme="light"]) .plate{fill:#08090B}svg:not([data-theme="light"]) .plateb{fill:#1D2025}svg:not([data-theme="light"]) .ink{fill:#E8E5DE}svg:not([data-theme="light"]) .soft{fill:#A7AEB7}svg:not([data-theme="light"]) .hink{fill:#000000}}svg[data-theme="dark"] .bg{fill:#08090B}svg[data-theme="dark"] .sh{fill:#000000}svg[data-theme="dark"] .box{fill:#121417;stroke:#E8E5DE}svg[data-theme="dark"] .hot{fill:#F2D13A;stroke:#E8E5DE}svg[data-theme="dark"] .mut{fill:#0E1013;stroke:#E8E5DE}svg[data-theme="dark"] .band{fill:#1D2025;stroke:#E8E5DE}svg[data-theme="dark"] .note{fill:#121417;stroke:#E8E5DE}svg[data-theme="dark"] .deco{stroke:#E8E5DE}svg[data-theme="dark"] .ek{stroke:#E8E5DE}svg[data-theme="dark"] .er{stroke:#FF7B72}svg[data-theme="dark"] .eb{stroke:#8EA6FF}svg[data-theme="dark"] .ep{stroke:#8EA6FF}svg[data-theme="dark"] .hk{fill:#E8E5DE}svg[data-theme="dark"] .hr{fill:#FF7B72}svg[data-theme="dark"] .hb{fill:#8EA6FF}svg[data-theme="dark"] .hp{stroke:#8EA6FF}svg[data-theme="dark"] .dot{fill:#8EA6FF}svg[data-theme="dark"] .tick{fill:#E8E5DE}svg[data-theme="dark"] .life{stroke:#A7AEB7}svg[data-theme="dark"] .plate{fill:#08090B}svg[data-theme="dark"] .plateb{fill:#1D2025}svg[data-theme="dark"] .ink{fill:#E8E5DE}svg[data-theme="dark"] .soft{fill:#A7AEB7}svg[data-theme="dark"] .hink{fill:#000000}</style>
+<rect class="bg" x="0" y="0" width="677" height="257" rx="6"/>
+<text class="ink tt" x="12" y="24">Its DFA: each accepting state names one pattern</text>
+<g id="graph0" class="graph" transform="translate(8 38) translate(4 206.99)">
+<g id="node1" class="node">
+<ellipse class="box" cx="75.16" cy="-36.4" rx="36.29" ry="36.29"/>
+<text class="ink t" text-anchor="middle" x="75.16" y="-32.7">0137</text>
+</g>
+<g id="node2" class="node">
+<ellipse class="box" cx="199.08" cy="-90.4" rx="32.55" ry="32.55"/>
+<ellipse style="fill:none;stroke-width:2" class="box" cx="199.08" cy="-90.4" rx="36.55" ry="36.55"/>
+<text class="ink t" text-anchor="middle" x="199.08" y="-94.2">247</text>
+<text class="ink t" text-anchor="middle" x="199.08" y="-79.2">a</text>
+</g>
+<g id="edge2" class="edge">
+<path class="ek" d="M108.83,-50.87C123.86,-57.53 141.85,-65.49 157.72,-72.52"/>
+<polygon class="hk" points="156.87,-75.21 165.32,-75.89 159.14,-70.09 156.87,-75.21"/>
+<text class="ink s m" text-anchor="middle" x="137.05" y="-71"> a </text>
+</g>
+<g id="node3" class="node">
+<ellipse class="box" cx="609.46" cy="-78.4" rx="39.69" ry="39.69"/>
+<ellipse style="fill:none;stroke-width:2" class="box" cx="609.46" cy="-78.4" rx="43.7" ry="43.7"/>
+<text class="ink t" text-anchor="middle" x="609.46" y="-82.2">8</text>
+<text class="ink t" text-anchor="middle" x="609.46" y="-67.2">a*b+</text>
+</g>
+<g id="edge3" class="edge">
+<path class="ek" d="M110.57,-27.25C134.85,-21.59 168.22,-15.4 198.08,-15.4 198.08,-15.4 198.08,-15.4 479.33,-15.4 511.48,-15.4 543.98,-31.36 568.34,-47.22"/>
+<polygon class="hk" points="566.78,-49.55 574.99,-51.68 569.9,-44.9 566.78,-49.55"/>
+<text class="ink s m" text-anchor="middle" x="330.21" y="-19"> b </text>
+</g>
+<g id="node4" class="node">
+<ellipse class="box" cx="330.21" cy="-159.4" rx="39.69" ry="39.69"/>
+<ellipse style="fill:none;stroke-width:2" class="box" cx="330.21" cy="-159.4" rx="43.7" ry="43.7"/>
+<text class="ink t" text-anchor="middle" x="330.21" y="-163.2">58</text>
+<text class="ink t" text-anchor="middle" x="330.21" y="-148.2">a*b+</text>
+</g>
+<g id="edge5" class="edge">
+<path class="ek" d="M231.67,-107.28C247.48,-115.72 266.89,-126.1 284.23,-135.36"/>
+<polygon class="hk" points="283.14,-137.95 291.51,-139.26 285.78,-133.02 283.14,-137.95"/>
+<text class="ink s m" text-anchor="middle" x="261.11" y="-130"> b </text>
+</g>
+<g id="node6" class="node">
+<ellipse class="box" cx="407.8" cy="-77.4" rx="18" ry="18"/>
+<text class="ink t" text-anchor="middle" x="407.8" y="-73.7">7</text>
+</g>
+<g id="edge4" class="edge">
+<path class="ek" d="M235.62,-88.16C277.19,-85.55 344.97,-81.29 381.53,-78.99"/>
+<polygon class="hk" points="381.88,-81.77 389.69,-78.47 381.53,-76.18 381.88,-81.77"/>
+<text class="ink s m" text-anchor="middle" x="261.11" y="-90"> a </text>
+</g>
+<g id="edge8" class="edge">
+<path class="ek" d="M596.71,-120.26C596.51,-135.02 600.76,-146.99 609.46,-146.99 616.46,-146.99 620.57,-139.24 621.81,-128.52"/>
+<polygon class="hk" points="624.62,-128.38 622.2,-120.26 619.02,-128.12 624.62,-128.38"/>
+<text class="ink s m" text-anchor="middle" x="609.46" y="-150.59"> b </text>
+</g>
+<g id="node5" class="node">
+<ellipse class="box" cx="478.33" cy="-157.4" rx="32.55" ry="32.55"/>
+<ellipse style="fill:none;stroke-width:2" class="box" cx="478.33" cy="-157.4" rx="36.55" ry="36.55"/>
+<text class="ink t" text-anchor="middle" x="478.33" y="-161.2">68</text>
+<text class="ink t" text-anchor="middle" x="478.33" y="-146.2">abb</text>
+</g>
+<g id="edge9" class="edge">
+<path class="ek" d="M373.86,-158.81C392.65,-158.56 414.7,-158.25 433.6,-158"/>
+<polygon class="hk" points="433.81,-160.79 441.77,-157.88 433.73,-155.19 433.81,-160.79"/>
+<text class="ink s m" text-anchor="middle" x="407.8" y="-162"> b </text>
+</g>
+<g id="edge10" class="edge">
+<path class="ek" d="M509.93,-138.67C526.26,-128.69 546.64,-116.22 564.62,-105.22"/>
+<polygon class="hk" points="566.27,-107.49 571.64,-100.92 563.35,-102.71 566.27,-107.49"/>
+<text class="ink s m" text-anchor="middle" x="540.36" y="-128"> b </text>
+</g>
+<g id="edge7" class="edge">
+<path class="ek" d="M425.83,-77.48C454.71,-77.63 514.38,-77.93 557.68,-78.14"/>
+<polygon class="hk" points="557.82,-80.94 565.83,-78.18 557.85,-75.34 557.82,-80.94"/>
+<text class="ink s m" text-anchor="middle" x="478.33" y="-82"> b </text>
+</g>
+<g id="edge6" class="edge">
+<path class="ek" d="M397.01,-92.38C391.77,-105.91 395.36,-120.4 407.8,-120.4 417.81,-120.4 422.1,-111.01 420.66,-100.3"/>
+<polygon class="hk" points="423.32,-99.42 418.59,-92.38 417.9,-100.83 423.32,-99.42"/>
+<text class="ink s m" text-anchor="middle" x="407.8" y="-124"> a </text>
+</g>
+<g id="node7" class="node">
+<ellipse class="hk" cx="2.88" cy="-36.4" rx="2.88" ry="2.88"/>
+</g>
+<g id="edge1" class="edge">
+<path class="ek" d="M5.91,-36.4C9.96,-36.4 19.62,-36.4 30.44,-36.4"/>
+<polygon class="hk" points="30.45,-39.2 38.45,-36.4 30.45,-33.6 30.45,-39.2"/>
+</g>
+</g>
+</svg>

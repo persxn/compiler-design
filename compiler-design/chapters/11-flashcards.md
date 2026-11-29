@@ -212,7 +212,7 @@ A special eof character at the end of each buffer half, so the scanner tests one
 <details>
 <summary>Answer</summary>
 
-Remove the states that cannot be reached from the start. Left in, an unreachable state can stop real twins from merging, and the count comes out too big (3 instead of 2 in §2.6's example) (§2.6).
+Remove the states that cannot be reached from the start. Left in, an unreachable state is never equivalent to a reachable one, so it survives as an extra state of its own and the count comes out too big (3 instead of 2 in §2.6's example). It never changes how the reachable states group (§2.6).
 
 </details>
 

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 704 552" width="704" height="552" role="img" aria-labelledby="lexer-parser-t lexer-parser-d" data-kind="sequence" data-count="4">
+<title id="lexer-parser-t">The parser asks, the lexer reads, the notebook remembers</title>
+<desc id="lexer-parser-d">Sequence between source, lexer, parser and symbol table, in time order. parser sends getNextToken() to lexer. lexer sends read rate + 1 char to source. lexer sends look up rate to symbol table. symbol table replies to lexer: entry 3. lexer replies to parser: &lt;id,3&gt;. parser sends getNextToken() to lexer. lexer sends read *, peek to source. lexer replies to parser: &lt;*&gt;.</desc>
+<style>.bg{fill:#E6ECF0}.sh{fill:#000000}.box{fill:#FFFFFF;stroke:#000000;stroke-width:2.5}.hot{fill:#FFE600;stroke:#000000;stroke-width:4.5}.mut{fill:#CDD5DC;stroke:#000000;stroke-width:2.5;stroke-dasharray:6 4}.band{fill:#F6F8FA;stroke:#000000;stroke-width:2.5}.note{fill:#FFFFFF;stroke:#000000;stroke-width:1.5}.deco{stroke:#000000;fill:none;stroke-width:2}.ek{stroke:#000000;fill:none;stroke-width:2}.er{stroke:#D92B2B;fill:none;stroke-width:3}.eb{stroke:#1F4BFF;fill:none;stroke-dasharray:7 5;stroke-width:2}.ep{stroke:#1F4BFF;fill:none;stroke-dasharray:7 5;stroke-width:2}.hk{fill:#000000}.hr{fill:#D92B2B}.hb{fill:#1F4BFF}.hp{stroke:#1F4BFF;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:2.5}.dot{fill:#1F4BFF}.tick{fill:#000000}.life{stroke:#3B4651;fill:none;stroke-dasharray:4 5;stroke-width:1.5}.plate{fill:#E6ECF0}.plateb{fill:#F6F8FA}.ink{fill:#000000}.soft{fill:#3B4651}.hink{fill:#000000}.t{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:15px;font-weight:600}.s{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:13px;font-weight:600}.tt{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:17px;font-weight:700}.m{font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace}@media (prefers-color-scheme:dark){svg:not([data-theme="light"]) .bg{fill:#08090B}svg:not([data-theme="light"]) .sh{fill:#000000}svg:not([data-theme="light"]) .box{fill:#121417;stroke:#E8E5DE}svg:not([data-theme="light"]) .hot{fill:#F2D13A;stroke:#E8E5DE}svg:not([data-theme="light"]) .mut{fill:#0E1013;stroke:#E8E5DE}svg:not([data-theme="light"]) .band{fill:#1D2025;stroke:#E8E5DE}svg:not([data-theme="light"]) .note{fill:#121417;stroke:#E8E5DE}svg:not([data-theme="light"]) .deco{stroke:#E8E5DE}svg:not([data-theme="light"]) .ek{stroke:#E8E5DE}svg:not([data-theme="light"]) .er{stroke:#FF7B72}svg:not([data-theme="light"]) .eb{stroke:#8EA6FF}svg:not([data-theme="light"]) .ep{stroke:#8EA6FF}svg:not([data-theme="light"]) .hk{fill:#E8E5DE}svg:not([data-theme="light"]) .hr{fill:#FF7B72}svg:not([data-theme="light"]) .hb{fill:#8EA6FF}svg:not([data-theme="light"]) .hp{stroke:#8EA6FF}svg:not([data-theme="light"]) .dot{fill:#8EA6FF}svg:not([data-theme="light"]) .tick{fill:#E8E5DE}svg:not([data-theme="light"]) .life{stroke:#A7AEB7}svg:not([data-theme="light"]) .plate{fill:#08090B}svg:not([data-theme="light"]) .plateb{fill:#1D2025}svg:not([data-theme="light"]) .ink{fill:#E8E5DE}svg:not([data-theme="light"]) .soft{fill:#A7AEB7}svg:not([data-theme="light"]) .hink{fill:#000000}}svg[data-theme="dark"] .bg{fill:#08090B}svg[data-theme="dark"] .sh{fill:#000000}svg[data-theme="dark"] .box{fill:#121417;stroke:#E8E5DE}svg[data-theme="dark"] .hot{fill:#F2D13A;stroke:#E8E5DE}svg[data-theme="dark"] .mut{fill:#0E1013;stroke:#E8E5DE}svg[data-theme="dark"] .band{fill:#1D2025;stroke:#E8E5DE}svg[data-theme="dark"] .note{fill:#121417;stroke:#E8E5DE}svg[data-theme="dark"] .deco{stroke:#E8E5DE}svg[data-theme="dark"] .ek{stroke:#E8E5DE}svg[data-theme="dark"] .er{stroke:#FF7B72}svg[data-theme="dark"] .eb{stroke:#8EA6FF}svg[data-theme="dark"] .ep{stroke:#8EA6FF}svg[data-theme="dark"] .hk{fill:#E8E5DE}svg[data-theme="dark"] .hr{fill:#FF7B72}svg[data-theme="dark"] .hb{fill:#8EA6FF}svg[data-theme="dark"] .hp{stroke:#8EA6FF}svg[data-theme="dark"] .dot{fill:#8EA6FF}svg[data-theme="dark"] .tick{fill:#E8E5DE}svg[data-theme="dark"] .life{stroke:#A7AEB7}svg[data-theme="dark"] .plate{fill:#08090B}svg[data-theme="dark"] .plateb{fill:#1D2025}svg[data-theme="dark"] .ink{fill:#E8E5DE}svg[data-theme="dark"] .soft{fill:#A7AEB7}svg[data-theme="dark"] .hink{fill:#000000}</style>
+<rect class="bg" data-role="bg" x="0" y="0" width="704" height="552"/>
+<path class="life" data-role="life" d="M72 118L72 515.2"/>
+<path class="life" data-role="life" d="M264 118L264 515.2"/>
+<path class="life" data-role="life" d="M440 118L440 515.2"/>
+<path class="life" data-role="life" d="M600 118L600 515.2"/>
+<rect class="sh" data-role="shadow" data-for="src" x="28" y="68" width="96" height="48"/>
+<rect class="box" data-role="node" data-id="src" x="24" y="64" width="96" height="48"/>
+<rect class="sh" data-role="shadow" data-for="lex" x="228" y="68" width="80" height="48"/>
+<rect class="box" data-role="node" data-id="lex" x="224" y="64" width="80" height="48"/>
+<rect class="sh" data-role="shadow" data-for="par" x="396" y="68" width="96" height="48"/>
+<rect class="box" data-role="node" data-id="par" x="392" y="64" width="96" height="48"/>
+<rect class="sh" data-role="shadow" data-for="sym" x="532" y="68" width="144" height="48"/>
+<rect class="box" data-role="node" data-id="sym" x="528" y="64" width="144" height="48"/>
+<path class="ek" data-role="edge" data-id="e1" data-from="par" data-to="lex" d="M440 162.9L273 162.9"/>
+<path class="hk" data-role="head" data-for="e1" d="M264 162.9L274 157.9L274 167.9Z"/>
+<path class="ek" data-role="edge" data-id="e2" data-from="lex" data-to="src" d="M264 209.8L81 209.8"/>
+<path class="hk" data-role="head" data-for="e2" d="M72 209.8L82 204.8L82 214.8Z"/>
+<path class="ek" data-role="edge" data-id="e3" data-from="lex" data-to="sym" d="M264 256.7L591 256.7"/>
+<path class="hk" data-role="head" data-for="e3" d="M600 256.7L590 261.7L590 251.7Z"/>
+<path class="eb" data-role="edge" data-id="e4" data-from="sym" data-to="lex" d="M600 303.6L273 303.6"/>
+<path class="hb" data-role="head" data-for="e4" d="M264 303.6L274 298.6L274 308.6Z"/>
+<path class="eb" data-role="edge" data-id="e5" data-from="lex" data-to="par" d="M264 350.5L431 350.5"/>
+<path class="hb" data-role="head" data-for="e5" d="M440 350.5L430 355.5L430 345.5Z"/>
+<path class="ek" data-role="edge" data-id="e6" data-from="par" data-to="lex" d="M440 397.4L273 397.4"/>
+<path class="hk" data-role="head" data-for="e6" d="M264 397.4L274 392.4L274 402.4Z"/>
+<path class="ek" data-role="edge" data-id="e7" data-from="lex" data-to="src" d="M264 444.3L81 444.3"/>
+<path class="hk" data-role="head" data-for="e7" d="M72 444.3L82 439.3L82 449.3Z"/>
+<path class="eb" data-role="edge" data-id="e8" data-from="lex" data-to="par" d="M264 491.2L431 491.2"/>
+<path class="hb" data-role="head" data-for="e8" d="M440 491.2L430 496.2L430 486.2Z"/>
+<text class="tt ink" data-role="title" data-id="title"><tspan x="24" y="41">The parser asks, the lexer reads, the notebook remembers</tspan></text>
+<text class="t ink" data-role="label" data-id="src" data-in="src" text-anchor="middle"><tspan x="72" y="93.2">source</tspan></text>
+<text class="t ink" data-role="label" data-id="lex" data-in="lex" text-anchor="middle"><tspan x="264" y="93.2">lexer</tspan></text>
+<text class="t ink" data-role="label" data-id="par" data-in="par" text-anchor="middle"><tspan x="440" y="93.2">parser</tspan></text>
+<text class="t ink" data-role="label" data-id="sym" data-in="sym" text-anchor="middle"><tspan x="600" y="93.2">symbol table</tspan></text>
+<rect class="plate" data-role="plate" data-for="e1" x="285.2" y="138" width="133.6" height="20.9"/>
+<text class="s ink" data-role="label" data-id="e1" text-anchor="middle"><tspan x="352" y="153"><tspan class="m">getNextToken()</tspan></tspan></text>
+<rect class="plate" data-role="plate" data-for="e2" x="95.4" y="184.9" width="145.2" height="20.9"/>
+<text class="s ink" data-role="label" data-id="e2" text-anchor="middle"><tspan x="168" y="199.9">read <tspan class="m">rate</tspan> + 1 char</tspan></text>
+<rect class="plate" data-role="plate" data-for="e3" x="381" y="231.8" width="102" height="20.9"/>
+<text class="s ink" data-role="label" data-id="e3" text-anchor="middle"><tspan x="432" y="246.8">look up <tspan class="m">rate</tspan></tspan></text>
+<rect class="plate" data-role="plate" data-for="e4" x="401.6" y="278.7" width="60.8" height="20.9"/>
+<text class="s ink" data-role="label" data-id="e4" text-anchor="middle"><tspan x="432" y="293.7">entry 3</tspan></text>
+<rect class="plate" data-role="plate" data-for="e5" x="321.1" y="325.6" width="61.8" height="20.9"/>
+<text class="s ink" data-role="label" data-id="e5" text-anchor="middle"><tspan x="352" y="340.6"><tspan class="m">&lt;id,3&gt;</tspan></tspan></text>
+<rect class="plate" data-role="plate" data-for="e6" x="285.2" y="372.5" width="133.6" height="20.9"/>
+<text class="s ink" data-role="label" data-id="e6" text-anchor="middle"><tspan x="352" y="387.5"><tspan class="m">getNextToken()</tspan></tspan></text>
+<rect class="plate" data-role="plate" data-for="e7" x="118.3" y="419.4" width="99.5" height="20.9"/>
+<text class="s ink" data-role="label" data-id="e7" text-anchor="middle"><tspan x="168" y="434.4">read <tspan class="m">*</tspan>, peek</tspan></text>
+<rect class="plate" data-role="plate" data-for="e8" x="334.5" y="466.3" width="34.9" height="20.9"/>
+<text class="s ink" data-role="label" data-id="e8" text-anchor="middle"><tspan x="352" y="481.3"><tspan class="m">&lt;*&gt;</tspan></tspan></text>
+</svg>

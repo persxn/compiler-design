@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 382 188" width="382" height="188" role="img" aria-labelledby="min-abb-t min-abb-d" data-kind="fsm" data-count="4">
+<title id="min-abb-t">Minimal DFA for (a|b)*abb</title>
+<desc id="min-abb-d">State diagram, left to right. Start state AC. Accepting: E. AC goes to itself on b. AC goes to B on a. B goes to itself on a. B goes to D on b. D goes to B on a. D goes to E on b. E goes to B on a. E goes to AC on b.</desc>
+<style>.bg{fill:#E6ECF0}.sh{fill:#000000}.box{fill:#FFFFFF;stroke:#000000;stroke-width:2.5}.hot{fill:#FFE600;stroke:#000000;stroke-width:4.5}.mut{fill:#CDD5DC;stroke:#000000;stroke-width:2.5;stroke-dasharray:6 4}.band{fill:#F6F8FA;stroke:#000000;stroke-width:2.5}.note{fill:#FFFFFF;stroke:#000000;stroke-width:1.5}.deco{stroke:#000000;fill:none;stroke-width:2}.ek{stroke:#000000;fill:none;stroke-width:2}.er{stroke:#D92B2B;fill:none;stroke-width:3}.eb{stroke:#1F4BFF;fill:none;stroke-dasharray:7 5;stroke-width:2}.ep{stroke:#1F4BFF;fill:none;stroke-dasharray:7 5;stroke-width:2}.hk{fill:#000000}.hr{fill:#D92B2B}.hb{fill:#1F4BFF}.hp{stroke:#1F4BFF;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:2.5}.dot{fill:#1F4BFF}.tick{fill:#000000}.life{stroke:#3B4651;fill:none;stroke-dasharray:4 5;stroke-width:1.5}.plate{fill:#E6ECF0}.plateb{fill:#F6F8FA}.ink{fill:#000000}.soft{fill:#3B4651}.hink{fill:#000000}.t{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:15px;font-weight:600}.s{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:13px;font-weight:600}.tt{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:17px;font-weight:700}.m{font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace}@media (prefers-color-scheme:dark){svg:not([data-theme="light"]) .bg{fill:#08090B}svg:not([data-theme="light"]) .sh{fill:#000000}svg:not([data-theme="light"]) .box{fill:#121417;stroke:#E8E5DE}svg:not([data-theme="light"]) .hot{fill:#F2D13A;stroke:#E8E5DE}svg:not([data-theme="light"]) .mut{fill:#0E1013;stroke:#E8E5DE}svg:not([data-theme="light"]) .band{fill:#1D2025;stroke:#E8E5DE}svg:not([data-theme="light"]) .note{fill:#121417;stroke:#E8E5DE}svg:not([data-theme="light"]) .deco{stroke:#E8E5DE}svg:not([data-theme="light"]) .ek{stroke:#E8E5DE}svg:not([data-theme="light"]) .er{stroke:#FF7B72}svg:not([data-theme="light"]) .eb{stroke:#8EA6FF}svg:not([data-theme="light"]) .ep{stroke:#8EA6FF}svg:not([data-theme="light"]) .hk{fill:#E8E5DE}svg:not([data-theme="light"]) .hr{fill:#FF7B72}svg:not([data-theme="light"]) .hb{fill:#8EA6FF}svg:not([data-theme="light"]) .hp{stroke:#8EA6FF}svg:not([data-theme="light"]) .dot{fill:#8EA6FF}svg:not([data-theme="light"]) .tick{fill:#E8E5DE}svg:not([data-theme="light"]) .life{stroke:#A7AEB7}svg:not([data-theme="light"]) .plate{fill:#08090B}svg:not([data-theme="light"]) .plateb{fill:#1D2025}svg:not([data-theme="light"]) .ink{fill:#E8E5DE}svg:not([data-theme="light"]) .soft{fill:#A7AEB7}svg:not([data-theme="light"]) .hink{fill:#000000}}svg[data-theme="dark"] .bg{fill:#08090B}svg[data-theme="dark"] .sh{fill:#000000}svg[data-theme="dark"] .box{fill:#121417;stroke:#E8E5DE}svg[data-theme="dark"] .hot{fill:#F2D13A;stroke:#E8E5DE}svg[data-theme="dark"] .mut{fill:#0E1013;stroke:#E8E5DE}svg[data-theme="dark"] .band{fill:#1D2025;stroke:#E8E5DE}svg[data-theme="dark"] .note{fill:#121417;stroke:#E8E5DE}svg[data-theme="dark"] .deco{stroke:#E8E5DE}svg[data-theme="dark"] .ek{stroke:#E8E5DE}svg[data-theme="dark"] .er{stroke:#FF7B72}svg[data-theme="dark"] .eb{stroke:#8EA6FF}svg[data-theme="dark"] .ep{stroke:#8EA6FF}svg[data-theme="dark"] .hk{fill:#E8E5DE}svg[data-theme="dark"] .hr{fill:#FF7B72}svg[data-theme="dark"] .hb{fill:#8EA6FF}svg[data-theme="dark"] .hp{stroke:#8EA6FF}svg[data-theme="dark"] .dot{fill:#8EA6FF}svg[data-theme="dark"] .tick{fill:#E8E5DE}svg[data-theme="dark"] .life{stroke:#A7AEB7}svg[data-theme="dark"] .plate{fill:#08090B}svg[data-theme="dark"] .plateb{fill:#1D2025}svg[data-theme="dark"] .ink{fill:#E8E5DE}svg[data-theme="dark"] .soft{fill:#A7AEB7}svg[data-theme="dark"] .hink{fill:#000000}</style>
+<rect class="bg" x="0" y="0" width="382" height="188" rx="6"/>
+<text class="ink tt" x="12" y="24">Minimal DFA for (a|b)*abb</text>
+<g id="graph0" class="graph" transform="translate(8 38) translate(4 137.7)">
+<g id="node1" class="node">
+<ellipse class="box" cx="63.46" cy="-24.7" rx="24.9" ry="24.9"/>
+<text class="ink t" text-anchor="middle" x="63.46" y="-21">AC</text>
+</g>
+<g id="edge2" class="edge">
+<path class="ek" d="M56.34,-48.48C54.95,-61.93 57.32,-74.4 63.46,-74.4 68.3,-74.4 70.79,-66.64 70.95,-56.75"/>
+<polygon class="hk" points="73.73,-56.34 70.57,-48.48 68.14,-56.59 73.73,-56.34"/>
+<text class="ink s m" text-anchor="middle" x="63.46" y="-78"> b </text>
+</g>
+<g id="node3" class="node">
+<ellipse class="box" cx="157.16" cy="-76.7" rx="18" ry="18"/>
+<text class="ink t" text-anchor="middle" x="157.16" y="-73">B</text>
+</g>
+<g id="edge3" class="edge">
+<path class="ek" d="M85.27,-36.5C99.75,-44.71 119.06,-55.66 133.86,-64.06"/>
+<polygon class="hk" points="132.8,-66.67 141.14,-68.18 135.57,-61.8 132.8,-66.67"/>
+<text class="ink s m" text-anchor="middle" x="113.66" y="-60.3"> a </text>
+</g>
+<g id="node2" class="node">
+<ellipse class="box" cx="335.55" cy="-59.7" rx="18" ry="18"/>
+<ellipse style="fill:none;stroke-width:2" class="box" cx="335.55" cy="-59.7" rx="22" ry="22"/>
+<text class="ink t" text-anchor="middle" x="335.55" y="-56">E</text>
+</g>
+<g id="edge9" class="edge">
+<path class="ek" d="M315.84,-49.84C301.62,-42.79 281.36,-33.71 262.55,-28.7 205.45,-13.49 135.79,-16.89 96.13,-20.77"/>
+<polygon class="hk" points="95.81,-17.99 88.14,-21.6 96.38,-23.56 95.81,-17.99"/>
+<text class="ink s m" text-anchor="middle" x="200.66" y="-23.3"> b </text>
+</g>
+<g id="edge8" class="edge">
+<path class="ek" d="M316.39,-70.6C302.28,-78.29 281.92,-87.73 262.55,-90.7 231.18,-95.51 222.25,-96.06 191.16,-89.7 187.83,-89.02 184.41,-88.03 181.08,-86.89"/>
+<polygon class="hk" points="182.07,-84.27 173.59,-84.06 180.09,-89.51 182.07,-84.27"/>
+<text class="ink s m" text-anchor="middle" x="244.35" y="-97.3"> a </text>
+</g>
+<g id="edge4" class="edge">
+<path class="ek" d="M150.3,-93.47C147.73,-106.45 150.02,-119.7 157.16,-119.7 162.79,-119.7 165.4,-111.45 164.99,-101.59"/>
+<polygon class="hk" points="167.75,-101.08 164.01,-93.47 162.19,-101.75 167.75,-101.08"/>
+<text class="ink s m" text-anchor="middle" x="157.16" y="-123.3"> a </text>
+</g>
+<g id="node4" class="node">
+<ellipse class="box" cx="244.35" cy="-59.7" rx="18.4" ry="18.4"/>
+<text class="ink t" text-anchor="middle" x="244.35" y="-56">D</text>
+</g>
+<g id="edge5" class="edge">
+<path class="ek" d="M174.99,-73.34C187.28,-70.89 204.15,-67.52 218.06,-64.75"/>
+<polygon class="hk" points="218.97,-67.42 226.26,-63.11 217.87,-61.93 218.97,-67.42"/>
+<text class="ink s m" text-anchor="middle" x="200.66" y="-73.3"> b </text>
+</g>
+<g id="edge7" class="edge">
+<path class="ek" d="M262.98,-59.7C275,-59.7 291.22,-59.7 305.17,-59.7"/>
+<polygon class="hk" points="305.51,-62.5 313.51,-59.7 305.51,-56.9 305.51,-62.5"/>
+<text class="ink s m" text-anchor="middle" x="288.05" y="-63.3"> b </text>
+</g>
+<g id="edge6" class="edge">
+<path class="ek" d="M228.44,-50.7C217.83,-45.5 203.37,-40.86 191.16,-45.7 184.99,-48.14 179.3,-52.34 174.45,-56.87"/>
+<polygon class="hk" points="172.36,-55.01 168.78,-62.69 176.37,-58.92 172.36,-55.01"/>
+<text class="ink s m" text-anchor="middle" x="200.66" y="-49.3"> a </text>
+</g>
+<g id="node5" class="node">
+<ellipse class="hk" cx="2.88" cy="-24.7" rx="2.88" ry="2.88"/>
+</g>
+<g id="edge1" class="edge">
+<path class="ek" d="M5.83,-24.7C9.94,-24.7 20,-24.7 30.52,-24.7"/>
+<polygon class="hk" points="30.56,-27.5 38.56,-24.7 30.56,-21.9 30.56,-27.5"/>
+</g>
+</g>
+</svg>
