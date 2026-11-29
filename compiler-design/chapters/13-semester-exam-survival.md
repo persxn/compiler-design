@@ -566,7 +566,7 @@ Explain one lookahead: in I0, `C → ·c C` gets c/d because it comes from `[S �
 
 **Goals.** Report errors clearly and accurately, recover quickly enough to find later errors, and add little cost to correct programs.
 
-**Strategies** (§1.4, §3.6).
+**Strategies** (§1.4, §3.6, §4.7).
 
 1. *Panic mode*: on an error, discard input symbols until a **synchronizing token** (such as `;` or `}`) is found. Simple, never loops, but may skip a lot of input. In `x = a + * b; y = 2;` the parser skips to the `;` and parses `y = 2;` normally.
 2. *Phrase level*: make a local correction to the remaining input: insert a missing `;`, replace a `,` by a `;`, delete an extra `)`. Risk: an insertion that loops forever.
@@ -605,7 +605,7 @@ A' → c A' | a d A' | ε
 
 **Operator grammar.** No production body is ε and no body has two adjacent nonterminals. Such grammars describe expressions and can be parsed using precedence relations between terminals only (§4.7).
 
-**Relations** between terminals a and b: a ⋖ b (a yields precedence to b: b's handle starts later), a ≐ b (same precedence: part of the same handle), a ⋗ b (a takes precedence: the handle ends at a). `$` ⋖ everything and everything ⋗ `$`.
+**Relations** between terminals a and b: a ⋖ b (a yields precedence to b: b's handle starts later), a ≐ b (same precedence: part of the same handle), a ⋗ b (a takes precedence: the handle ends at a). `$` ⋖ everything and everything ⋗ `$`. (§4.7 computes the same relations from the grammar with LEADING and TRAILING, and gives the pop rule and precedence functions.)
 
 **Table** for id, +, * (with * higher than +, both left associative):
 

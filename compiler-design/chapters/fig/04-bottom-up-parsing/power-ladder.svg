@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 696 640" width="696" height="640" role="img" aria-labelledby="power-ladder-t power-ladder-d" data-kind="layers" data-count="10">
+<title id="power-ladder-t">Grammar classes: each band holds every band below it</title>
+<desc id="power-ladder-d">Layers, top to bottom. Ambiguous: no LR(k), no LL(k) (conflicts in every table) holds E → E + E | id and if-then-else. LR(1), not LALR(1) (LALR merge makes r/r) holds Ex. 4.58 and §4.6's LL(1) one. LALR(1), not SLR(1) (FOLLOW too wide) holds pointer grammar and S → AaAb | BbBa (LL(1)). SLR(1), not LR(0) (needs one lookahead) holds E/T/F and E → T E' form (LL(1)). LR(0) (no lookahead needed) holds CC grammar and postfix S → S S + | ...</desc>
+<style>.bg{fill:#E6ECF0}.sh{fill:#000000}.box{fill:#FFFFFF;stroke:#000000;stroke-width:2.5}.hot{fill:#FFE600;stroke:#000000;stroke-width:4.5}.mut{fill:#CDD5DC;stroke:#000000;stroke-width:2.5;stroke-dasharray:6 4}.band{fill:#F6F8FA;stroke:#000000;stroke-width:2.5}.note{fill:#FFFFFF;stroke:#000000;stroke-width:1.5}.deco{stroke:#000000;fill:none;stroke-width:2}.ek{stroke:#000000;fill:none;stroke-width:2}.er{stroke:#D92B2B;fill:none;stroke-width:3}.eb{stroke:#1F4BFF;fill:none;stroke-dasharray:7 5;stroke-width:2}.ep{stroke:#1F4BFF;fill:none;stroke-dasharray:7 5;stroke-width:2}.hk{fill:#000000}.hr{fill:#D92B2B}.hb{fill:#1F4BFF}.hp{stroke:#1F4BFF;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:2.5}.dot{fill:#1F4BFF}.tick{fill:#000000}.life{stroke:#3B4651;fill:none;stroke-dasharray:4 5;stroke-width:1.5}.plate{fill:#E6ECF0}.plateb{fill:#F6F8FA}.ink{fill:#000000}.soft{fill:#3B4651}.hink{fill:#000000}.t{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:15px;font-weight:600}.s{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:13px;font-weight:600}.tt{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:17px;font-weight:700}.m{font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace}@media (prefers-color-scheme:dark){svg:not([data-theme="light"]) .bg{fill:#08090B}svg:not([data-theme="light"]) .sh{fill:#000000}svg:not([data-theme="light"]) .box{fill:#121417;stroke:#E8E5DE}svg:not([data-theme="light"]) .hot{fill:#F2D13A;stroke:#E8E5DE}svg:not([data-theme="light"]) .mut{fill:#0E1013;stroke:#E8E5DE}svg:not([data-theme="light"]) .band{fill:#1D2025;stroke:#E8E5DE}svg:not([data-theme="light"]) .note{fill:#121417;stroke:#E8E5DE}svg:not([data-theme="light"]) .deco{stroke:#E8E5DE}svg:not([data-theme="light"]) .ek{stroke:#E8E5DE}svg:not([data-theme="light"]) .er{stroke:#FF7B72}svg:not([data-theme="light"]) .eb{stroke:#8EA6FF}svg:not([data-theme="light"]) .ep{stroke:#8EA6FF}svg:not([data-theme="light"]) .hk{fill:#E8E5DE}svg:not([data-theme="light"]) .hr{fill:#FF7B72}svg:not([data-theme="light"]) .hb{fill:#8EA6FF}svg:not([data-theme="light"]) .hp{stroke:#8EA6FF}svg:not([data-theme="light"]) .dot{fill:#8EA6FF}svg:not([data-theme="light"]) .tick{fill:#E8E5DE}svg:not([data-theme="light"]) .life{stroke:#A7AEB7}svg:not([data-theme="light"]) .plate{fill:#08090B}svg:not([data-theme="light"]) .plateb{fill:#1D2025}svg:not([data-theme="light"]) .ink{fill:#E8E5DE}svg:not([data-theme="light"]) .soft{fill:#A7AEB7}svg:not([data-theme="light"]) .hink{fill:#000000}}svg[data-theme="dark"] .bg{fill:#08090B}svg[data-theme="dark"] .sh{fill:#000000}svg[data-theme="dark"] .box{fill:#121417;stroke:#E8E5DE}svg[data-theme="dark"] .hot{fill:#F2D13A;stroke:#E8E5DE}svg[data-theme="dark"] .mut{fill:#0E1013;stroke:#E8E5DE}svg[data-theme="dark"] .band{fill:#1D2025;stroke:#E8E5DE}svg[data-theme="dark"] .note{fill:#121417;stroke:#E8E5DE}svg[data-theme="dark"] .deco{stroke:#E8E5DE}svg[data-theme="dark"] .ek{stroke:#E8E5DE}svg[data-theme="dark"] .er{stroke:#FF7B72}svg[data-theme="dark"] .eb{stroke:#8EA6FF}svg[data-theme="dark"] .ep{stroke:#8EA6FF}svg[data-theme="dark"] .hk{fill:#E8E5DE}svg[data-theme="dark"] .hr{fill:#FF7B72}svg[data-theme="dark"] .hb{fill:#8EA6FF}svg[data-theme="dark"] .hp{stroke:#8EA6FF}svg[data-theme="dark"] .dot{fill:#8EA6FF}svg[data-theme="dark"] .tick{fill:#E8E5DE}svg[data-theme="dark"] .life{stroke:#A7AEB7}svg[data-theme="dark"] .plate{fill:#08090B}svg[data-theme="dark"] .plateb{fill:#1D2025}svg[data-theme="dark"] .ink{fill:#E8E5DE}svg[data-theme="dark"] .soft{fill:#A7AEB7}svg[data-theme="dark"] .hink{fill:#000000}</style>
+<rect class="bg" data-role="bg" x="0" y="0" width="696" height="640"/>
+<rect class="sh" data-role="shadow" data-for="amb" x="28" y="68" width="528" height="96"/>
+<rect class="band" data-role="band" data-id="amb" x="24" y="64" width="528" height="96"/>
+<rect class="sh" data-role="shadow" data-for="lr1" x="28" y="180" width="528" height="96"/>
+<rect class="band" data-role="band" data-id="lr1" x="24" y="176" width="528" height="96"/>
+<rect class="sh" data-role="shadow" data-for="lalr" x="28" y="292" width="528" height="96"/>
+<rect class="band" data-role="band" data-id="lalr" x="24" y="288" width="528" height="96"/>
+<rect class="sh" data-role="shadow" data-for="slr" x="28" y="404" width="528" height="96"/>
+<rect class="band" data-role="band" data-id="slr" x="24" y="400" width="528" height="96"/>
+<rect class="sh" data-role="shadow" data-for="lr0" x="28" y="516" width="528" height="96"/>
+<rect class="band" data-role="band" data-id="lr0" x="24" y="512" width="528" height="96"/>
+<rect class="sh" data-role="shadow" data-for="a1" x="196" y="82" width="160" height="64"/>
+<rect class="box" data-role="node" data-id="a1" x="192" y="78" width="160" height="64"/>
+<rect class="sh" data-role="shadow" data-for="a2" x="388" y="82" width="144" height="64"/>
+<rect class="box" data-role="node" data-id="a2" x="384" y="78" width="144" height="64"/>
+<rect class="sh" data-role="shadow" data-for="c1" x="220" y="194" width="112" height="64"/>
+<rect class="box" data-role="node" data-id="c1" x="216" y="190" width="112" height="64"/>
+<rect class="sh" data-role="shadow" data-for="c2" x="364" y="194" width="144" height="64"/>
+<rect class="box" data-role="node" data-id="c2" x="360" y="190" width="144" height="64"/>
+<rect class="sh" data-role="shadow" data-for="p1" x="220" y="306" width="112" height="64"/>
+<rect class="box" data-role="node" data-id="p1" x="216" y="302" width="112" height="64"/>
+<rect class="sh" data-role="shadow" data-for="p2" x="364" y="306" width="144" height="64"/>
+<rect class="box" data-role="node" data-id="p2" x="360" y="302" width="144" height="64"/>
+<rect class="sh" data-role="shadow" data-for="e1" x="228" y="418" width="80" height="64"/>
+<rect class="box" data-role="node" data-id="e1" x="224" y="414" width="80" height="64"/>
+<rect class="sh" data-role="shadow" data-for="e2" x="340" y="418" width="160" height="64"/>
+<rect class="box" data-role="node" data-id="e2" x="336" y="414" width="160" height="64"/>
+<rect class="sh" data-role="shadow" data-for="z1" x="196" y="530" width="144" height="64"/>
+<rect class="box" data-role="node" data-id="z1" x="192" y="526" width="144" height="64"/>
+<rect class="sh" data-role="shadow" data-for="z2" x="372" y="530" width="160" height="64"/>
+<rect class="box" data-role="node" data-id="z2" x="368" y="526" width="160" height="64"/>
+<text class="tt ink" data-role="title" data-id="title"><tspan x="24" y="41">Grammar classes: each band holds every band below it</tspan></text>
+<text class="t ink" data-role="label" data-id="amb" data-in="amb"><tspan x="40" y="97.8">Ambiguous:</tspan><tspan x="40" y="117.2">no LR(k), no</tspan><tspan x="40" y="136.8">LL(k)</tspan></text>
+<text class="s soft" data-role="label" data-id="amb:side"><tspan x="568" y="108.1">conflicts in</tspan><tspan x="568" y="125">every table</tspan></text>
+<text class="t ink" data-role="label" data-id="a1" data-in="a1" text-anchor="middle"><tspan x="272" y="105.5"><tspan class="m">E → E + E |</tspan></tspan><tspan x="272" y="125"><tspan class="m">id</tspan></tspan></text>
+<text class="t ink" data-role="label" data-id="a2" data-in="a2" text-anchor="middle"><tspan x="456" y="115.2">if-then-else</tspan></text>
+<text class="t ink" data-role="label" data-id="lr1" data-in="lr1"><tspan x="40" y="219.5">LR(1), not</tspan><tspan x="40" y="239">LALR(1)</tspan></text>
+<text class="s soft" data-role="label" data-id="lr1:side"><tspan x="568" y="220.1">LALR merge</tspan><tspan x="568" y="237">makes r/r</tspan></text>
+<text class="t ink" data-role="label" data-id="c1" data-in="c1" text-anchor="middle"><tspan x="272" y="227.2">Ex. 4.58</tspan></text>
+<text class="t ink" data-role="label" data-id="c2" data-in="c2" text-anchor="middle"><tspan x="432" y="217.5">§4.6's LL(1)</tspan><tspan x="432" y="237">one</tspan></text>
+<text class="t ink" data-role="label" data-id="lalr" data-in="lalr"><tspan x="40" y="331.5">LALR(1), not</tspan><tspan x="40" y="351">SLR(1)</tspan></text>
+<text class="s soft" data-role="label" data-id="lalr:side"><tspan x="568" y="332.1">FOLLOW too</tspan><tspan x="568" y="349">wide</tspan></text>
+<text class="t ink" data-role="label" data-id="p1" data-in="p1" text-anchor="middle"><tspan x="272" y="329.5">pointer</tspan><tspan x="272" y="349">grammar</tspan></text>
+<text class="t ink" data-role="label" data-id="p2" data-in="p2" text-anchor="middle"><tspan x="432" y="329.5"><tspan class="m">S → AaAb |</tspan></tspan><tspan x="432" y="349"><tspan class="m">BbBa</tspan> (LL(1))</tspan></text>
+<text class="t ink" data-role="label" data-id="slr" data-in="slr"><tspan x="40" y="443.5">SLR(1), not</tspan><tspan x="40" y="463">LR(0)</tspan></text>
+<text class="s soft" data-role="label" data-id="slr:side"><tspan x="568" y="444.1">needs one</tspan><tspan x="568" y="461">lookahead</tspan></text>
+<text class="t ink" data-role="label" data-id="e1" data-in="e1" text-anchor="middle"><tspan x="264" y="451.2">E/T/F</tspan></text>
+<text class="t ink" data-role="label" data-id="e2" data-in="e2" text-anchor="middle"><tspan x="416" y="441.5"><tspan class="m">E → T E'</tspan> form</tspan><tspan x="416" y="461">(LL(1))</tspan></text>
+<text class="t ink" data-role="label" data-id="lr0" data-in="lr0"><tspan x="40" y="565.2">LR(0)</tspan></text>
+<text class="s soft" data-role="label" data-id="lr0:side"><tspan x="568" y="556.1">no lookahead</tspan><tspan x="568" y="573">needed</tspan></text>
+<text class="t ink" data-role="label" data-id="z1" data-in="z1" text-anchor="middle"><tspan x="264" y="563.2">CC grammar</tspan></text>
+<text class="t ink" data-role="label" data-id="z2" data-in="z2" text-anchor="middle"><tspan x="448" y="553.5">postfix <tspan class="m">S → S</tspan></tspan><tspan x="448" y="573"><tspan class="m">S + | ...</tspan></tspan></text>
+</svg>

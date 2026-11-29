@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 728" width="384" height="728" role="img" aria-labelledby="panic-mode-t panic-mode-d" data-kind="memory" data-count="13">
+<title id="panic-mode-t">Panic mode on id + * id with A = E</title>
+<desc id="panic-mode-d">Memory. 1. error: ACTION[6, *] is blank. It holds stack and input. stack holds 0, 1:E and 6:+. stack[1] is highlighted. stack[2] is highlighted. input holds *, id and $. input[0] is highlighted. 2. pop to state 0 (GOTO on E). It holds kept and skip. kept holds 0. skip holds *, id and $. skip[0] is greyed out. skip[1] is greyed out. 3. push GOTO[0, E] = 1 and go on. It holds pushed and left. pushed holds 0 and 1:E. pushed[1] is highlighted. left holds $.</desc>
+<style>.bg{fill:#E6ECF0}.sh{fill:#000000}.box{fill:#FFFFFF;stroke:#000000;stroke-width:2.5}.hot{fill:#FFE600;stroke:#000000;stroke-width:4.5}.mut{fill:#CDD5DC;stroke:#000000;stroke-width:2.5;stroke-dasharray:6 4}.band{fill:#F6F8FA;stroke:#000000;stroke-width:2.5}.note{fill:#FFFFFF;stroke:#000000;stroke-width:1.5}.deco{stroke:#000000;fill:none;stroke-width:2}.ek{stroke:#000000;fill:none;stroke-width:2}.er{stroke:#D92B2B;fill:none;stroke-width:3}.eb{stroke:#1F4BFF;fill:none;stroke-dasharray:7 5;stroke-width:2}.ep{stroke:#1F4BFF;fill:none;stroke-dasharray:7 5;stroke-width:2}.hk{fill:#000000}.hr{fill:#D92B2B}.hb{fill:#1F4BFF}.hp{stroke:#1F4BFF;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:2.5}.dot{fill:#1F4BFF}.tick{fill:#000000}.life{stroke:#3B4651;fill:none;stroke-dasharray:4 5;stroke-width:1.5}.plate{fill:#E6ECF0}.plateb{fill:#F6F8FA}.ink{fill:#000000}.soft{fill:#3B4651}.hink{fill:#000000}.t{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:15px;font-weight:600}.s{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:13px;font-weight:600}.tt{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:17px;font-weight:700}.m{font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace}@media (prefers-color-scheme:dark){svg:not([data-theme="light"]) .bg{fill:#08090B}svg:not([data-theme="light"]) .sh{fill:#000000}svg:not([data-theme="light"]) .box{fill:#121417;stroke:#E8E5DE}svg:not([data-theme="light"]) .hot{fill:#F2D13A;stroke:#E8E5DE}svg:not([data-theme="light"]) .mut{fill:#0E1013;stroke:#E8E5DE}svg:not([data-theme="light"]) .band{fill:#1D2025;stroke:#E8E5DE}svg:not([data-theme="light"]) .note{fill:#121417;stroke:#E8E5DE}svg:not([data-theme="light"]) .deco{stroke:#E8E5DE}svg:not([data-theme="light"]) .ek{stroke:#E8E5DE}svg:not([data-theme="light"]) .er{stroke:#FF7B72}svg:not([data-theme="light"]) .eb{stroke:#8EA6FF}svg:not([data-theme="light"]) .ep{stroke:#8EA6FF}svg:not([data-theme="light"]) .hk{fill:#E8E5DE}svg:not([data-theme="light"]) .hr{fill:#FF7B72}svg:not([data-theme="light"]) .hb{fill:#8EA6FF}svg:not([data-theme="light"]) .hp{stroke:#8EA6FF}svg:not([data-theme="light"]) .dot{fill:#8EA6FF}svg:not([data-theme="light"]) .tick{fill:#E8E5DE}svg:not([data-theme="light"]) .life{stroke:#A7AEB7}svg:not([data-theme="light"]) .plate{fill:#08090B}svg:not([data-theme="light"]) .plateb{fill:#1D2025}svg:not([data-theme="light"]) .ink{fill:#E8E5DE}svg:not([data-theme="light"]) .soft{fill:#A7AEB7}svg:not([data-theme="light"]) .hink{fill:#000000}}svg[data-theme="dark"] .bg{fill:#08090B}svg[data-theme="dark"] .sh{fill:#000000}svg[data-theme="dark"] .box{fill:#121417;stroke:#E8E5DE}svg[data-theme="dark"] .hot{fill:#F2D13A;stroke:#E8E5DE}svg[data-theme="dark"] .mut{fill:#0E1013;stroke:#E8E5DE}svg[data-theme="dark"] .band{fill:#1D2025;stroke:#E8E5DE}svg[data-theme="dark"] .note{fill:#121417;stroke:#E8E5DE}svg[data-theme="dark"] .deco{stroke:#E8E5DE}svg[data-theme="dark"] .ek{stroke:#E8E5DE}svg[data-theme="dark"] .er{stroke:#FF7B72}svg[data-theme="dark"] .eb{stroke:#8EA6FF}svg[data-theme="dark"] .ep{stroke:#8EA6FF}svg[data-theme="dark"] .hk{fill:#E8E5DE}svg[data-theme="dark"] .hr{fill:#FF7B72}svg[data-theme="dark"] .hb{fill:#8EA6FF}svg[data-theme="dark"] .hp{stroke:#8EA6FF}svg[data-theme="dark"] .dot{fill:#8EA6FF}svg[data-theme="dark"] .tick{fill:#E8E5DE}svg[data-theme="dark"] .life{stroke:#A7AEB7}svg[data-theme="dark"] .plate{fill:#08090B}svg[data-theme="dark"] .plateb{fill:#1D2025}svg[data-theme="dark"] .ink{fill:#E8E5DE}svg[data-theme="dark"] .soft{fill:#A7AEB7}svg[data-theme="dark"] .hink{fill:#000000}</style>
+<rect class="bg" data-role="bg" x="0" y="0" width="384" height="728"/>
+<rect class="sh" data-role="shadow" data-for="f3" x="44" y="508" width="304" height="192"/>
+<rect class="band" data-role="band" data-id="f3" x="40" y="504" width="304" height="192"/>
+<rect class="sh" data-role="shadow" data-for="f2" x="44" y="288" width="304" height="192"/>
+<rect class="band" data-role="band" data-id="f2" x="40" y="284" width="304" height="192"/>
+<rect class="sh" data-role="shadow" data-for="f1" x="44" y="68" width="304" height="192"/>
+<rect class="band" data-role="band" data-id="f1" x="40" y="64" width="304" height="192"/>
+<rect class="sh" data-role="shadow" data-for="stack[0]" x="140" y="100" width="64" height="48"/>
+<rect class="box" data-role="cell" data-id="stack[0]" x="136" y="96" width="64" height="48"/>
+<rect class="sh" data-role="shadow" data-for="stack[1]" x="204" y="100" width="64" height="48"/>
+<rect class="hot" data-role="cell" data-id="stack[1]" x="200" y="96" width="64" height="48"/>
+<rect class="sh" data-role="shadow" data-for="stack[2]" x="268" y="100" width="64" height="48"/>
+<rect class="hot" data-role="cell" data-id="stack[2]" x="264" y="96" width="64" height="48"/>
+<rect class="sh" data-role="shadow" data-for="input[0]" x="140" y="192" width="64" height="48"/>
+<rect class="hot" data-role="cell" data-id="input[0]" x="136" y="188" width="64" height="48"/>
+<rect class="sh" data-role="shadow" data-for="input[1]" x="204" y="192" width="64" height="48"/>
+<rect class="box" data-role="cell" data-id="input[1]" x="200" y="188" width="64" height="48"/>
+<rect class="sh" data-role="shadow" data-for="input[2]" x="268" y="192" width="64" height="48"/>
+<rect class="box" data-role="cell" data-id="input[2]" x="264" y="188" width="64" height="48"/>
+<rect class="sh" data-role="shadow" data-for="kept[0]" x="196" y="320" width="64" height="48"/>
+<rect class="box" data-role="cell" data-id="kept[0]" x="192" y="316" width="64" height="48"/>
+<rect class="sh" data-role="shadow" data-for="skip[0]" x="132" y="412" width="64" height="48"/>
+<rect class="mut" data-role="cell" data-id="skip[0]" x="128" y="408" width="64" height="48"/>
+<rect class="sh" data-role="shadow" data-for="skip[1]" x="196" y="412" width="64" height="48"/>
+<rect class="mut" data-role="cell" data-id="skip[1]" x="192" y="408" width="64" height="48"/>
+<rect class="sh" data-role="shadow" data-for="skip[2]" x="260" y="412" width="64" height="48"/>
+<rect class="box" data-role="cell" data-id="skip[2]" x="256" y="408" width="64" height="48"/>
+<rect class="sh" data-role="shadow" data-for="pushed[0]" x="172" y="540" width="64" height="48"/>
+<rect class="box" data-role="cell" data-id="pushed[0]" x="168" y="536" width="64" height="48"/>
+<rect class="sh" data-role="shadow" data-for="pushed[1]" x="236" y="540" width="64" height="48"/>
+<rect class="hot" data-role="cell" data-id="pushed[1]" x="232" y="536" width="64" height="48"/>
+<rect class="sh" data-role="shadow" data-for="left[0]" x="196" y="632" width="64" height="48"/>
+<rect class="box" data-role="cell" data-id="left[0]" x="192" y="628" width="64" height="48"/>
+<text class="tt ink" data-role="title" data-id="title"><tspan x="24" y="41">Panic mode on id + * id with A = E</tspan></text>
+<text class="t ink" data-role="label" data-id="stack[0]" data-in="stack[0]" text-anchor="middle"><tspan x="168" y="125.2"><tspan class="m">0</tspan></tspan></text>
+<text class="t hink" data-role="label" data-id="stack[1]" data-in="stack[1]" text-anchor="middle"><tspan x="232" y="125.2"><tspan class="m">1:E</tspan></tspan></text>
+<text class="t hink" data-role="label" data-id="stack[2]" data-in="stack[2]" text-anchor="middle"><tspan x="296" y="125.2"><tspan class="m">6:+</tspan></tspan></text>
+<text class="t ink" data-role="label" data-id="stack:row" text-anchor="end"><tspan x="124" y="125.2"><tspan class="m">stack</tspan></tspan></text>
+<text class="t hink" data-role="label" data-id="input[0]" data-in="input[0]" text-anchor="middle"><tspan x="168" y="217.2"><tspan class="m">*</tspan></tspan></text>
+<text class="t ink" data-role="label" data-id="input[1]" data-in="input[1]" text-anchor="middle"><tspan x="232" y="217.2"><tspan class="m">id</tspan></tspan></text>
+<text class="t ink" data-role="label" data-id="input[2]" data-in="input[2]" text-anchor="middle"><tspan x="296" y="217.2"><tspan class="m">$</tspan></tspan></text>
+<text class="t ink" data-role="label" data-id="input:row" text-anchor="end"><tspan x="124" y="217.2"><tspan class="m">input</tspan></tspan></text>
+<text class="s ink" data-role="label" data-id="f1:label"><tspan x="52" y="85">1. error: ACTION[6, *] is blank</tspan></text>
+<text class="t ink" data-role="label" data-id="kept[0]" data-in="kept[0]" text-anchor="middle"><tspan x="224" y="345.2"><tspan class="m">0</tspan></tspan></text>
+<text class="t ink" data-role="label" data-id="kept:row" text-anchor="end"><tspan x="180" y="345.2"><tspan class="m">kept</tspan></tspan></text>
+<text class="t ink" data-role="label" data-id="skip[0]" data-in="skip[0]" text-anchor="middle"><tspan x="160" y="437.2"><tspan class="m">*</tspan></tspan></text>
+<text class="t ink" data-role="label" data-id="skip[1]" data-in="skip[1]" text-anchor="middle"><tspan x="224" y="437.2"><tspan class="m">id</tspan></tspan></text>
+<text class="t ink" data-role="label" data-id="skip[2]" data-in="skip[2]" text-anchor="middle"><tspan x="288" y="437.2"><tspan class="m">$</tspan></tspan></text>
+<text class="t ink" data-role="label" data-id="skip:row" text-anchor="end"><tspan x="116" y="437.2"><tspan class="m">skip</tspan></tspan></text>
+<text class="s ink" data-role="label" data-id="f2:label"><tspan x="52" y="305">2. pop to state 0 (GOTO on E)</tspan></text>
+<text class="t ink" data-role="label" data-id="pushed[0]" data-in="pushed[0]" text-anchor="middle"><tspan x="200" y="565.2"><tspan class="m">0</tspan></tspan></text>
+<text class="t hink" data-role="label" data-id="pushed[1]" data-in="pushed[1]" text-anchor="middle"><tspan x="264" y="565.2"><tspan class="m">1:E</tspan></tspan></text>
+<text class="t ink" data-role="label" data-id="pushed:row" text-anchor="end"><tspan x="156" y="565.2"><tspan class="m">pushed</tspan></tspan></text>
+<text class="t ink" data-role="label" data-id="left[0]" data-in="left[0]" text-anchor="middle"><tspan x="224" y="657.2"><tspan class="m">$</tspan></tspan></text>
+<text class="t ink" data-role="label" data-id="left:row" text-anchor="end"><tspan x="180" y="657.2"><tspan class="m">left</tspan></tspan></text>
+<text class="s ink" data-role="label" data-id="f3:label"><tspan x="52" y="525">3. push GOTO[0, E] = 1 and go on</tspan></text>
+</svg>

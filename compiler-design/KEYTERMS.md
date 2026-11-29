@@ -66,6 +66,7 @@
 - **handle** ([§4.1](chapters/04-bottom-up-parsing.md#41-shift-reduce-and-handles)): A handle is a substring of the stack top that matches the body of a production *and* whose reduction is one step back along the ...
 - **LR(0) item** ([§4.2](chapters/04-bottom-up-parsing.md#42-lr0-items-and-the-canonical-automaton)): An LR(0) item is a production with a dot somewhere in its body.
 - **CLOSURE** ([§4.2](chapters/04-bottom-up-parsing.md#42-lr0-items-and-the-canonical-automaton)): CLOSURE(I) writes all of them down: whenever an item in I has the dot just before a nonterminal B, add `B → ·γ` for every ...
+- **configuration** ([§4.3](chapters/04-bottom-up-parsing.md#43-lr0-and-slr1-tables)): GOTO is consulted only right after a reduce.* Everything the parser knows at one moment is its configuration: the stack and the rest of the ...
 - **LR(0) parsing table** ([§4.3](chapters/04-bottom-up-parsing.md#43-lr0-and-slr1-tables)): ACTION[state, terminal] says shift (and to which state), reduce (by which production), accept, or error.
 - **SLR(1) parsing table** ([§4.3](chapters/04-bottom-up-parsing.md#43-lr0-and-slr1-tables)): SLR (Simple LR) changes rule 2 and nothing else:
 - **LR(0) grammar** ([§4.3](chapters/04-bottom-up-parsing.md#43-lr0-and-slr1-tables)): That is a shift/reduce conflict, the step-9 dilemma of §4.1 turned into a table cell.
@@ -73,9 +74,13 @@
 - **canonical LR(1) table** ([§4.4](chapters/04-bottom-up-parsing.md#44-canonical-lr1)): A grammar whose canonical LR(1) table has no conflict is an LR(1) grammar.
 - **LALR(1)** ([§4.5](chapters/04-bottom-up-parsing.md#45-lalr1-merging-look-alike-states)): The core of an LR(1) state is its set of items with the lookaheads rubbed out: the LR(0) items underneath.
 - **reduce/reduce conflict from merging** ([§4.5](chapters/04-bottom-up-parsing.md#45-lalr1-merging-look-alike-states)): But only one kind: - Merging cannot create a shift/reduce conflict.
-- **parser hierarchy** ([§4.6](chapters/04-bottom-up-parsing.md#46-the-power-ladder)): For grammars:
-- **operator precedence parsing** ([§4.7](chapters/04-bottom-up-parsing.md#47-operator-precedence-and-yaccs-tie-breaking)): An operator grammar has no ε-productions and no body with two adjacent nonterminals (`E → E + E` is fine, `E → E E` is ...
-- **YACC conflict resolution** ([§4.7](chapters/04-bottom-up-parsing.md#47-operator-precedence-and-yaccs-tie-breaking)): (no definition found)
+- **spontaneous lookahead** ([§4.5](chapters/04-bottom-up-parsing.md#45-lalr1-merging-look-alike-states)): (no definition found)
+- **parser hierarchy** ([§4.6](chapters/04-bottom-up-parsing.md#46-the-power-ladder)): All the answers come from one picture of those classes of grammars, with a real grammar from this chapter standing on every rung:
+- **operator grammar** ([§4.7](chapters/04-bottom-up-parsing.md#47-operator-precedence-yacc-and-error-recovery)): It works on an operator grammar: no ε-production and no body with two nonterminals side by side.
+- **precedence functions** ([§4.7](chapters/04-bottom-up-parsing.md#47-operator-precedence-yacc-and-error-recovery)): Otherwise f(a) is the length of the longest path from f_a, and g(b) the longest path from g_b. title: Precedence functions: f = left side, ...
+- **YACC specification** ([§4.7](chapters/04-bottom-up-parsing.md#47-operator-precedence-yacc-and-error-recovery)): (no definition found)
+- **%prec** ([§4.7](chapters/04-bottom-up-parsing.md#47-operator-precedence-yacc-and-error-recovery)): `%prec UMINUS` lifts it above `'*'`: in `- 2·` with `*` next, rule beats token, reduce, and the negation happens first.
+- **error token** ([§4.7](chapters/04-bottom-up-parsing.md#47-operator-precedence-yacc-and-error-recovery)): Panic mode is automatic but coarse, phrase-level recovery is precise but written cell by cell, and the `error` token lets you say where the safe ...
 
 ## Chapter 5: Syntax-directed translation
 
