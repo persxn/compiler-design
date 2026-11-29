@@ -14,7 +14,7 @@
        "title": "What a compiler does, phase by phase",
        "file": "compiler-design/chapters/01-what-a-compiler-does.md",
        "state": "reviewed",
-       "words": 5293,
+       "words": 5309,
        "sections": [
         {
          "id": "1.1",
@@ -48,7 +48,7 @@
          "kind": "short",
          "level": 1,
          "state": "written",
-         "words": 700,
+         "words": 716,
          "teaches": [
           "front-end",
           "pass"
@@ -504,7 +504,7 @@
        "title": "Intermediate code",
        "file": "compiler-design/chapters/06-intermediate-code.md",
        "state": "reviewed",
-       "words": 7886,
+       "words": 8084,
        "sections": [
         {
          "id": "6.1",
@@ -512,8 +512,9 @@
          "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 1945,
+         "words": 2143,
          "teaches": [
+          "intermediate-representation",
           "syntax-tree",
           "expression-dag"
          ],

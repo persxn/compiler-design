@@ -18,6 +18,7 @@
 - Open: none.
 - Score 8: accuracy 9, depth 9, clarity 8, sequencing 9, practical 8, exercises 8, completeness 9, efficiency 8. Lowest: 6.3-6.5 checks are all "apply"; no predict or decide question there.
 - 2026-11-29 chapter 6 reviewed
+- Reader report 2026-11-29: 6.1 "intermediate representation" never clearly explained; cause unclear (named in one clause at the end of a "why" paragraph, no teaches marker so absent from key terms and search, and it called the IR "desk 4" when it is the sheet desk 4 writes); 6.1 now has "What an intermediate representation is" (definition, the running line's four instructions as the example, how it differs from source and machine code, Dragon Book 1.2.4's two properties, "intermediate code" as the same thing), PLAN 6.1 teaches intermediate-representation, and 1.3 names it with a pointer to 6.1.
 
 ## Chapter 9: Code optimization and data-flow analysis
 

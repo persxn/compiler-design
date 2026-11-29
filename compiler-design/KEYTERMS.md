@@ -78,6 +78,7 @@
 
 ## Chapter 6: Intermediate code
 
+- **intermediate representation** ([§6.1](chapters/06-intermediate-code.md#61-syntax-trees-and-dags)): An intermediate representation (IR) is the whole program written out again in a third language, one that sits between the source and the machine.
 - **syntax tree** ([§6.1](chapters/06-intermediate-code.md#61-syntax-trees-and-dags)): A syntax tree (abstract syntax tree, AST) keeps only what matters for meaning: each interior node is an operator and its children are its operands.
 - **directed acyclic graph** ([§6.1](chapters/06-intermediate-code.md#61-syntax-trees-and-dags)): A directed acyclic graph (DAG) for an expression builds each distinct subexpression once and lets every user point to it.
 - **three-address code** ([§6.2](chapters/06-intermediate-code.md#62-three-address-code)): Three-address code (TAC) is such a list.

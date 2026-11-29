@@ -53,7 +53,7 @@ kind: system
 5.6 Practice: run the translator by hand | practice | level: 3
 
 ### 6 Intermediate code
-6.1 Syntax trees and DAGs | teaches: syntax-tree, expression-dag | needs: synthesized-attribute
+6.1 Syntax trees and DAGs | teaches: intermediate-representation, syntax-tree, expression-dag | needs: synthesized-attribute
 6.2 Three-address code | teaches: three-address-code
 6.3 Quadruples, triples and indirect triples | short | teaches: quadruple, triple, indirect-triple
 6.4 Static single assignment | short | teaches: ssa

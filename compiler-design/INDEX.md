@@ -89,6 +89,7 @@
 - inherited attribute: [5.1](chapters/05-syntax-directed-translation.md#51-attributes-a-backpack-for-every-grammar-symbol)
 - interference graph: [8.5](chapters/08-basic-blocks-and-code-generation.md#85-register-allocation-by-graph-coloring)
 - intermediate code cheat sheet: [10.5](chapters/10-cheat-sheets.md#105-cheat-sheet-intermediate-code)
+- intermediate representation: [6.1](chapters/06-intermediate-code.md#61-syntax-trees-and-dags)
 - interpreter: [1.2](chapters/01-what-a-compiler-does.md#12-compilers-interpreters-and-their-helpers)
 
 ## L
