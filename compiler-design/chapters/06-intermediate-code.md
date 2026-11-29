@@ -16,7 +16,23 @@
 
 By the end of chapter 5 the front end has finished with our line `position = initial + rate * 60`. The lexer cut it into seven tokens, the parser checked its shape, and the type checker noticed that `60` is an integer standing next to a float and asked for a conversion. The back end now has to produce machine code. Why not hand the tree straight to it?
 
-Because then every source language would need its own translator for every machine. Five languages and four machines make twenty translators, each a large program. If instead every front end writes the same in-between language and every back end reads it, five front ends and four back ends make nine pieces, and supporting a new machine costs one new back end, not five. That in-between language is the **intermediate representation** (IR): desk 4 of the translation office, the meeting point of front end and back end from §1.3 (Dragon Book 6.1). It is also where most optimization happens, because an improvement made on the IR helps every language and every machine at once.
+Because then every source language would need its own translator for every machine. Five languages and four machines make twenty translators, each a large program. If instead every front end writes the same in-between language and every back end reads it, five front ends and four back ends make nine pieces, and supporting a new machine costs one new back end, not five.
+
+### What an intermediate representation is
+
+<!-- teaches: intermediate-representation = intermediate representation, IR -->
+An **intermediate representation** (IR) is the whole program written out again in a third language, one that sits between the source and the machine. No programmer writes it and no processor runs it; the compiler's own authors design it, and it exists only inside the compiler, as the sheet that desk 4 of the translation office writes and desks 5 and 6 read (§1.1). You have already seen one. For our running line it is the four instructions of §1.3:
+
+```text
+t1 = inttofloat(60)
+t2 = id3 * t1
+t3 = id2 + t2
+id1 = t3
+```
+
+Compare it with both neighbours. Unlike the C line, it has no `float` declarations, no precedence for anyone to remember and no syntax to get wrong: every step is spelled out and the order is fixed. Unlike x86 code, it names no registers and no instructions of any real processor. It says what must be computed and in what order, and nothing about which language asked or which machine will answer. That is exactly what lets one front end and one back end meet at it.
+
+A good IR has two properties: it is **easy to produce** from the checked tree, and **easy to translate** into the target machine's instructions (Dragon Book 1.2.4). It is also where most optimization happens, because an improvement made on the IR helps every language and every machine at once (Dragon Book 6.1). "Intermediate code" means the same thing; books use it mostly for the instruction-like kinds such as the four lines above.
 
 A compiler usually uses more than one IR, one after the other. First a tree, which still looks like the source and suits checking and reshaping (this section). Then a flat list of simple instructions, which looks like a machine but belongs to no machine in particular (§6.2).
 

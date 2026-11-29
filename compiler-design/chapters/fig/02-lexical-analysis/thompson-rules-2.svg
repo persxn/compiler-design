@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 445 247" width="445" height="247" role="img" aria-labelledby="thompson-rules-2-t thompson-rules-2-d" data-kind="fsm" data-count="7">
+<title id="thompson-rules-2-t">Rules 4-5: st and s*</title>
+<desc id="thompson-rules-2-d">State diagram, left to right. Accepting: f, t&#x27;. c0 goes to c1 on N(s). c1 goes to c2 on N(t). i goes to x0 on ε. x0 goes to x1 on N(s). x1 goes to x0 on ε repeat. x1 goes to f on ε. i goes to f on ε skip.</desc>
+<style>.bg{fill:#E6ECF0}.sh{fill:#000000}.box{fill:#FFFFFF;stroke:#000000;stroke-width:2.5}.hot{fill:#FFE600;stroke:#000000;stroke-width:4.5}.mut{fill:#CDD5DC;stroke:#000000;stroke-width:2.5;stroke-dasharray:6 4}.band{fill:#F6F8FA;stroke:#000000;stroke-width:2.5}.note{fill:#FFFFFF;stroke:#000000;stroke-width:1.5}.deco{stroke:#000000;fill:none;stroke-width:2}.ek{stroke:#000000;fill:none;stroke-width:2}.er{stroke:#D92B2B;fill:none;stroke-width:3}.eb{stroke:#1F4BFF;fill:none;stroke-dasharray:7 5;stroke-width:2}.ep{stroke:#1F4BFF;fill:none;stroke-dasharray:7 5;stroke-width:2}.hk{fill:#000000}.hr{fill:#D92B2B}.hb{fill:#1F4BFF}.hp{stroke:#1F4BFF;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:2.5}.dot{fill:#1F4BFF}.tick{fill:#000000}.life{stroke:#3B4651;fill:none;stroke-dasharray:4 5;stroke-width:1.5}.plate{fill:#E6ECF0}.plateb{fill:#F6F8FA}.ink{fill:#000000}.soft{fill:#3B4651}.hink{fill:#000000}.t{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:15px;font-weight:600}.s{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:13px;font-weight:600}.tt{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:17px;font-weight:700}.m{font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace}@media (prefers-color-scheme:dark){svg:not([data-theme="light"]) .bg{fill:#08090B}svg:not([data-theme="light"]) .sh{fill:#000000}svg:not([data-theme="light"]) .box{fill:#121417;stroke:#E8E5DE}svg:not([data-theme="light"]) .hot{fill:#F2D13A;stroke:#E8E5DE}svg:not([data-theme="light"]) .mut{fill:#0E1013;stroke:#E8E5DE}svg:not([data-theme="light"]) .band{fill:#1D2025;stroke:#E8E5DE}svg:not([data-theme="light"]) .note{fill:#121417;stroke:#E8E5DE}svg:not([data-theme="light"]) .deco{stroke:#E8E5DE}svg:not([data-theme="light"]) .ek{stroke:#E8E5DE}svg:not([data-theme="light"]) .er{stroke:#FF7B72}svg:not([data-theme="light"]) .eb{stroke:#8EA6FF}svg:not([data-theme="light"]) .ep{stroke:#8EA6FF}svg:not([data-theme="light"]) .hk{fill:#E8E5DE}svg:not([data-theme="light"]) .hr{fill:#FF7B72}svg:not([data-theme="light"]) .hb{fill:#8EA6FF}svg:not([data-theme="light"]) .hp{stroke:#8EA6FF}svg:not([data-theme="light"]) .dot{fill:#8EA6FF}svg:not([data-theme="light"]) .tick{fill:#E8E5DE}svg:not([data-theme="light"]) .life{stroke:#A7AEB7}svg:not([data-theme="light"]) .plate{fill:#08090B}svg:not([data-theme="light"]) .plateb{fill:#1D2025}svg:not([data-theme="light"]) .ink{fill:#E8E5DE}svg:not([data-theme="light"]) .soft{fill:#A7AEB7}svg:not([data-theme="light"]) .hink{fill:#000000}}svg[data-theme="dark"] .bg{fill:#08090B}svg[data-theme="dark"] .sh{fill:#000000}svg[data-theme="dark"] .box{fill:#121417;stroke:#E8E5DE}svg[data-theme="dark"] .hot{fill:#F2D13A;stroke:#E8E5DE}svg[data-theme="dark"] .mut{fill:#0E1013;stroke:#E8E5DE}svg[data-theme="dark"] .band{fill:#1D2025;stroke:#E8E5DE}svg[data-theme="dark"] .note{fill:#121417;stroke:#E8E5DE}svg[data-theme="dark"] .deco{stroke:#E8E5DE}svg[data-theme="dark"] .ek{stroke:#E8E5DE}svg[data-theme="dark"] .er{stroke:#FF7B72}svg[data-theme="dark"] .eb{stroke:#8EA6FF}svg[data-theme="dark"] .ep{stroke:#8EA6FF}svg[data-theme="dark"] .hk{fill:#E8E5DE}svg[data-theme="dark"] .hr{fill:#FF7B72}svg[data-theme="dark"] .hb{fill:#8EA6FF}svg[data-theme="dark"] .hp{stroke:#8EA6FF}svg[data-theme="dark"] .dot{fill:#8EA6FF}svg[data-theme="dark"] .tick{fill:#E8E5DE}svg[data-theme="dark"] .life{stroke:#A7AEB7}svg[data-theme="dark"] .plate{fill:#08090B}svg[data-theme="dark"] .plateb{fill:#1D2025}svg[data-theme="dark"] .ink{fill:#E8E5DE}svg[data-theme="dark"] .soft{fill:#A7AEB7}svg[data-theme="dark"] .hink{fill:#000000}</style>
+<rect class="bg" x="0" y="0" width="445" height="247" rx="6"/>
+<text class="ink tt" x="12" y="24">Rules 4-5: st and s*</text>
+<g id="graph0" class="graph" transform="translate(8 38) translate(4 197.1)">
+<g id="node1" class="node">
+<ellipse class="box" cx="399.49" cy="-53.06" rx="18" ry="18"/>
+<ellipse style="fill:none;stroke-width:2" class="box" cx="399.49" cy="-53.06" rx="22" ry="22"/>
+<text class="ink t" text-anchor="middle" x="399.49" y="-49.36">f</text>
+</g>
+<g id="node2" class="node">
+<ellipse class="box" cx="306.29" cy="-156.06" rx="18.36" ry="18.36"/>
+<ellipse style="fill:none;stroke-width:2" class="box" cx="306.29" cy="-156.06" rx="22.4" ry="22.4"/>
+<text class="ink t" text-anchor="middle" x="306.29" y="-152.36">t&#39;</text>
+</g>
+<g id="node3" class="node">
+<ellipse class="box" cx="18" cy="-156.06" rx="18" ry="18"/>
+<text class="ink t" text-anchor="middle" x="18" y="-152.36">s</text>
+</g>
+<g id="node4" class="node">
+<ellipse class="box" cx="145.05" cy="-156.06" rx="37.09" ry="37.09"/>
+<text class="ink t" text-anchor="middle" x="145.05" y="-152.36">s&#39; = t</text>
+</g>
+<g id="edge1" class="edge">
+<path class="eb" d="M36.13,-156.06C52.44,-156.06 77.69,-156.06 99.67,-156.06"/>
+<polygon class="hb" points="99.91,-158.86 107.91,-156.06 99.91,-153.26 99.91,-158.86"/>
+<text class="ink s m" text-anchor="middle" x="72" y="-159.66"> N(s) </text>
+</g>
+<g id="edge2" class="edge">
+<path class="eb" d="M182.18,-156.06C210.5,-156.06 249.41,-156.06 275.85,-156.06"/>
+<polygon class="hb" points="275.97,-158.86 283.97,-156.06 275.97,-153.26 275.97,-158.86"/>
+<text class="ink s m" text-anchor="middle" x="233.09" y="-159.66"> N(t) </text>
+</g>
+<g id="node5" class="node">
+<ellipse class="box" cx="18" cy="-59.06" rx="18" ry="18"/>
+<text class="ink t" text-anchor="middle" x="18" y="-55.36">i</text>
+</g>
+<g id="edge7" class="edge">
+<path class="ek" d="M36.07,-62.14C41.18,-62.93 46.8,-63.67 52,-64.06 69.73,-65.39 74.22,-64.12 92,-64.06 211.78,-63.61 242.62,-76.75 361.49,-62.06 364.26,-61.71 367.13,-61.24 369.98,-60.69"/>
+<polygon class="hk" points="370.68,-63.4 377.9,-58.96 369.49,-57.93 370.68,-63.4"/>
+<text class="ink s m" text-anchor="middle" x="233.09" y="-72.66"> ε skip </text>
+</g>
+<g id="node6" class="node">
+<ellipse class="box" cx="145.05" cy="-25.06" rx="18" ry="18"/>
+<text class="ink t" text-anchor="middle" x="145.05" y="-21.36">s</text>
+</g>
+<g id="edge3" class="edge">
+<path class="ek" d="M35.37,-53.32C40.65,-51.55 46.55,-49.64 52,-48.06 74.63,-41.47 100.72,-35.06 119.33,-30.69"/>
+<polygon class="hk" points="120.16,-33.37 127.31,-28.83 118.89,-27.92 120.16,-33.37"/>
+<text class="ink s m" text-anchor="middle" x="72" y="-51.66"> ε </text>
+</g>
+<g id="node7" class="node">
+<ellipse class="box" cx="306.29" cy="-24.06" rx="18.7" ry="18.7"/>
+<text class="ink t" text-anchor="middle" x="306.29" y="-20.36">s&#39;</text>
+</g>
+<g id="edge4" class="edge">
+<path class="eb" d="M163.09,-24.95C190.93,-24.78 246.35,-24.43 279.18,-24.22"/>
+<polygon class="hb" points="279.42,-27.02 287.4,-24.17 279.38,-21.42 279.42,-27.02"/>
+<text class="ink s m" text-anchor="middle" x="233.09" y="-28.66"> N(s) </text>
+</g>
+<g id="edge6" class="edge">
+<path class="ek" d="M324.45,-29.51C337.33,-33.61 355.26,-39.31 370.25,-44.08"/>
+<polygon class="hk" points="369.76,-46.86 378.23,-46.61 371.45,-41.52 369.76,-46.86"/>
+<text class="ink s m" text-anchor="middle" x="352.99" y="-45.66"> ε </text>
+</g>
+<g id="edge5" class="edge">
+<path class="ek" d="M290,-14.19C283.52,-10.56 275.71,-6.89 268.09,-5.06 237.85,2.22 228.68,0.62 198.09,-5.06 188.23,-6.89 177.82,-10.51 168.93,-14.18"/>
+<polygon class="hk" points="167.78,-11.63 161.55,-17.37 170.01,-16.77 167.78,-11.63"/>
+<text class="ink s m" text-anchor="middle" x="233.09" y="-8.66"> ε repeat </text>
+</g>
+</g>
+</svg>

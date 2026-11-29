@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 311 804" width="311" height="804" role="img" aria-labelledby="thompson-abb-t thompson-abb-d" data-kind="fsm" data-count="11">
+<title id="thompson-abb-t">Thompson NFA for (a|b)*abb</title>
+<desc id="thompson-abb-d">State diagram, top to bottom. Start state 0. Accepting: 10. 0 goes to 1 on ε. 0 goes to 7 on ε skip. 1 goes to 2 on ε. 1 goes to 4 on ε. 2 goes to 3 on a. 4 goes to 5 on b. 3 goes to 6 on ε. 5 goes to 6 on ε. 6 goes to 1 on ε repeat. 6 goes to 7 on ε. 7 goes to 8 on a. 8 goes to 9 on b. 9 goes to 10 on b.</desc>
+<style>.bg{fill:#E6ECF0}.sh{fill:#000000}.box{fill:#FFFFFF;stroke:#000000;stroke-width:2.5}.hot{fill:#FFE600;stroke:#000000;stroke-width:4.5}.mut{fill:#CDD5DC;stroke:#000000;stroke-width:2.5;stroke-dasharray:6 4}.band{fill:#F6F8FA;stroke:#000000;stroke-width:2.5}.note{fill:#FFFFFF;stroke:#000000;stroke-width:1.5}.deco{stroke:#000000;fill:none;stroke-width:2}.ek{stroke:#000000;fill:none;stroke-width:2}.er{stroke:#D92B2B;fill:none;stroke-width:3}.eb{stroke:#1F4BFF;fill:none;stroke-dasharray:7 5;stroke-width:2}.ep{stroke:#1F4BFF;fill:none;stroke-dasharray:7 5;stroke-width:2}.hk{fill:#000000}.hr{fill:#D92B2B}.hb{fill:#1F4BFF}.hp{stroke:#1F4BFF;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:2.5}.dot{fill:#1F4BFF}.tick{fill:#000000}.life{stroke:#3B4651;fill:none;stroke-dasharray:4 5;stroke-width:1.5}.plate{fill:#E6ECF0}.plateb{fill:#F6F8FA}.ink{fill:#000000}.soft{fill:#3B4651}.hink{fill:#000000}.t{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:15px;font-weight:600}.s{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:13px;font-weight:600}.tt{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:17px;font-weight:700}.m{font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace}@media (prefers-color-scheme:dark){svg:not([data-theme="light"]) .bg{fill:#08090B}svg:not([data-theme="light"]) .sh{fill:#000000}svg:not([data-theme="light"]) .box{fill:#121417;stroke:#E8E5DE}svg:not([data-theme="light"]) .hot{fill:#F2D13A;stroke:#E8E5DE}svg:not([data-theme="light"]) .mut{fill:#0E1013;stroke:#E8E5DE}svg:not([data-theme="light"]) .band{fill:#1D2025;stroke:#E8E5DE}svg:not([data-theme="light"]) .note{fill:#121417;stroke:#E8E5DE}svg:not([data-theme="light"]) .deco{stroke:#E8E5DE}svg:not([data-theme="light"]) .ek{stroke:#E8E5DE}svg:not([data-theme="light"]) .er{stroke:#FF7B72}svg:not([data-theme="light"]) .eb{stroke:#8EA6FF}svg:not([data-theme="light"]) .ep{stroke:#8EA6FF}svg:not([data-theme="light"]) .hk{fill:#E8E5DE}svg:not([data-theme="light"]) .hr{fill:#FF7B72}svg:not([data-theme="light"]) .hb{fill:#8EA6FF}svg:not([data-theme="light"]) .hp{stroke:#8EA6FF}svg:not([data-theme="light"]) .dot{fill:#8EA6FF}svg:not([data-theme="light"]) .tick{fill:#E8E5DE}svg:not([data-theme="light"]) .life{stroke:#A7AEB7}svg:not([data-theme="light"]) .plate{fill:#08090B}svg:not([data-theme="light"]) .plateb{fill:#1D2025}svg:not([data-theme="light"]) .ink{fill:#E8E5DE}svg:not([data-theme="light"]) .soft{fill:#A7AEB7}svg:not([data-theme="light"]) .hink{fill:#000000}}svg[data-theme="dark"] .bg{fill:#08090B}svg[data-theme="dark"] .sh{fill:#000000}svg[data-theme="dark"] .box{fill:#121417;stroke:#E8E5DE}svg[data-theme="dark"] .hot{fill:#F2D13A;stroke:#E8E5DE}svg[data-theme="dark"] .mut{fill:#0E1013;stroke:#E8E5DE}svg[data-theme="dark"] .band{fill:#1D2025;stroke:#E8E5DE}svg[data-theme="dark"] .note{fill:#121417;stroke:#E8E5DE}svg[data-theme="dark"] .deco{stroke:#E8E5DE}svg[data-theme="dark"] .ek{stroke:#E8E5DE}svg[data-theme="dark"] .er{stroke:#FF7B72}svg[data-theme="dark"] .eb{stroke:#8EA6FF}svg[data-theme="dark"] .ep{stroke:#8EA6FF}svg[data-theme="dark"] .hk{fill:#E8E5DE}svg[data-theme="dark"] .hr{fill:#FF7B72}svg[data-theme="dark"] .hb{fill:#8EA6FF}svg[data-theme="dark"] .hp{stroke:#8EA6FF}svg[data-theme="dark"] .dot{fill:#8EA6FF}svg[data-theme="dark"] .tick{fill:#E8E5DE}svg[data-theme="dark"] .life{stroke:#A7AEB7}svg[data-theme="dark"] .plate{fill:#08090B}svg[data-theme="dark"] .plateb{fill:#1D2025}svg[data-theme="dark"] .ink{fill:#E8E5DE}svg[data-theme="dark"] .soft{fill:#A7AEB7}svg[data-theme="dark"] .hink{fill:#000000}</style>
+<rect class="bg" x="0" y="0" width="311" height="804" rx="6"/>
+<text class="ink tt" x="12" y="24">Thompson NFA for (a|b)*abb</text>
+<g id="graph0" class="graph" transform="translate(8 38) translate(4 753.56)">
+<g id="node1" class="node">
+<ellipse class="box" cx="176" cy="-692.8" rx="18" ry="18"/>
+<text class="ink t" text-anchor="middle" x="176" y="-689.1">0</text>
+</g>
+<g id="node3" class="node">
+<ellipse class="box" cx="118" cy="-610.8" rx="18" ry="18"/>
+<text class="ink t" text-anchor="middle" x="118" y="-607.1">1</text>
+</g>
+<g id="edge2" class="edge">
+<path class="ek" d="M165.9,-677.86C156.8,-665.32 143.32,-646.72 132.98,-632.45"/>
+<polygon class="hk" points="135.14,-630.67 128.18,-625.84 130.61,-633.96 135.14,-630.67"/>
+<text class="ink s m" text-anchor="middle" x="159.5" y="-648.4"> ε </text>
+</g>
+<g id="node4" class="node">
+<ellipse class="box" cx="185" cy="-282.8" rx="18" ry="18"/>
+<text class="ink t" text-anchor="middle" x="185" y="-279.1">7</text>
+</g>
+<g id="edge3" class="edge">
+<path class="ek" d="M190.28,-681.67C207.74,-667.99 235,-641.82 235,-611.8 235,-611.8 235,-611.8 235,-363.8 235,-339.43 218.12,-316.37 203.97,-301.33"/>
+<polygon class="hk" points="205.74,-299.13 198.14,-295.39 201.75,-303.06 205.74,-299.13"/>
+<text class="ink s m" text-anchor="middle" x="261" y="-484.4"> ε skip </text>
+</g>
+<g id="node2" class="node">
+<ellipse class="box" cx="185" cy="-27.4" rx="23.31" ry="23.31"/>
+<ellipse style="fill:none;stroke-width:2" class="box" cx="185" cy="-27.4" rx="27.3" ry="27.3"/>
+<text class="ink t" text-anchor="middle" x="185" y="-23.7">10</text>
+</g>
+<g id="node5" class="node">
+<ellipse class="box" cx="18" cy="-528.8" rx="18" ry="18"/>
+<text class="ink t" text-anchor="middle" x="18" y="-525.1">2</text>
+</g>
+<g id="edge4" class="edge">
+<path class="ek" d="M102.93,-600.18C93.29,-593.84 80.63,-585.2 70,-576.8 58.41,-567.64 46.11,-556.6 36.39,-547.52"/>
+<polygon class="hk" points="38.15,-545.32 30.41,-541.87 34.31,-549.4 38.15,-545.32"/>
+<text class="ink s m" text-anchor="middle" x="78.5" y="-566.4"> ε </text>
+</g>
+<g id="node6" class="node">
+<ellipse class="box" cx="79" cy="-528.8" rx="18" ry="18"/>
+<text class="ink t" text-anchor="middle" x="79" y="-525.1">4</text>
+</g>
+<g id="edge5" class="edge">
+<path class="ek" d="M108.91,-594.89C105.64,-589.3 102.01,-582.83 99,-576.8 95.34,-569.45 91.71,-561.28 88.57,-553.83"/>
+<polygon class="hk" points="91.02,-552.43 85.38,-546.11 85.85,-554.57 91.02,-552.43"/>
+<text class="ink s m" text-anchor="middle" x="107.5" y="-566.4"> ε </text>
+</g>
+<g id="node10" class="node">
+<ellipse class="box" cx="185" cy="-200.8" rx="18" ry="18"/>
+<text class="ink t" text-anchor="middle" x="185" y="-197.1">8</text>
+</g>
+<g id="edge12" class="edge">
+<path class="ek" d="M185,-264.44C185,-253.46 185,-239.09 185,-226.88"/>
+<polygon class="hk" points="187.8,-226.85 185,-218.85 182.2,-226.85 187.8,-226.85"/>
+<text class="ink s m" text-anchor="middle" x="194.5" y="-238.4"> a </text>
+</g>
+<g id="node7" class="node">
+<ellipse class="box" cx="18" cy="-446.8" rx="18" ry="18"/>
+<text class="ink t" text-anchor="middle" x="18" y="-443.1">3</text>
+</g>
+<g id="edge6" class="edge">
+<path class="ek" d="M18,-510.44C18,-499.46 18,-485.09 18,-472.88"/>
+<polygon class="hk" points="20.8,-472.85 18,-464.85 15.2,-472.85 20.8,-472.85"/>
+<text class="ink s m" text-anchor="middle" x="27.5" y="-484.4"> a </text>
+</g>
+<g id="node8" class="node">
+<ellipse class="box" cx="79" cy="-446.8" rx="18" ry="18"/>
+<text class="ink t" text-anchor="middle" x="79" y="-443.1">5</text>
+</g>
+<g id="edge7" class="edge">
+<path class="ek" d="M79,-510.44C79,-499.46 79,-485.09 79,-472.88"/>
+<polygon class="hk" points="81.8,-472.85 79,-464.85 76.2,-472.85 81.8,-472.85"/>
+<text class="ink s m" text-anchor="middle" x="88.5" y="-484.4"> b </text>
+</g>
+<g id="node9" class="node">
+<ellipse class="box" cx="113" cy="-364.8" rx="18" ry="18"/>
+<text class="ink t" text-anchor="middle" x="113" y="-361.1">6</text>
+</g>
+<g id="edge8" class="edge">
+<path class="ek" d="M30.88,-433.99C41.5,-424.35 57.03,-410.46 71,-398.8 77.83,-393.09 85.45,-387.02 92.3,-381.67"/>
+<polygon class="hk" points="94.23,-383.71 98.83,-376.59 90.8,-379.29 94.23,-383.71"/>
+<text class="ink s m" text-anchor="middle" x="79.5" y="-402.4"> ε </text>
+</g>
+<g id="edge9" class="edge">
+<path class="ek" d="M85.72,-429.99C90.65,-418.38 97.44,-402.4 103.01,-389.29"/>
+<polygon class="hk" points="105.74,-390.03 106.3,-381.57 100.59,-387.84 105.74,-390.03"/>
+<text class="ink s m" text-anchor="middle" x="107.5" y="-402.4"> ε </text>
+</g>
+<g id="edge10" class="edge">
+<path class="ek" d="M116.09,-382.87C116.87,-387.97 117.61,-393.6 118,-398.8 123.04,-465.7 120.87,-544.87 119.22,-584.51"/>
+<polygon class="hk" points="116.41,-584.69 118.86,-592.81 122.01,-584.94 116.41,-584.69"/>
+<text class="ink s m" text-anchor="middle" x="157" y="-484.4"> ε repeat </text>
+</g>
+<g id="edge11" class="edge">
+<path class="ek" d="M124.57,-350.94C136.32,-337.88 154.66,-317.5 168.06,-302.62"/>
+<polygon class="hk" points="170.19,-304.44 173.46,-296.62 166.03,-300.69 170.19,-304.44"/>
+<text class="ink s m" text-anchor="middle" x="162.5" y="-320.4"> ε </text>
+</g>
+<g id="node11" class="node">
+<ellipse class="box" cx="185" cy="-118.8" rx="18" ry="18"/>
+<text class="ink t" text-anchor="middle" x="185" y="-115.1">9</text>
+</g>
+<g id="edge13" class="edge">
+<path class="ek" d="M185,-182.44C185,-171.46 185,-157.09 185,-144.88"/>
+<polygon class="hk" points="187.8,-144.85 185,-136.85 182.2,-144.85 187.8,-144.85"/>
+<text class="ink s m" text-anchor="middle" x="194.5" y="-156.4"> b </text>
+</g>
+<g id="edge14" class="edge">
+<path class="ek" d="M185,-100.56C185,-89.99 185,-76.07 185,-63.28"/>
+<polygon class="hk" points="187.8,-63.08 185,-55.08 182.2,-63.08 187.8,-63.08"/>
+<text class="ink s m" text-anchor="middle" x="194.5" y="-74.4"> b </text>
+</g>
+<g id="node12" class="node">
+<ellipse class="hk" cx="176" cy="-746.68" rx="2.88" ry="2.88"/>
+</g>
+<g id="edge1" class="edge">
+<path class="ek" d="M176,-743.45C176,-739.11 176,-729.11 176,-719.2"/>
+<polygon class="hk" points="178.8,-719.04 176,-711.04 173.2,-719.04 178.8,-719.04"/>
+</g>
+</g>
+</svg>

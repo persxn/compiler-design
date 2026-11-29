@@ -16,14 +16,15 @@ kind: system
 ## Part II · The front end
 
 ### 2 Lexical analysis: chopping text into tokens
-2.1 Tokens, lexemes and patterns | teaches: token, lexeme, pattern | needs: phase
+2.1 Tokens, lexemes and patterns | teaches: token, lexeme, pattern, get-next-token | needs: phase | fig
 2.2 Counting tokens like a GATE examiner | teaches: token-counting
-2.3 Regular expressions and regular definitions | short | teaches: regular-definition
+2.3 Regular expressions and regular definitions | teaches: regular-definition, string-language, transition-diagram, reserved-word
 2.4 From a regular expression to an NFA | teaches: thompson-construction
-2.5 From an NFA to a DFA | teaches: epsilon-closure, subset-construction
-2.6 Making the DFA as small as possible | teaches: dfa-minimization
-2.7 Lex, input buffering and lexical errors | short | teaches: lex-tool, input-buffering, lexical-error
+2.5 From an NFA to a DFA | teaches: epsilon-closure, subset-construction, nfa-simulation
+2.6 Making the DFA as small as possible | teaches: dfa-minimization, table-filling, followpos
+2.7 Lex, input buffering and lexical errors | teaches: lex-tool, lex-dfa, input-buffering, lexical-error | fig
 2.8 Practice: build a scanner by hand | practice | level: 3
+2.9 Question bank | practice | level: 3
 
 ### 3 Grammars and top-down parsing
 3.1 Grammars, derivations and parse trees | teaches: cfg, derivation, parse-tree | needs: token
@@ -53,7 +54,7 @@ kind: system
 5.6 Practice: run the translator by hand | practice | level: 3
 
 ### 6 Intermediate code
-6.1 Syntax trees and DAGs | teaches: syntax-tree, expression-dag | needs: synthesized-attribute
+6.1 Syntax trees and DAGs | teaches: intermediate-representation, syntax-tree, expression-dag | needs: synthesized-attribute
 6.2 Three-address code | teaches: three-address-code
 6.3 Quadruples, triples and indirect triples | short | teaches: quadruple, triple, indirect-triple
 6.4 Static single assignment | short | teaches: ssa

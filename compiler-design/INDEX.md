@@ -29,6 +29,7 @@
 - cheat sheet: [10.1](chapters/10-cheat-sheets.md#101-cheat-sheet-phases-and-lexical-analysis)
 - CLOSURE: [4.2](chapters/04-bottom-up-parsing.md#42-lr0-items-and-the-canonical-automaton)
 - code area: [7.1](chapters/07-run-time-environments.md#71-where-a-running-program-keeps-things)
+- combined NFA: [2.7](chapters/02-lexical-analysis.md#27-lex-input-buffering-and-lexical-errors)
 - common subexpression elimination: [9.1](chapters/09-code-optimization-and-data-flow.md#91-the-optimizers-toolbox)
 - compiler: [1.1](chapters/01-what-a-compiler-does.md#11-one-lines-journey-through-a-compiler)
 - constant folding: [9.1](chapters/09-code-optimization-and-data-flow.md#91-the-optimizers-toolbox)
@@ -77,6 +78,7 @@
 - GATE run-time pattern: [12.6](chapters/12-gate-pattern-solved-problems.md#126-solved-run-time-and-parameter-passing)
 - GATE SDT pattern: [12.4](chapters/12-gate-pattern-solved-problems.md#124-solved-syntax-directed-translation)
 - gen set: [9.3](chapters/09-code-optimization-and-data-flow.md#93-data-flow-analysis-one-recipe-for-many-questions)
+- getNextToken: [2.1](chapters/02-lexical-analysis.md#21-tokens-lexemes-and-patterns)
 
 ## H
 
@@ -89,6 +91,7 @@
 - inherited attribute: [5.1](chapters/05-syntax-directed-translation.md#51-attributes-a-backpack-for-every-grammar-symbol)
 - interference graph: [8.5](chapters/08-basic-blocks-and-code-generation.md#85-register-allocation-by-graph-coloring)
 - intermediate code cheat sheet: [10.5](chapters/10-cheat-sheets.md#105-cheat-sheet-intermediate-code)
+- intermediate representation: [6.1](chapters/06-intermediate-code.md#61-syntax-trees-and-dags)
 - interpreter: [1.2](chapters/01-what-a-compiler-does.md#12-compilers-interpreters-and-their-helpers)
 
 ## L
@@ -122,6 +125,8 @@
 - natural loop: [9.7](chapters/09-code-optimization-and-data-flow.md#97-dominators-and-natural-loops)
 - nesting depth: [7.4](chapters/07-run-time-environments.md#74-reaching-non-local-names-access-links-and-displays)
 - next-use information: [8.3](chapters/08-basic-blocks-and-code-generation.md#83-a-simple-code-generator)
+- NFA simulation: [2.5](chapters/02-lexical-analysis.md#25-from-an-nfa-to-a-dfa)
+- nullable: [2.6](chapters/02-lexical-analysis.md#26-making-the-dfa-as-small-as-possible)
 
 ## O
 
@@ -152,6 +157,7 @@
 - reduce/reduce conflict from merging: [4.5](chapters/04-bottom-up-parsing.md#45-lalr1-merging-look-alike-states)
 - register descriptor: [8.3](chapters/08-basic-blocks-and-code-generation.md#83-a-simple-code-generator)
 - regular expression: [2.3](chapters/02-lexical-analysis.md#23-regular-expressions-and-regular-definitions)
+- reserved word: [2.3](chapters/02-lexical-analysis.md#23-regular-expressions-and-regular-definitions)
 - row-major order: [6.5](chapters/06-intermediate-code.md#65-translating-array-references)
 - run-time cheat sheet: [10.6](chapters/10-cheat-sheets.md#106-cheat-sheet-run-time-environments)
 - run-time flashcard: [11.4](chapters/11-flashcards.md#114-flashcards-run-time)
@@ -168,6 +174,7 @@
 - static scope: [7.3](chapters/07-run-time-environments.md#73-static-scope-and-dynamic-scope)
 - static single-assignment form: [6.4](chapters/06-intermediate-code.md#64-static-single-assignment)
 - strength reduction: [9.2](chapters/09-code-optimization-and-data-flow.md#92-loop-optimizations)
+- subsequence: [2.3](chapters/02-lexical-analysis.md#23-regular-expressions-and-regular-definitions)
 - subset construction: [2.5](chapters/02-lexical-analysis.md#25-from-an-nfa-to-a-dfa)
 - symbol table: [1.4](chapters/01-what-a-compiler-does.md#14-the-symbol-table-and-errors-in-every-phase)
 - syntax tree: [6.1](chapters/06-intermediate-code.md#61-syntax-trees-and-dags)
@@ -177,9 +184,11 @@
 
 ## T
 
+- table-filling method: [2.6](chapters/02-lexical-analysis.md#26-making-the-dfa-as-small-as-possible)
 - Thompson's construction: [2.4](chapters/02-lexical-analysis.md#24-from-a-regular-expression-to-an-nfa)
 - three-address code: [6.2](chapters/06-intermediate-code.md#62-three-address-code)
 - token: [2.1](chapters/02-lexical-analysis.md#21-tokens-lexemes-and-patterns)
+- transition diagram: [2.3](chapters/02-lexical-analysis.md#23-regular-expressions-and-regular-definitions)
 - translation flashcard: [11.3](chapters/11-flashcards.md#113-flashcards-translation-and-intermediate-code)
 - translation model answer: [13.4](chapters/13-semester-exam-survival.md#134-model-answers-translation-and-intermediate-code)
 - triple: [6.3](chapters/06-intermediate-code.md#63-quadruples-triples-and-indirect-triples)

@@ -136,7 +136,7 @@ program        ▲    │     ◄─getNextToken─
 | Token | Informal pattern | Sample lexemes |
 |---|---|---|
 | `if` | the characters i, f | `if` |
-| `relop` | `<`, `<=`, `=`, `<>`, `>`, `>=` | `<=`, `>` |
+| `relop` | `<`, `<=`, `=`, `<>`, `>`, `>=` (the Dragon Book's Pascal set; C writes `==`, `!=`) | `<=`, `>` |
 | `id` | letter followed by letters and digits | `rate`, `D2` |
 | `number` | any numeric constant | `60`, `3.14e-2` |
 | `literal` | anything but `"`, surrounded by `"` | `"core dumped"` |
@@ -193,7 +193,7 @@ case eof:
 
 **1. Thompson's rules** (§2.4): draw the five pieces: for ε and for a symbol a, a start state and an accepting state joined by one arrow; for s|t, a new start with ε-arrows into both machines and ε-arrows from both accepting states to a new accept; for st, the accepting state of s merged with the start of t; for s*, a new start and accept, with ε-arrows start→s, s's accept→s's start (repeat), s's accept→new accept, and start→new accept (skip).
 
-**2. The NFA.** Numbering states 0 to 10: ε-arrows 0→1, 0→7, 1→2, 1→4, 3→6, 5→6, 6→1, 6→7; symbol arrows 2 –a→ 3, 4 –b→ 5, 7 –a→ 8, 8 –b→ 9, 9 –b→ 10. Start 0, accept 10. **11 states** (draw it as Figure 2.4a).
+**2. The NFA.** Numbering states 0 to 10: ε-arrows 0→1, 0→7, 1→2, 1→4, 3→6, 5→6, 6→1, 6→7; symbol arrows 2 –a→ 3, 4 –b→ 5, 7 –a→ 8, 8 –b→ 9, 9 –b→ 10. Start 0, accept 10. **11 states** (draw it as Figure 2.4c).
 
 **3. Definitions.** ε-closure(T) is the set of NFA states reachable from states in T by ε-arrows alone (T included); move(T, a) is the set of states reachable from T by one arrow labelled a. Start state of the DFA: ε-closure({0}); each new DFA state U = ε-closure(move(T, a)).
 

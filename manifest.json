@@ -14,7 +14,7 @@
        "title": "What a compiler does, phase by phase",
        "file": "compiler-design/chapters/01-what-a-compiler-does.md",
        "state": "reviewed",
-       "words": 5293,
+       "words": 5309,
        "sections": [
         {
          "id": "1.1",
@@ -48,7 +48,7 @@
          "kind": "short",
          "level": 1,
          "state": "written",
-         "words": 700,
+         "words": 716,
          "teaches": [
           "front-end",
           "pass"
@@ -103,7 +103,7 @@
        "title": "Lexical analysis: chopping text into tokens",
        "file": "compiler-design/chapters/02-lexical-analysis.md",
        "state": "reviewed",
-       "words": 8142,
+       "words": 23963,
        "sections": [
         {
          "id": "2.1",
@@ -111,11 +111,12 @@
          "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 1239,
+         "words": 2087,
          "teaches": [
           "token",
           "lexeme",
-          "pattern"
+          "pattern",
+          "get-next-token"
          ],
          "anchor": "21-tokens-lexemes-and-patterns"
         },
@@ -134,12 +135,15 @@
         {
          "id": "2.3",
          "title": "Regular expressions and regular definitions",
-         "kind": "short",
+         "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 446,
+         "words": 3410,
          "teaches": [
-          "regular-definition"
+          "regular-definition",
+          "string-language",
+          "transition-diagram",
+          "reserved-word"
          ],
          "anchor": "23-regular-expressions-and-regular-definitions"
         },
@@ -149,7 +153,7 @@
          "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 1265,
+         "words": 1538,
          "teaches": [
           "thompson-construction"
          ],
@@ -161,10 +165,11 @@
          "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 1328,
+         "words": 2222,
          "teaches": [
           "epsilon-closure",
-          "subset-construction"
+          "subset-construction",
+          "nfa-simulation"
          ],
          "anchor": "25-from-an-nfa-to-a-dfa"
         },
@@ -174,21 +179,24 @@
          "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 1280,
+         "words": 3415,
          "teaches": [
-          "dfa-minimization"
+          "dfa-minimization",
+          "table-filling",
+          "followpos"
          ],
          "anchor": "26-making-the-dfa-as-small-as-possible"
         },
         {
          "id": "2.7",
          "title": "Lex, input buffering and lexical errors",
-         "kind": "short",
+         "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 613,
+         "words": 3374,
          "teaches": [
           "lex-tool",
+          "lex-dfa",
           "input-buffering",
           "lexical-error"
          ],
@@ -200,9 +208,19 @@
          "kind": "practice",
          "level": 3,
          "state": "written",
-         "words": 751,
+         "words": 1380,
          "teaches": [],
          "anchor": "28-practice-build-a-scanner-by-hand"
+        },
+        {
+         "id": "2.9",
+         "title": "Question bank",
+         "kind": "practice",
+         "level": 3,
+         "state": "written",
+         "words": 5317,
+         "teaches": [],
+         "anchor": "29-question-bank"
         }
        ]
       },
@@ -504,7 +522,7 @@
        "title": "Intermediate code",
        "file": "compiler-design/chapters/06-intermediate-code.md",
        "state": "reviewed",
-       "words": 7886,
+       "words": 8084,
        "sections": [
         {
          "id": "6.1",
@@ -512,8 +530,9 @@
          "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 1945,
+         "words": 2143,
          "teaches": [
+          "intermediate-representation",
           "syntax-tree",
           "expression-dag"
          ],
@@ -1016,7 +1035,7 @@
        "title": "Flashcards",
        "file": "compiler-design/chapters/11-flashcards.md",
        "state": "reviewed",
-       "words": 2899,
+       "words": 2918,
        "sections": [
         {
          "id": "11.1",
@@ -1024,7 +1043,7 @@
          "kind": "short",
          "level": 1,
          "state": "written",
-         "words": 586,
+         "words": 605,
          "teaches": [
           "cards-front"
          ],
@@ -1198,7 +1217,7 @@
        "title": "Semester exam survival",
        "file": "compiler-design/chapters/13-semester-exam-survival.md",
        "state": "reviewed",
-       "words": 12600,
+       "words": 12607,
        "sections": [
         {
          "id": "13.1",
@@ -1218,7 +1237,7 @@
          "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 2446,
+         "words": 2453,
          "teaches": [
           "sem-front"
          ],
