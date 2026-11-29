@@ -33,6 +33,7 @@
 - cheat sheet: [10.1](chapters/10-cheat-sheets.md#101-cheat-sheet-phases-and-lexical-analysis)
 - CLOSURE: [4.2](chapters/04-bottom-up-parsing.md#42-lr0-items-and-the-canonical-automaton)
 - code area: [7.1](chapters/07-run-time-environments.md#71-where-a-running-program-keeps-things)
+- coercion: [5.5](chapters/05-syntax-directed-translation.md#55-type-checking-and-type-expressions)
 - combined NFA: [2.7](chapters/02-lexical-analysis.md#27-lex-input-buffering-and-lexical-errors)
 - common subexpression elimination: [9.1](chapters/09-code-optimization-and-data-flow.md#91-the-optimizers-toolbox)
 - compiler: [1.1](chapters/01-what-a-compiler-does.md#11-one-lines-journey-through-a-compiler)
@@ -109,6 +110,7 @@
 - leader: [8.1](chapters/08-basic-blocks-and-code-generation.md#81-basic-blocks-and-flow-graphs)
 - left factoring: [3.3](chapters/03-grammars-and-top-down-parsing.md#33-left-recursion-and-left-factoring)
 - left recursion: [3.3](chapters/03-grammars-and-top-down-parsing.md#33-left-recursion-and-left-factoring)
+- left recursion in a translation scheme: [5.4](chapters/05-syntax-directed-translation.md#54-translation-schemes-actions-inside-productions)
 - Lex: [2.7](chapters/02-lexical-analysis.md#27-lex-input-buffering-and-lexical-errors)
 - lexeme: [2.1](chapters/02-lexical-analysis.md#21-tokens-lexemes-and-patterns)
 - lexical error: [2.7](chapters/02-lexical-analysis.md#27-lex-input-buffering-and-lexical-errors)
@@ -127,6 +129,7 @@
 
 ## M
 
+- marker nonterminal: [5.4](chapters/05-syntax-directed-translation.md#54-translation-schemes-actions-inside-productions)
 - maximal munch: [2.2](chapters/02-lexical-analysis.md#22-counting-tokens-like-a-gate-examiner)
 
 ## N
@@ -140,6 +143,7 @@
 ## O
 
 - operator grammar: [4.7](chapters/04-bottom-up-parsing.md#47-operator-precedence-yacc-and-error-recovery)
+- overloading: [5.5](chapters/05-syntax-directed-translation.md#55-type-checking-and-type-expressions)
 
 ## P
 
@@ -153,6 +157,7 @@
 - pattern: [2.1](chapters/02-lexical-analysis.md#21-tokens-lexemes-and-patterns)
 - peephole optimization: [8.6](chapters/08-basic-blocks-and-code-generation.md#86-peephole-optimization)
 - phase: [1.1](chapters/01-what-a-compiler-does.md#11-one-lines-journey-through-a-compiler)
+- placement rule: [5.4](chapters/05-syntax-directed-translation.md#54-translation-schemes-actions-inside-productions)
 - precedence: [3.2](chapters/03-grammars-and-top-down-parsing.md#32-ambiguity-and-how-to-get-rid-of-it)
 - precedence functions: [4.7](chapters/04-bottom-up-parsing.md#47-operator-precedence-yacc-and-error-recovery)
 - predictive parsing trace: [3.6](chapters/03-grammars-and-top-down-parsing.md#36-recursive-descent-and-the-predictive-parsing-loop)
@@ -188,6 +193,7 @@
 - static scope: [7.3](chapters/07-run-time-environments.md#73-static-scope-and-dynamic-scope)
 - static single-assignment form: [6.4](chapters/06-intermediate-code.md#64-static-single-assignment)
 - strength reduction: [9.2](chapters/09-code-optimization-and-data-flow.md#92-loop-optimizations)
+- structural equivalence: [5.5](chapters/05-syntax-directed-translation.md#55-type-checking-and-type-expressions)
 - subsequence: [2.3](chapters/02-lexical-analysis.md#23-regular-expressions-and-regular-definitions)
 - subset construction: [2.5](chapters/02-lexical-analysis.md#25-from-an-nfa-to-a-dfa)
 - symbol table: [1.4](chapters/01-what-a-compiler-does.md#14-the-symbol-table-and-errors-in-every-phase)
@@ -209,6 +215,10 @@
 - triple: [6.3](chapters/06-intermediate-code.md#63-quadruples-triples-and-indirect-triples)
 - type checking: [5.5](chapters/05-syntax-directed-translation.md#55-type-checking-and-type-expressions)
 - type expression: [5.5](chapters/05-syntax-directed-translation.md#55-type-checking-and-type-expressions)
+
+## V
+
+- value stack: [5.3](chapters/05-syntax-directed-translation.md#53-s-attributed-and-l-attributed-definitions)
 
 ## Y
 

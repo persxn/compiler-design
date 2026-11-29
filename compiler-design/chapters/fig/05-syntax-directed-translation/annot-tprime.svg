@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 585 294" width="585" height="294" role="img" aria-labelledby="annot-tprime-t annot-tprime-d" data-kind="fsm" data-count="9">
+<title id="annot-tprime-t">3 * 5 with T → F T&#x27;: the value so far goes down, the answer comes up</title>
+<desc id="annot-tprime-d">Tree, top to bottom. Tp holds T&#x27;.inh = 3        ↓; T&#x27;.syn = 15       ↑. Tp1 holds T₁&#x27;.inh = 3 × 5 = 15  ↓; T₁&#x27;.syn = 15           ↑. T holds T.val = 15. F3 holds F.val = 3. d3 holds digit.lexval = 3. star holds *. F5 holds F.val = 5. d5 holds digit.lexval = 5. eps holds ε : T₁&#x27;.syn = T₁&#x27;.inh. T goes to F3. T goes to Tp. F3 goes to d3. Tp goes to star. Tp goes to F5. Tp goes to Tp1. F5 goes to d5. Tp1 goes to eps. Tp Tp1 are highlighted.</desc>
+<style>.bg{fill:#E6ECF0}.sh{fill:#000000}.box{fill:#FFFFFF;stroke:#000000;stroke-width:2.5}.hot{fill:#FFE600;stroke:#000000;stroke-width:4.5}.mut{fill:#CDD5DC;stroke:#000000;stroke-width:2.5;stroke-dasharray:6 4}.band{fill:#F6F8FA;stroke:#000000;stroke-width:2.5}.note{fill:#FFFFFF;stroke:#000000;stroke-width:1.5}.deco{stroke:#000000;fill:none;stroke-width:2}.ek{stroke:#000000;fill:none;stroke-width:2}.er{stroke:#D92B2B;fill:none;stroke-width:3}.eb{stroke:#1F4BFF;fill:none;stroke-dasharray:7 5;stroke-width:2}.ep{stroke:#1F4BFF;fill:none;stroke-dasharray:7 5;stroke-width:2}.hk{fill:#000000}.hr{fill:#D92B2B}.hb{fill:#1F4BFF}.hp{stroke:#1F4BFF;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:2.5}.dot{fill:#1F4BFF}.tick{fill:#000000}.life{stroke:#3B4651;fill:none;stroke-dasharray:4 5;stroke-width:1.5}.plate{fill:#E6ECF0}.plateb{fill:#F6F8FA}.ink{fill:#000000}.soft{fill:#3B4651}.hink{fill:#000000}.t{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:15px;font-weight:600}.s{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:13px;font-weight:600}.tt{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:17px;font-weight:700}.m{font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace}@media (prefers-color-scheme:dark){svg:not([data-theme="light"]) .bg{fill:#08090B}svg:not([data-theme="light"]) .sh{fill:#000000}svg:not([data-theme="light"]) .box{fill:#121417;stroke:#E8E5DE}svg:not([data-theme="light"]) .hot{fill:#F2D13A;stroke:#E8E5DE}svg:not([data-theme="light"]) .mut{fill:#0E1013;stroke:#E8E5DE}svg:not([data-theme="light"]) .band{fill:#1D2025;stroke:#E8E5DE}svg:not([data-theme="light"]) .note{fill:#121417;stroke:#E8E5DE}svg:not([data-theme="light"]) .deco{stroke:#E8E5DE}svg:not([data-theme="light"]) .ek{stroke:#E8E5DE}svg:not([data-theme="light"]) .er{stroke:#FF7B72}svg:not([data-theme="light"]) .eb{stroke:#8EA6FF}svg:not([data-theme="light"]) .ep{stroke:#8EA6FF}svg:not([data-theme="light"]) .hk{fill:#E8E5DE}svg:not([data-theme="light"]) .hr{fill:#FF7B72}svg:not([data-theme="light"]) .hb{fill:#8EA6FF}svg:not([data-theme="light"]) .hp{stroke:#8EA6FF}svg:not([data-theme="light"]) .dot{fill:#8EA6FF}svg:not([data-theme="light"]) .tick{fill:#E8E5DE}svg:not([data-theme="light"]) .life{stroke:#A7AEB7}svg:not([data-theme="light"]) .plate{fill:#08090B}svg:not([data-theme="light"]) .plateb{fill:#1D2025}svg:not([data-theme="light"]) .ink{fill:#E8E5DE}svg:not([data-theme="light"]) .soft{fill:#A7AEB7}svg:not([data-theme="light"]) .hink{fill:#000000}}svg[data-theme="dark"] .bg{fill:#08090B}svg[data-theme="dark"] .sh{fill:#000000}svg[data-theme="dark"] .box{fill:#121417;stroke:#E8E5DE}svg[data-theme="dark"] .hot{fill:#F2D13A;stroke:#E8E5DE}svg[data-theme="dark"] .mut{fill:#0E1013;stroke:#E8E5DE}svg[data-theme="dark"] .band{fill:#1D2025;stroke:#E8E5DE}svg[data-theme="dark"] .note{fill:#121417;stroke:#E8E5DE}svg[data-theme="dark"] .deco{stroke:#E8E5DE}svg[data-theme="dark"] .ek{stroke:#E8E5DE}svg[data-theme="dark"] .er{stroke:#FF7B72}svg[data-theme="dark"] .eb{stroke:#8EA6FF}svg[data-theme="dark"] .ep{stroke:#8EA6FF}svg[data-theme="dark"] .hk{fill:#E8E5DE}svg[data-theme="dark"] .hr{fill:#FF7B72}svg[data-theme="dark"] .hb{fill:#8EA6FF}svg[data-theme="dark"] .hp{stroke:#8EA6FF}svg[data-theme="dark"] .dot{fill:#8EA6FF}svg[data-theme="dark"] .tick{fill:#E8E5DE}svg[data-theme="dark"] .life{stroke:#A7AEB7}svg[data-theme="dark"] .plate{fill:#08090B}svg[data-theme="dark"] .plateb{fill:#1D2025}svg[data-theme="dark"] .ink{fill:#E8E5DE}svg[data-theme="dark"] .soft{fill:#A7AEB7}svg[data-theme="dark"] .hink{fill:#000000}</style>
+<rect class="bg" x="0" y="0" width="585" height="294" rx="6"/>
+<text class="ink tt" x="12" y="24">3 * 5 with T → F T&#x27;: the value so far goes down, the answer comes up</text>
+<g id="graph0" class="graph" transform="translate(8 38) translate(4 244)">
+<g id="node1" class="node">
+<polygon class="hot" points="350,-172 189,-172 189,-136 350,-136 350,-172"/>
+<text class="ink m" text-anchor="start" x="198" y="-157.6">T&#39;.inh = 3 &#160;&#160;&#160;&#160;&#160;&#160;&#160;↓</text>
+<text class="ink m" text-anchor="start" x="198" y="-143.6">T&#39;.syn = 15 &#160;&#160;&#160;&#160;&#160;&#160;↑</text>
+</g>
+<g id="node2" class="node">
+<polygon class="hot" points="561,-104 362,-104 362,-68 561,-68 561,-104"/>
+<text class="ink m" text-anchor="start" x="371" y="-89.6">T₁&#39;.inh = 3 × 5 = 15 &#160;↓</text>
+<text class="ink m" text-anchor="start" x="371" y="-75.6">T₁&#39;.syn = 15 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;↑</text>
+</g>
+<g id="edge6" class="edge">
+<path class="ek" d="M319.44,-135.83C345.33,-126.93 377.08,-116.02 403.99,-106.77"/>
+<polygon class="hk" points="405.15,-109.33 411.81,-104.08 403.33,-104.04 405.15,-109.33"/>
+</g>
+<g id="node6" class="node">
+<polygon class="box" points="218.5,-104 164.5,-104 164.5,-68 218.5,-68 218.5,-104"/>
+<text class="ink m" text-anchor="start" x="173.5" y="-82.6">*</text>
+</g>
+<g id="edge4" class="edge">
+<path class="ek" d="M249.01,-135.66C239.51,-127.63 228.11,-117.98 217.98,-109.4"/>
+<polygon class="hk" points="219.77,-107.25 211.86,-104.22 216.16,-111.53 219.77,-107.25"/>
+</g>
+<g id="node7" class="node">
+<polygon class="box" points="329.5,-104 243.5,-104 243.5,-68 329.5,-68 329.5,-104"/>
+<text class="ink m" text-anchor="start" x="252.5" y="-82.6">F.val = 5</text>
+</g>
+<g id="edge5" class="edge">
+<path class="ek" d="M273.97,-135.66C275.79,-128.59 277.93,-120.28 279.92,-112.54"/>
+<polygon class="hk" points="282.72,-112.9 282,-104.45 277.3,-111.5 282.72,-112.9"/>
+</g>
+<g id="node9" class="node">
+<polygon class="box" points="553.5,-36 377.5,-36 377.5,0 553.5,0 553.5,-36"/>
+<text class="ink m" text-anchor="start" x="386.5" y="-14.6">ε : T₁&#39;.syn = T₁&#39;.inh</text>
+</g>
+<g id="edge8" class="edge">
+<path class="ek" d="M462.55,-67.66C462.98,-60.59 463.48,-52.28 463.95,-44.54"/>
+<polygon class="hk" points="466.75,-44.61 464.44,-36.45 461.16,-44.27 466.75,-44.61"/>
+</g>
+<g id="node3" class="node">
+<polygon class="box" points="224.5,-240 130.5,-240 130.5,-204 224.5,-204 224.5,-240"/>
+<text class="ink m" text-anchor="start" x="139.5" y="-218.6">T.val = 15</text>
+</g>
+<g id="edge2" class="edge">
+<path class="ek" d="M201.67,-203.66C213.08,-195.47 226.82,-185.62 238.95,-176.92"/>
+<polygon class="hk" points="240.62,-179.16 245.49,-172.22 237.36,-174.61 240.62,-179.16"/>
+</g>
+<g id="node4" class="node">
+<polygon class="box" points="146.5,-172 60.5,-172 60.5,-136 146.5,-136 146.5,-172"/>
+<text class="ink m" text-anchor="start" x="69.5" y="-150.6">F.val = 3</text>
+</g>
+<g id="edge1" class="edge">
+<path class="ek" d="M158.06,-203.66C149.13,-195.7 138.44,-186.16 128.89,-177.65"/>
+<polygon class="hk" points="130.65,-175.46 122.81,-172.22 126.92,-179.64 130.65,-175.46"/>
+</g>
+<g id="node5" class="node">
+<polygon class="box" points="139,-104 0,-104 0,-68 139,-68 139,-104"/>
+<text class="ink m" text-anchor="start" x="9" y="-82.6">digit.lexval = 3</text>
+</g>
+<g id="edge3" class="edge">
+<path class="ek" d="M94.57,-135.66C90.85,-128.44 86.46,-119.92 82.4,-112.04"/>
+<polygon class="hk" points="84.64,-110.28 78.49,-104.45 79.67,-112.85 84.64,-110.28"/>
+</g>
+<g id="node8" class="node">
+<polygon class="box" points="352,-36 213,-36 213,0 352,0 352,-36"/>
+<text class="ink m" text-anchor="start" x="222" y="-14.6">digit.lexval = 5</text>
+</g>
+<g id="edge7" class="edge">
+<path class="ek" d="M285.45,-67.66C285.02,-60.59 284.52,-52.28 284.05,-44.54"/>
+<polygon class="hk" points="286.84,-44.27 283.56,-36.45 281.25,-44.61 286.84,-44.27"/>
+</g>
+</g>
+</svg>

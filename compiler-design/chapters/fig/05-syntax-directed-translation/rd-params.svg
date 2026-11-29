@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 664 536" width="664" height="536" role="img" aria-labelledby="rd-params-t rd-params-d" data-kind="sequence" data-count="5">
+<title id="rd-params-t">Tprime on 3*5*2: inherited goes in as a parameter, synthesized comes back</title>
+<desc id="rd-params-d">Sequence between T(), Tprime(3), Tprime(15) and Tprime(30), in time order. T() sends inh = F.val = 3 to Tprime(3). Tprime(3) sends inh = 3 × 5 to Tprime(15). Tprime(15) sends inh = 15 × 2 to Tprime(30). Note over Tprime(30): ε: syn = inh = 30. Tprime(30) replies to Tprime(15): return 30. Tprime(15) replies to Tprime(3): return 30. Tprime(3) replies to T(): return 30.</desc>
+<style>.bg{fill:#E6ECF0}.sh{fill:#000000}.box{fill:#FFFFFF;stroke:#000000;stroke-width:2.5}.hot{fill:#FFE600;stroke:#000000;stroke-width:4.5}.mut{fill:#CDD5DC;stroke:#000000;stroke-width:2.5;stroke-dasharray:6 4}.band{fill:#F6F8FA;stroke:#000000;stroke-width:2.5}.note{fill:#FFFFFF;stroke:#000000;stroke-width:1.5}.deco{stroke:#000000;fill:none;stroke-width:2}.ek{stroke:#000000;fill:none;stroke-width:2}.er{stroke:#D92B2B;fill:none;stroke-width:3}.eb{stroke:#1F4BFF;fill:none;stroke-dasharray:7 5;stroke-width:2}.ep{stroke:#1F4BFF;fill:none;stroke-dasharray:7 5;stroke-width:2}.hk{fill:#000000}.hr{fill:#D92B2B}.hb{fill:#1F4BFF}.hp{stroke:#1F4BFF;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:2.5}.dot{fill:#1F4BFF}.tick{fill:#000000}.life{stroke:#3B4651;fill:none;stroke-dasharray:4 5;stroke-width:1.5}.plate{fill:#E6ECF0}.plateb{fill:#F6F8FA}.ink{fill:#000000}.soft{fill:#3B4651}.hink{fill:#000000}.t{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:15px;font-weight:600}.s{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:13px;font-weight:600}.tt{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:17px;font-weight:700}.m{font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace}@media (prefers-color-scheme:dark){svg:not([data-theme="light"]) .bg{fill:#08090B}svg:not([data-theme="light"]) .sh{fill:#000000}svg:not([data-theme="light"]) .box{fill:#121417;stroke:#E8E5DE}svg:not([data-theme="light"]) .hot{fill:#F2D13A;stroke:#E8E5DE}svg:not([data-theme="light"]) .mut{fill:#0E1013;stroke:#E8E5DE}svg:not([data-theme="light"]) .band{fill:#1D2025;stroke:#E8E5DE}svg:not([data-theme="light"]) .note{fill:#121417;stroke:#E8E5DE}svg:not([data-theme="light"]) .deco{stroke:#E8E5DE}svg:not([data-theme="light"]) .ek{stroke:#E8E5DE}svg:not([data-theme="light"]) .er{stroke:#FF7B72}svg:not([data-theme="light"]) .eb{stroke:#8EA6FF}svg:not([data-theme="light"]) .ep{stroke:#8EA6FF}svg:not([data-theme="light"]) .hk{fill:#E8E5DE}svg:not([data-theme="light"]) .hr{fill:#FF7B72}svg:not([data-theme="light"]) .hb{fill:#8EA6FF}svg:not([data-theme="light"]) .hp{stroke:#8EA6FF}svg:not([data-theme="light"]) .dot{fill:#8EA6FF}svg:not([data-theme="light"]) .tick{fill:#E8E5DE}svg:not([data-theme="light"]) .life{stroke:#A7AEB7}svg:not([data-theme="light"]) .plate{fill:#08090B}svg:not([data-theme="light"]) .plateb{fill:#1D2025}svg:not([data-theme="light"]) .ink{fill:#E8E5DE}svg:not([data-theme="light"]) .soft{fill:#A7AEB7}svg:not([data-theme="light"]) .hink{fill:#000000}}svg[data-theme="dark"] .bg{fill:#08090B}svg[data-theme="dark"] .sh{fill:#000000}svg[data-theme="dark"] .box{fill:#121417;stroke:#E8E5DE}svg[data-theme="dark"] .hot{fill:#F2D13A;stroke:#E8E5DE}svg[data-theme="dark"] .mut{fill:#0E1013;stroke:#E8E5DE}svg[data-theme="dark"] .band{fill:#1D2025;stroke:#E8E5DE}svg[data-theme="dark"] .note{fill:#121417;stroke:#E8E5DE}svg[data-theme="dark"] .deco{stroke:#E8E5DE}svg[data-theme="dark"] .ek{stroke:#E8E5DE}svg[data-theme="dark"] .er{stroke:#FF7B72}svg[data-theme="dark"] .eb{stroke:#8EA6FF}svg[data-theme="dark"] .ep{stroke:#8EA6FF}svg[data-theme="dark"] .hk{fill:#E8E5DE}svg[data-theme="dark"] .hr{fill:#FF7B72}svg[data-theme="dark"] .hb{fill:#8EA6FF}svg[data-theme="dark"] .hp{stroke:#8EA6FF}svg[data-theme="dark"] .dot{fill:#8EA6FF}svg[data-theme="dark"] .tick{fill:#E8E5DE}svg[data-theme="dark"] .life{stroke:#A7AEB7}svg[data-theme="dark"] .plate{fill:#08090B}svg[data-theme="dark"] .plateb{fill:#1D2025}svg[data-theme="dark"] .ink{fill:#E8E5DE}svg[data-theme="dark"] .soft{fill:#A7AEB7}svg[data-theme="dark"] .hink{fill:#000000}</style>
+<rect class="bg" data-role="bg" x="0" y="0" width="664" height="536"/>
+<path class="life" data-role="life" d="M64 142L64 505.4"/>
+<path class="life" data-role="life" d="M224 142L224 505.4"/>
+<path class="life" data-role="life" d="M384 142L384 505.4"/>
+<path class="life" data-role="life" d="M560 142L560 505.4"/>
+<rect class="sh" data-role="shadow" data-for="t" x="28" y="92" width="80" height="48"/>
+<rect class="box" data-role="node" data-id="t" x="24" y="88" width="80" height="48"/>
+<rect class="sh" data-role="shadow" data-for="p1" x="164" y="92" width="128" height="48"/>
+<rect class="box" data-role="node" data-id="p1" x="160" y="88" width="128" height="48"/>
+<rect class="sh" data-role="shadow" data-for="p2" x="324" y="92" width="128" height="48"/>
+<rect class="box" data-role="node" data-id="p2" x="320" y="88" width="128" height="48"/>
+<rect class="sh" data-role="shadow" data-for="p3" x="492" y="92" width="144" height="48"/>
+<rect class="box" data-role="node" data-id="p3" x="488" y="88" width="144" height="48"/>
+<rect class="note" data-role="node" data-id="note4" x="480" y="304.7" width="160" height="40"/>
+<path class="ek" data-role="edge" data-id="e1" data-from="t" data-to="p1" d="M64 186.9L215 186.9"/>
+<path class="hk" data-role="head" data-for="e1" d="M224 186.9L214 191.9L214 181.9Z"/>
+<path class="ek" data-role="edge" data-id="e2" data-from="p1" data-to="p2" d="M224 233.8L375 233.8"/>
+<path class="hk" data-role="head" data-for="e2" d="M384 233.8L374 238.8L374 228.8Z"/>
+<path class="ek" data-role="edge" data-id="e3" data-from="p2" data-to="p3" d="M384 280.7L551 280.7"/>
+<path class="hk" data-role="head" data-for="e3" d="M560 280.7L550 285.7L550 275.7Z"/>
+<path class="eb" data-role="edge" data-id="e5" data-from="p3" data-to="p2" d="M560 387.6L393 387.6"/>
+<path class="hb" data-role="head" data-for="e5" d="M384 387.6L394 382.6L394 392.6Z"/>
+<path class="eb" data-role="edge" data-id="e6" data-from="p2" data-to="p1" d="M384 434.5L233 434.5"/>
+<path class="hb" data-role="head" data-for="e6" d="M224 434.5L234 429.5L234 439.5Z"/>
+<path class="eb" data-role="edge" data-id="e7" data-from="p1" data-to="t" d="M224 481.4L73 481.4"/>
+<path class="hb" data-role="head" data-for="e7" d="M64 481.4L74 476.4L74 486.4Z"/>
+<text class="tt ink" data-role="title" data-id="title"><tspan x="24" y="41">Tprime on 3*5*2: inherited goes in as a parameter,</tspan><tspan x="24" y="63.1">synthesized comes back</tspan></text>
+<text class="t ink" data-role="label" data-id="t" data-in="t" text-anchor="middle"><tspan x="64" y="117.2">T()</tspan></text>
+<text class="t ink" data-role="label" data-id="p1" data-in="p1" text-anchor="middle"><tspan x="224" y="117.2">Tprime(3)</tspan></text>
+<text class="t ink" data-role="label" data-id="p2" data-in="p2" text-anchor="middle"><tspan x="384" y="117.2">Tprime(15)</tspan></text>
+<text class="t ink" data-role="label" data-id="p3" data-in="p3" text-anchor="middle"><tspan x="560" y="117.2">Tprime(30)</tspan></text>
+<rect class="plate" data-role="plate" data-for="e1" x="87.3" y="162" width="113.4" height="20.9"/>
+<text class="s ink" data-role="label" data-id="e1" text-anchor="middle"><tspan x="144" y="177">inh = F.val = 3</tspan></text>
+<rect class="plate" data-role="plate" data-for="e2" x="259.6" y="208.9" width="88.9" height="20.9"/>
+<text class="s ink" data-role="label" data-id="e2" text-anchor="middle"><tspan x="304" y="223.9">inh = 3 × 5</tspan></text>
+<rect class="plate" data-role="plate" data-for="e3" x="423.5" y="255.8" width="97" height="20.9"/>
+<text class="s ink" data-role="label" data-id="e3" text-anchor="middle"><tspan x="472" y="270.8">inh = 15 × 2</tspan></text>
+<text class="s ink" data-role="label" data-id="note4" data-in="note4" text-anchor="middle"><tspan x="560" y="329.2">ε: syn = inh = 30</tspan></text>
+<rect class="plate" data-role="plate" data-for="e5" x="433.4" y="362.7" width="77.2" height="20.9"/>
+<text class="s ink" data-role="label" data-id="e5" text-anchor="middle"><tspan x="472" y="377.7">return 30</tspan></text>
+<rect class="plate" data-role="plate" data-for="e6" x="265.4" y="409.6" width="77.2" height="20.9"/>
+<text class="s ink" data-role="label" data-id="e6" text-anchor="middle"><tspan x="304" y="424.6">return 30</tspan></text>
+<rect class="plate" data-role="plate" data-for="e7" x="105.4" y="456.5" width="77.2" height="20.9"/>
+<text class="s ink" data-role="label" data-id="e7" text-anchor="middle"><tspan x="144" y="471.5">return 30</tspan></text>
+</svg>

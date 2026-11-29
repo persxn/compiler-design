@@ -49,11 +49,12 @@ kind: system
 
 ### 5 Syntax-directed translation
 5.1 Attributes: a backpack for every grammar symbol | teaches: sdd, synthesized-attribute, inherited-attribute | needs: parse-tree
-5.2 Annotated parse trees and dependency graphs | teaches: annotated-tree, dependency-graph
-5.3 S-attributed and L-attributed definitions | teaches: s-attributed, l-attributed | needs: shift-reduce, recursive-descent
-5.4 Translation schemes: actions inside productions | teaches: sdt-scheme, embedded-action
-5.5 Type checking and type expressions | short | teaches: type-checking, type-expression
+5.2 Annotated parse trees and dependency graphs | teaches: annotated-tree, dependency-graph | fig
+5.3 S-attributed and L-attributed definitions | teaches: s-attributed, value-stack, l-attributed | needs: shift-reduce, recursive-descent | fig
+5.4 Translation schemes: actions inside productions | teaches: sdt-scheme, embedded-action, lsdd-to-sdt, marker-nonterminal, left-recursion-sdt | needs: left-recursion | fig
+5.5 Type checking and type expressions | teaches: type-checking, type-expression, type-equivalence, coercion-widening, polymorphism | fig
 5.6 Practice: run the translator by hand | practice | level: 3
+5.7 Question bank | practice | level: 3
 
 ### 6 Intermediate code
 6.1 Syntax trees and DAGs | teaches: intermediate-representation, syntax-tree, expression-dag | needs: synthesized-attribute
